@@ -440,34 +440,47 @@
             const container = document.getElementById('blog-posts-container');
             if (!container) return;
 
+            // 분야별 네이버 블로그 카테고리 매핑 (행정처분·군인징계: 58번 군인항고 + 59번 행정심판 통합 조회)
             const fetchCategories = [
-                { categoryNo: '56', label: '외국인 투자·비자' },
-                { categoryNo: '67', label: '의료분야·각종 인허가' },
-                { categoryNo: '59', label: '행정처분·군인징계' }, 
-                { categoryNo: '46', label: '행정·법률 번역·인증' }
+                { categoryNos: ['56'], label: '외국인 투자·비자' },
+                { categoryNos: ['67'], label: '의료분야·각종 인허가' },
+                { categoryNos: ['58', '59'], label: '행정처분·군인징계' }, 
+                { categoryNos: ['46'], label: '행정·법률 번역·인증' }
             ];
 
             Promise.all(
                 fetchCategories.map(cat => 
-                    fetch(`/api/naver-cases?categoryNo=${cat.categoryNo}`)
-                        .then(res => res.ok ? res.json() : { items: [] })
-                        .then(data => {
-                            let validItems = data.items || [];
-                            
-                            if (cat.categoryNo === '59') {
-                                const excludeKeywords = ["의료기기", "해썹", "haccp", "제조업", "수입업"];
-                                validItems = validItems.filter(post => {
-                                    const targetText = post.title.toLowerCase();
-                                    return !excludeKeywords.some(kw => targetText.includes(kw));
-                                });
-                            }
+                    Promise.all(
+                        cat.categoryNos.map(no =>
+                            fetch(`/api/naver-cases?categoryNo=${no}`)
+                                .then(res => res.ok ? res.json() : { items: [] })
+                                .then(data => data.items || [])
+                                .catch(() => [])
+                        )
+                    ).then(arrays => {
+                        let validItems = arrays.flat();
+                        
+                        // 타 분야 혼입 방지 필터링
+                        const excludeKeywords = ["의료기기", "해썹", "haccp", "제조업", "수입업"];
+                        validItems = validItems.filter(post => {
+                            const targetText = post.title.toLowerCase();
+                            return !excludeKeywords.some(kw => targetText.includes(kw));
+                        });
 
-                            return {
-                                label: cat.label,
-                                post: validItems.length > 0 ? validItems[0] : null
+                        // 글 번호(logNo) 기준 최신순 정렬
+                        validItems.sort((a, b) => {
+                            const getLogNo = link => {
+                                const m = link.match(/\/(\d+)$/);
+                                return m ? Number(m[1]) : 0;
                             };
-                        })
-                        .catch(() => ({ label: cat.label, post: null }))
+                            return getLogNo(b.link) - getLogNo(a.link);
+                        });
+
+                        return {
+                            label: cat.label,
+                            post: validItems.length > 0 ? validItems[0] : null
+                        };
+                    })
                 )
             ).then(results => {
                 container.innerHTML = '';

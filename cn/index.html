@@ -378,7 +378,7 @@
         </div>
     </footer>
 
-    <!-- Blogger API 联动脚本 (4대 분야 분배 및 중복 필터링 최적화) -->
+    <!-- Blogger API 联动脚本 (4대 분야 1:1 정확 매칭) -->
     <script>
     function loadBloggerCases(data) {
         const container = document.getElementById("blogger-cases-container");
@@ -391,43 +391,23 @@
         }
 
         const categories = [
-            { id: 1, name: "外商投资与法人设立", keywords: ['service 1', 'fdi', '外资', '外商投资', '法人设立'], post: null },
-            { id: 2, name: "签证与国籍业务", keywords: ['immigration', 'service 2', 'visa', 'd10', 'f4', 'f5', '签证', '国籍', '永住', '双重国籍'], post: null },
-            { id: 3, name: "企业许可与认证", keywords: ['service 3', 'permits', 'licenses', 'haccp', 'kc', '医疗器械', '许可', '认证'], post: null },
-            { id: 4, name: "公认翻译与海牙认证", keywords: ['service 4', 'certified translation', '海牙', '公证', '翻译', 'apostille'], post: null }
+            { id: 1, name: "外商投资与法人设立", labelKey: "service 1", post: null },
+            { id: 2, name: "签证与国籍业务", labelKey: "service 2", post: null },
+            { id: 3, name: "企业许可与认证", labelKey: "service 3", post: null },
+            { id: 4, name: "公认翻译与海牙认证", labelKey: "service 4", post: null }
         ];
 
         entries.forEach(entry => {
-            const entryLabels = entry.category ? entry.category.map(c => c.term ? c.term.toLowerCase() : "") : [];
-            const titleText = entry.title ? entry.title.$t.toLowerCase() : "";
-            
+            const entryLabels = entry.category 
+                ? entry.category.map(c => c.term ? c.term.toLowerCase().trim() : "") 
+                : [];
+
             categories.forEach(cat => {
                 if (!cat.post) {
-                    let isMatch = false;
-                    if (cat.id === 1) {
-                        isMatch = entryLabels.some(l => cat.keywords.some(kw => l.includes(kw))) ||
-                                  cat.keywords.some(kw => titleText.includes(kw));
-                    } else if (cat.id === 2) {
-                        const isExcluded = entryLabels.some(l => l.includes('service 1') || l.includes('service 3') || l.includes('service 4'));
-                        isMatch = !isExcluded && (
-                            entryLabels.some(l => cat.keywords.some(kw => l.includes(kw))) ||
-                            cat.keywords.some(kw => titleText.includes(kw))
-                        );
-                    } else if (cat.id === 3) {
-                        const isExcluded = entryLabels.some(l => l.includes('service 1') || l.includes('service 2') || l.includes('service 4'));
-                        isMatch = !isExcluded && (
-                            entryLabels.some(l => cat.keywords.some(kw => l.includes(kw))) ||
-                            cat.keywords.some(kw => titleText.includes(kw))
-                        );
-                    } else if (cat.id === 4) {
-                        const isExcluded = entryLabels.some(l => l.includes('service 1') || l.includes('service 2') || l.includes('service 3'));
-                        isMatch = !isExcluded && (
-                            entryLabels.some(l => cat.keywords.some(kw => l.includes(kw))) ||
-                            cat.keywords.some(kw => titleText.includes(kw))
-                        );
+                    const isMatch = entryLabels.some(label => label.startsWith(cat.labelKey));
+                    if (isMatch) {
+                        cat.post = entry;
                     }
-
-                    if (isMatch) cat.post = entry;
                 }
             });
         });

@@ -1,17 +1,19 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="ko" data-lang="ko" class="scroll-smooth">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="robots" content="index, follow">
-  <title>주요 업무 사례 및 성공 실적 | 행정사사무소 온:ON</title>
-  <meta name="description" content="외국인투자법인(FDI) 설립, D-8 비자 허가, 군인 징계 감경, 의료기기 인허가 등 공인번역&행정사사무소 온:ON의 실제 수행 실적 및 구제 성공 사례 확인.">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="행정사사무소 온:ON | 주요 업무 사례 및 성공 실적">
-  <meta property="og:description" content="성공적인 글로벌 비즈니스를 위해 '온' 힘을 다합니다. 외투법인 설립, 비자 발급, 군인징계 구제 등 실제 성공 사례.">
-  <meta property="og:image" content="https://on-admin.com/og-image.png">
-  <meta property="og:url" content="https://on-admin.com/cases.html">
-  <link rel="icon" type="image/png" href="logo.png">
+    <title>주요 업무 사례 및 실무 칼럼 | 행정사사무소 온:ON</title>
+    <meta name="description" content="외국인투자법인(FDI) 설립, D-8 비자 허가, 군인 징계 구제, 의료기기·HACCP 인허가, 공인번역공증 등 행정사사무소 온:ON의 심층 실무 칼럼과 최신 수임 사례.">
+    <link rel="canonical" href="https://on-admin.com/cases.html">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="행정사사무소 온:ON | 주요 업무 사례 및 실무 칼럼">
+    <meta property="og:description" content="성공적인 글로벌 비즈니스를 위해 '온' 힘을 다합니다. 외투법인 설립, 비자 발급, 군인징계 구제 등 실제 성공 사례와 실무 가이드.">
+    <meta property="og:image" content="https://on-admin.com/og-image.png">
+    <meta property="og:url" content="https://on-admin.com/cases.html">
+    <link rel="icon" type="image/png" href="logo.png">
+
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
@@ -30,7 +32,7 @@
             }
         }
     </script>
-    
+
     <!-- 구글 웹사이트 번역 스크립트 -->
     <script type="text/javascript">
         function googleTranslateElementInit() {
@@ -40,50 +42,57 @@
                 autoDisplay: false
             }, 'google_translate_element');
         }
- 
-        function updateButtonStyles(activeLang) {
+
+        function updateLanguageState(langCode) {
+            document.documentElement.setAttribute('data-lang', langCode);
             const buttons = document.querySelectorAll('.lang-btn');
             buttons.forEach(btn => {
-                if (btn.getAttribute('data-lang') === activeLang) {
+                if (btn.getAttribute('data-lang') === langCode) {
                     btn.className = 'lang-btn bg-white text-slate-900 px-2.5 py-1 rounded shadow-sm transition font-bold';
                 } else {
                     btn.className = 'lang-btn text-slate-500 hover:text-slate-900 px-2 py-1 transition font-medium';
                 }
             });
-        }
- 
-        function changeLanguage(langCode) {
-            // 현재 페이지의 기본 언어 자동 인식 (한국어 페이지면 'ko', 영문 페이지면 'en')
-            const baseLang = document.documentElement.getAttribute('lang') || 'ko';
 
+            const mainTitleElement = document.getElementById('dynamic-main-title');
+            if (mainTitleElement) {
+                if (langCode === 'en') {
+                    mainTitleElement.textContent = 'Certified Public Translation & Administrative Attorneys Office ON:ON';
+                } else if (langCode === 'zh-CN') {
+                    mainTitleElement.textContent = '公认翻译及行政律师事务所 ON:ON';
+                } else if (langCode === 'ja') {
+                    mainTitleElement.textContent = '公認翻訳および行政書士事務所 ON:ON';
+                } else {
+                    mainTitleElement.textContent = '공인번역&일반 행정사사무소 온:ON';
+                }
+            }
+        }
+
+        function changeLanguage(langCode) {
+            const baseLang = document.documentElement.getAttribute('lang') || 'ko';
             if (langCode === baseLang) {
-                // 원래 페이지 언어 버튼을 누르면: 번역을 풀고 원본으로 복귀 (새로고침)
                 document.cookie = "googtrans=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;";
                 document.cookie = "googtrans=; expires=Thu, 01 Jan 1970 00:00:00 UTC; domain=" + location.hostname + "; path=/;";
                 location.reload();
             } else {
-                // 다른 언어 버튼을 누르면: 페이지 이동 없이 구글 번역기만 돌림
                 const select = document.querySelector('.goog-te-combo');
-                if (select) { 
-                    select.value = langCode; 
-                    select.dispatchEvent(new Event('change')); 
+                if (select) {
+                    select.value = langCode;
+                    select.dispatchEvent(new Event('change'));
                 }
-                updateButtonStyles(langCode);
+                updateLanguageState(langCode);
             }
         }
- 
+
         document.addEventListener("DOMContentLoaded", function() {
             let currentLang = 'ko';
             const match = document.cookie.match(/googtrans=\/[^\/]+\/([a-zA-Z-]+)/);
-            if (match) {
-                currentLang = match[1];
-            }
-            updateButtonStyles(currentLang);
+            if (match) currentLang = match[1];
+            updateLanguageState(currentLang);
         });
     </script>
     <script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
- 
-    <!-- 구글 번역 상단 바 숨김 및 중앙 정렬 패치 -->
+
     <style>
         .goog-te-banner-frame, iframe.goog-te-banner-frame,
         .VIpgJd-Z31SFb-M3B12d-sm2Cdf, iframe.skiptranslate {
@@ -94,14 +103,13 @@
         #google_translate_element { display: none !important; }
         #goog-gt-tt, .goog-te-balloon-frame { display: none !important; }
         .goog-text-highlight { background-color: transparent !important; box-shadow: none !important; }
-        
+
         .channel-card font, .channel-card span {
             text-align: center !important;
             display: block !important;
             width: 100% !important;
         }
- 
-        /* 활성 탭 디자인 */
+
         .tab-btn.active {
             background-color: #0020A0;
             color: white;
@@ -110,8 +118,8 @@
         }
         .tab-btn {
             background-color: white;
-            color: #64748b; /* slate-500 */
-            border-color: #e2e8f0; /* slate-200 */
+            color: #64748b;
+            border-color: #e2e8f0;
         }
         .tab-btn:hover:not(.active) {
             border-color: #0020A0;
@@ -119,96 +127,184 @@
         }
     </style>
 </head>
-<body class="bg-slate-50 text-slate-800 font-sans antialiased">
- 
+<body class="bg-slate-50 text-slate-800 font-sans antialiased break-keep">
+
     <div id="google_translate_element"></div>
- 
+
     <!-- 1. 상단 헤더 & 네비게이션 -->
     <header class="bg-white/95 backdrop-blur-md border-b border-slate-200 sticky top-0 z-50">
         <div class="max-w-7xl mx-auto px-6 py-3.5 flex flex-col md:flex-row justify-between items-center gap-3 md:gap-0">
             <a href="index.html" class="flex items-center gap-3.5 w-full md:w-auto hover:opacity-80 transition cursor-pointer">
                 <img src="logo.png" alt="행정사사무소 온 로고" class="h-10 w-auto rounded shadow-sm object-contain border border-slate-100">
-                <div>
-                    <span class="text-base font-bold text-slate-900 block leading-none">공인번역&일반 행정사사무소 온:ON</span>
-                    <span class="text-[10px] sm:text-[11px] text-slate-500 font-medium tracking-tight mt-1 block">Certified Public Translation & Administrative Attorneys Office ON</span>
+                <div class="flex flex-col">
+                    <span id="dynamic-main-title" class="notranslate text-sm md:text-base font-bold text-slate-900 leading-none">공인번역&일반 행정사사무소 온:ON</span>
+                    <span class="notranslate text-[10px] sm:text-[11px] text-slate-500 font-medium tracking-tight mt-1 leading-none block">Certified Public Translation & Administrative Attorneys Office ON:ON</span>
                 </div>
             </a>
- 
-            <!-- 우측 메뉴 및 버튼 영역 -->
-            <div class="flex items-center gap-4 w-full md:w-auto justify-between md:justify-end">
-                <nav class="hidden lg:flex gap-8 text-sm font-medium text-slate-600 mr-2">
-                    <a href="about.html" class="hover:text-brand transition">사무소 소개</a>
-                    <a href="index.html#services" class="hover:text-brand transition">전문 분야</a>
-                    <a href="cases.html" class="text-brand font-bold">업무 사례</a>
-                    <a href="index.html#guide" class="hover:text-brand transition">Contact & Guide</a>
+
+            <div class="flex items-center gap-3 w-full md:w-auto justify-between md:justify-end">
+                <nav class="hidden lg:flex gap-6 text-sm font-medium text-slate-600 mr-1">
+                    <a href="about.html" class="hover:text-brand transition py-1 whitespace-nowrap">사무소 소개</a>
+                    <a href="index.html#services" class="hover:text-brand transition py-1 whitespace-nowrap">전문 분야</a>
+                    <a href="cases.html" class="text-brand font-bold py-1 whitespace-nowrap">업무 사례·칼럼</a>
+                    <a href="faq.html" class="hover:text-brand transition py-1 whitespace-nowrap">자주 묻는 질문</a>
                 </nav>
- 
-                <div class="flex items-center gap-2.5">
-                    <div class="flex items-center gap-1 bg-slate-100 p-1 rounded-lg text-xs font-semibold flex-shrink-0">
-                        <button onclick="changeLanguage('ko')" data-lang="ko" class="lang-btn bg-white text-slate-900 px-2.5 py-1 rounded shadow-sm transition font-bold">KR</button>
-                        <button onclick="changeLanguage('en')" data-lang="en" class="lang-btn text-slate-500 hover:text-slate-900 px-2 py-1 transition font-medium">EN</button>
-                        <button onclick="changeLanguage('zh-CN')" data-lang="zh-CN" class="lang-btn text-slate-500 hover:text-slate-900 px-2 py-1 transition font-medium">ZH</button>
-                        <button onclick="changeLanguage('ja')" data-lang="ja" class="lang-btn text-slate-500 hover:text-slate-900 px-2 py-1 transition font-medium">JA</button>
+
+                <div class="flex items-center gap-2">
+                    <!-- 전역 통합 검색 버튼 -->
+                    <button onclick="openGlobalSearch()" type="button" title="사이트 통합 검색" class="bg-slate-100 hover:bg-slate-200 text-slate-700 p-2 rounded-lg border border-slate-200 transition cursor-pointer flex items-center gap-1.5 text-xs font-bold">
+                        <svg class="w-4 h-4 text-brand" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
+                        <span class="hidden sm:inline">통합검색</span>
+                    </button>
+
+                    <div class="flex items-center gap-1 bg-slate-100 p-1 rounded-lg text-xs font-semibold flex-shrink-0 notranslate">
+                        <button onclick="changeLanguage('ko')" data-lang="ko" class="lang-btn bg-white text-slate-900 px-2 py-1 rounded shadow-sm transition font-bold">KR</button>
+                        <button onclick="changeLanguage('en')" data-lang="en" class="lang-btn text-slate-500 hover:text-slate-900 px-1.5 py-1 transition font-medium">EN</button>
+                        <button onclick="changeLanguage('zh-CN')" data-lang="zh-CN" class="lang-btn text-slate-500 hover:text-slate-900 px-1.5 py-1 transition font-medium">CN</button>
+                        <button onclick="changeLanguage('ja')" data-lang="ja" class="lang-btn text-slate-500 hover:text-slate-900 px-1.5 py-1 transition font-medium">JP</button>
                     </div>
- 
-                    <a href="contact.html" class="bg-brand text-white text-xs md:text-sm font-bold px-3.5 py-1.5 md:px-4 md:py-1.5 rounded-lg shadow-sm hover:bg-brand-hover transition flex items-center gap-1.5 whitespace-nowrap">
+
+                    <a href="contact.html" class="bg-brand text-white text-xs md:text-sm font-bold px-3.5 py-1.5 rounded-lg shadow-sm hover:bg-brand-hover transition flex items-center gap-1.5 whitespace-nowrap">
                         <svg class="w-3.5 h-3.5 hidden sm:block" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
-                        <span class="notranslate">문의하기</span>
+                        <span>상담 문의</span>
                     </a>
-                    <button onclick="copyPageLink(this)" type="button" class="bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs md:text-sm font-bold px-2.5 py-1.5 md:px-3.5 rounded-lg border border-slate-200 transition flex items-center gap-1 whitespace-nowrap cursor-pointer">
+                    <button onclick="copyPageLink(this)" type="button" class="bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs md:text-sm font-bold px-2.5 py-1.5 rounded-lg border border-slate-200 transition flex items-center gap-1 whitespace-nowrap cursor-pointer">
                         <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.684 13.342C8.886 12.938 9 12.482 9 12c0-.482-.114-.938-.316-1.342m0 2.684a3 3 0 110-2.684m0 2.684l6.632 3.316m-6.632-6l6.632-3.316m0 0a3 3 0 105.367-2.684 3 3 0 00-5.367 2.684zm0 9.316a3 3 0 105.368 2.684 3 3 0 00-5.368-2.684z"></path></svg>
-                        <span class="share-label notranslate">공유</span>
+                        <span class="share-label">공유</span>
                     </button>
                 </div>
             </div>
         </div>
     </header>
- 
+
     <!-- 2. 서브페이지 타이틀 헤더 -->
     <section class="bg-brand py-14 px-6 border-b border-slate-200">
         <div class="max-w-5xl mx-auto text-center">
-            <span class="inline-block bg-white/20 text-white text-xs font-bold px-3 py-1 rounded-full mb-3 tracking-widest">CASE STUDIES</span>
-            <h1 class="text-3xl md:text-4xl font-extrabold text-white mb-3">통합 업무 사례</h1>
+            <span class="inline-block bg-white/20 text-white text-xs font-bold px-3 py-1 rounded-full mb-3 tracking-widest">CASE STUDIES & COLUMNS</span>
+            <h1 class="text-3xl md:text-4xl font-extrabold text-white mb-3">업무 사례 및 실무 칼럼</h1>
             <p class="text-blue-100 text-sm md:text-base font-light">
-                공인번역&일반 행정사사무소 온:ON이 이끌어낸 각 전문 분야별 최신 성공 수임 사례를 확인하세요.
+                공인번역&일반 행정사사무소 온:ON의 분야별 실무 가이드와 최신 수임 사례를 키워드로 빠르게 검색해 보세요.
             </p>
         </div>
     </section>
- 
-    <!-- 3. 사례 탭 메뉴 및 콘텐츠 영역 -->
+
+    <!-- 3. 전용 검색창 + 분야별 탭 필터 + 누적 칼럼 & 블로그 목록 -->
     <section class="py-12 px-6 max-w-5xl mx-auto min-h-[500px]">
-        <!-- 탭 버튼 영역 -->
+        <!-- 페이지 전용 실시간 키워드 검색창 -->
+        <div class="max-w-2xl mx-auto mb-8">
+            <div class="relative">
+                <span class="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none text-slate-400">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
+                </span>
+                <input
+                    type="text"
+                    id="case-search-input"
+                    oninput="applyCaseFilters()"
+                    placeholder="업무 사례·칼럼 내 키워드 검색 (예: D-8, 외투법인, 군인징계, HACCP, 아포스티유...)"
+                    class="w-full pl-12 pr-20 py-3.5 bg-white border-2 border-slate-200 focus:border-brand rounded-2xl text-sm md:text-base text-slate-900 shadow-sm outline-none transition"
+                >
+                <button
+                    type="button"
+                    id="case-search-clear"
+                    onclick="clearCaseSearch()"
+                    class="hidden absolute inset-y-0 right-3 my-auto h-8 px-3 text-xs font-bold text-slate-500 hover:text-slate-900 bg-slate-100 rounded-lg transition cursor-pointer"
+                >
+                    초기화
+                </button>
+            </div>
+        </div>
+
+        <!-- 분야별 탭 버튼 영역 -->
         <div class="flex flex-wrap justify-center gap-2 md:gap-3 mb-12">
-            <button onclick="filterCases('all')" id="btn-all" class="tab-btn active px-4 py-2 rounded-full border text-sm md:text-base font-bold transition">전체 보기</button>
-            <button onclick="filterCases('cat1')" id="btn-cat1" class="tab-btn px-4 py-2 rounded-full border text-sm md:text-base font-bold transition">외국인 투자·비자</button>
-            <button onclick="filterCases('cat2')" id="btn-cat2" class="tab-btn px-4 py-2 rounded-full border text-sm md:text-base font-bold transition">의료분야·인허가</button>
-            <button onclick="filterCases('cat3')" id="btn-cat3" class="tab-btn px-4 py-2 rounded-full border text-sm md:text-base font-bold transition">행정처분·군인징계</button>
-            <button onclick="filterCases('cat4')" id="btn-cat4" class="tab-btn px-4 py-2 rounded-full border text-sm md:text-base font-bold transition">번역·인증</button>
+            <button onclick="setCategoryFilter('all')" id="btn-all" class="tab-btn active px-4 py-2 rounded-full border text-sm md:text-base font-bold transition cursor-pointer">전체 보기</button>
+            <button onclick="setCategoryFilter('cat1')" id="btn-cat1" class="tab-btn px-4 py-2 rounded-full border text-sm md:text-base font-bold transition cursor-pointer">외국인 투자·비자</button>
+            <button onclick="setCategoryFilter('cat2')" id="btn-cat2" class="tab-btn px-4 py-2 rounded-full border text-sm md:text-base font-bold transition cursor-pointer">의료분야·인허가</button>
+            <button onclick="setCategoryFilter('cat3')" id="btn-cat3" class="tab-btn px-4 py-2 rounded-full border text-sm md:text-base font-bold transition cursor-pointer">행정처분·군인징계</button>
+            <button onclick="setCategoryFilter('cat4')" id="btn-cat4" class="tab-btn px-4 py-2 rounded-full border text-sm md:text-base font-bold transition cursor-pointer">번역·인증</button>
         </div>
- 
-        <div class="flex justify-between items-end mb-6 border-b border-slate-200 pb-3">
-            <h3 id="current-category-title" class="text-lg md:text-xl font-bold text-slate-900">전체 분야 최신 사례</h3>
-            <a href="https://blog.naver.com/juuudy_" target="_blank" class="text-xs font-bold text-brand hover:underline flex items-center gap-1">
-                공식 블로그 바로가기 <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
-            </a>
+
+        <!-- [상단] 홈페이지 자체 누적 칼럼 · 심층 사례 -->
+        <div class="mb-14">
+            <div class="flex flex-wrap justify-between items-end mb-6 border-b border-slate-200 pb-3 gap-2">
+                <div>
+                    <span class="text-[11px] font-bold text-brand uppercase tracking-wider">ON:ON In-Depth Guides</span>
+                    <h2 id="current-category-title" class="text-lg md:text-xl font-bold text-slate-900">심층 실무 칼럼 · 업무 사례</h2>
+                </div>
+                <span id="local-count-badge" class="text-xs font-semibold text-slate-500">총 1건</span>
+            </div>
+
+            <!-- 자체 누적 칼럼 카드 목록 (새 칼럼 발행 시 이 영역에 <article class="local-case-card ..."> 추가) -->
+            <div id="local-cases-container" class="space-y-6">
+                <article
+                    class="local-case-card bg-white rounded-2xl p-6 md:p-8 border-2 border-brand/20 shadow-sm hover:border-brand hover:shadow-md transition"
+                    data-category="cat1"
+                    data-keywords="외국인투자법인 외투법인설립 D-8비자 기업투자비자 외투신고 송금 법인설립등기 사업자등록 외화매입증명서 외국인투자기업등록 FDI 1억원"
+                >
+                    <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                        <div class="flex items-center gap-2">
+                            <span class="bg-brand text-white text-[11px] font-bold px-2.5 py-0.5 rounded">실무 총정리</span>
+                            <span class="bg-brand-light text-brand text-xs font-bold px-3 py-1 rounded-md">외국인 투자·비자</span>
+                        </div>
+                        <span class="text-xs text-slate-400 font-medium">2026-11-26</span>
+                    </div>
+
+                    <h3 class="text-lg md:text-xl font-bold text-slate-900 mb-3 leading-snug">
+                        <a href="/cases/case-01.html" class="hover:text-brand transition">
+                            [외투법인] 외국인투자법인 설립부터 D-8 비자까지 5단계 총정리
+                        </a>
+                    </h3>
+
+                    <p class="text-slate-600 text-sm leading-relaxed mb-5">
+                        외국인투자법인 설립 5단계(외투신고와 송금 → 법인등기와 인허가 → 사업자등록과 환전 → 외투기업 등록 → D-8 비자 신청)의 전체 로드맵과 1억 원 이상 사전 신고 원칙, 납입 후 30일 이내 외투기업 등록 기한, 단계별 구비서류 연계표를 한눈에 정리했습니다.
+                    </p>
+
+                    <div class="flex flex-wrap items-center justify-between pt-4 border-t border-slate-100 gap-3">
+                        <div class="flex flex-wrap gap-1.5 text-[11px] text-slate-500">
+                            <span class="bg-slate-100 px-2.5 py-0.5 rounded-full">#외투법인설립</span>
+                            <span class="bg-slate-100 px-2.5 py-0.5 rounded-full">#D8비자</span>
+                            <span class="bg-slate-100 px-2.5 py-0.5 rounded-full">#FDI총정리</span>
+                        </div>
+                        <a href="/cases/case-01.html" class="inline-flex items-center gap-1.5 text-xs md:text-sm font-bold text-brand hover:underline flex-shrink-0">
+                            <span>전문 읽기</span>
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                        </a>
+                    </div>
+                </article>
+            </div>
+
+            <div id="local-empty-msg" class="hidden bg-white rounded-2xl p-8 border border-slate-200 text-center text-slate-500 text-sm">
+                선택하신 분야 또는 검색어와 일치하는 자체 실무 칼럼이 없습니다.
+            </div>
         </div>
- 
-        <!-- 블로그 포스팅 렌더링 컨테이너 -->
-        <div id="cases-container" class="space-y-6">
-            <div class="bg-white rounded-2xl p-10 border border-slate-200 text-center text-slate-400 font-medium text-sm">
-                네이버 블로그에서 최신 수임 사례를 불러오는 중입니다...
+
+        <!-- [하단] 네이버 블로그 실시간 최신 사례 연동 -->
+        <div>
+            <div class="flex flex-wrap justify-between items-end mb-6 border-b border-slate-200 pb-3 gap-2">
+                <div>
+                    <span class="text-[11px] font-bold text-emerald-700 uppercase tracking-wider">Naver Blog Live Feed</span>
+                    <h2 class="text-lg md:text-xl font-bold text-slate-900">네이버 블로그 실시간 최신 수임 사례</h2>
+                </div>
+                <a href="https://blog.naver.com/juuudy_" target="_blank" class="text-xs font-bold text-brand hover:underline flex items-center gap-1">
+                    공식 블로그 전체보기 <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                </a>
+            </div>
+
+            <div id="blog-cases-container" class="space-y-6">
+                <div class="bg-white rounded-2xl p-10 border border-slate-200 text-center text-slate-400 font-medium text-sm">
+                    네이버 블로그에서 분야별 최신 수임 사례를 불러오는 중입니다...
+                </div>
             </div>
         </div>
     </section>
- 
-    <!-- 4. CONTACT & GUIDE (업무 절차 및 상담 채널) -->
+
+    <!-- 4. CONTACT & GUIDE -->
     <section id="guide" class="py-16 px-6 max-w-7xl mx-auto mb-10 border-t border-slate-200 pt-16 mt-10">
         <div class="text-center mb-16">
             <span class="text-brand font-bold text-sm tracking-widest uppercase">Contact & Guide</span>
             <h2 class="text-2xl md:text-3xl font-bold text-slate-900 mt-2">상담 채널 및 업무 절차</h2>
             <p class="text-slate-600 mt-2 text-sm md:text-base">투명하고 신속한 단계를 거쳐 최선의 결과를 이끌어냅니다.</p>
         </div>
-        
+
         <div class="grid grid-cols-1 md:grid-cols-4 gap-6 mb-12">
             <div class="bg-white p-6 rounded-xl border border-slate-200 text-center shadow-sm">
                 <span class="text-xs font-bold text-brand bg-brand-light px-3 py-1 rounded-full">STEP 01</span>
@@ -231,31 +327,31 @@
                 <p class="text-xs text-slate-500 leading-relaxed">인허가·승인서 수령 및 피드백</p>
             </div>
         </div>
- 
+
         <div class="bg-slate-50 p-6 md:p-10 rounded-2xl border border-slate-200 shadow-inner">
             <h3 class="text-lg font-bold text-slate-900 mb-8 text-center">빠르고 편리한 소통 채널</h3>
-            
-            <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 mb-4 max-w-4xl mx-auto">
-                <a href="mailto:on@on-admin.com" class="channel-card flex flex-col items-center justify-center p-4 min-h-[130px] bg-white border border-slate-200 hover:border-brand rounded-xl shadow-sm hover:shadow-md transition group text-center">
+
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 max-w-4xl mx-auto">
+                <a href="contact.html#inquiry-form" class="channel-card flex flex-col items-center justify-center p-4 min-h-[130px] bg-white border border-slate-200 hover:border-brand rounded-xl shadow-sm hover:shadow-md transition group text-center">
                     <div class="w-11 h-11 bg-slate-100 text-brand rounded-full flex items-center justify-center mb-3 group-hover:bg-brand group-hover:text-white transition flex-shrink-0">
                         <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
                     </div>
                     <span class="text-xs sm:text-sm font-bold text-slate-700 leading-tight text-center block w-full">이메일 문의</span>
                 </a>
-                
-                <a href="https://talk.naver.com/ct/wr40wlv?frm=pblog&resizeTo=974,1039nidref=https%3A%2F%2Fblog.naverblogwidget.com%2FExternalWidgetRender.naver%3FblogId%3Djuuudy_" target="_blank" class="channel-card flex flex-col items-center justify-center p-4 min-h-[130px] bg-white border border-slate-200 hover:border-[#03C75A] rounded-xl shadow-sm hover:shadow-md transition group text-center">
+
+                <a href="https://talk.naver.com/ct/wr40wlv?frm=pblog&resizeTo=974,1039nidref=https%3A%2F%2Fblog.naverblogwidget.com%2FExternalWidgetRender.naver%3FblogId%3Djuuudy_&ref=website" target="_blank" class="channel-card flex flex-col items-center justify-center p-4 min-h-[130px] bg-white border border-slate-200 hover:border-[#03C75A] rounded-xl shadow-sm hover:shadow-md transition group text-center">
                     <div class="w-11 h-11 bg-slate-100 text-[#03C75A] rounded-full flex items-center justify-center mb-3 group-hover:bg-[#03C75A] group-hover:text-white transition font-black text-lg flex-shrink-0">N</div>
                     <span class="text-xs sm:text-sm font-bold text-slate-700 leading-tight text-center block w-full">네이버 톡톡</span>
                 </a>
- 
-                <a href="https://pf.kakao.com/_bcHxln" target="_blank" class="channel-card flex flex-col items-center justify-center p-4 min-h-[130px] bg-white border border-slate-200 hover:border-[#FEE500] rounded-xl shadow-sm hover:shadow-md transition group text-center">
+
+                <a href="https://pf.kakao.com/_bcHxln?ref=website" target="_blank" class="channel-card flex flex-col items-center justify-center p-4 min-h-[130px] bg-white border border-slate-200 hover:border-[#FEE500] rounded-xl shadow-sm hover:shadow-md transition group text-center">
                     <div class="w-11 h-11 bg-[#FEE500] text-[#371d1e] rounded-full flex items-center justify-center mb-3 group-hover:opacity-90 transition flex-shrink-0">
                         <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12 3c-5.52 0-10 3.58-10 8 0 2.86 1.86 5.37 4.71 6.83l-1.2 4.33c-.09.33.27.59.56.44l5.05-3.32c.29.04.58.06.88.06 5.52 0 10-3.58 10-8s-4.48-8-10-8z"/></svg>
                     </div>
-                    <span class="text-xs sm:text-sm font-bold text-slate-700 leading-tight text-center block w-full">카카오톡 상담</span>
+                    <span class="text-xs sm:text-sm font-bold text-slate-700 leading-tight text-center block w-full">카카오 채널</span>
                 </a>
- 
-                <a href="https://open.kakao.com/o/stQfvTDh" target="_blank" class="channel-card flex flex-col items-center justify-center p-4 min-h-[130px] bg-white border border-slate-200 hover:border-brand rounded-xl shadow-sm hover:shadow-md transition group relative overflow-hidden text-center">
+
+                <a href="https://open.kakao.com/o/stQfvTDh?ref=website" target="_blank" class="channel-card flex flex-col items-center justify-center p-4 min-h-[130px] bg-white border border-slate-200 hover:border-brand rounded-xl shadow-sm hover:shadow-md transition group relative overflow-hidden text-center">
                     <div class="absolute top-0 w-full h-1 bg-brand"></div>
                     <div class="w-11 h-11 bg-slate-100 text-brand rounded-full flex items-center justify-center mb-3 group-hover:bg-brand group-hover:text-white transition flex-shrink-0">
                         <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12 3c-5.52 0-10 3.58-10 8 0 2.86 1.86 5.37 4.71 6.83l-1.2 4.33c-.09.33.27.59.56.44l5.05-3.32c.29.04.58.06.88.06 5.52 0 10-3.58 10-8s-4.48-8-10-8z"/></svg>
@@ -263,32 +359,9 @@
                     <span class="text-xs sm:text-sm font-bold text-brand leading-tight text-center block w-full">군인 전용 익명 상담</span>
                 </a>
             </div>
- 
-            <div class="grid grid-cols-3 gap-4 max-w-3xl mx-auto">
-                <a href="https://www.youtube.com/@heo.on2506/shorts" target="_blank" class="channel-card flex flex-col items-center justify-center p-4 min-h-[130px] bg-white border border-slate-200 hover:border-[#FF0000] rounded-xl shadow-sm hover:shadow-md transition group text-center">
-                    <div class="w-11 h-11 bg-slate-100 text-[#FF0000] rounded-full flex items-center justify-center mb-3 group-hover:bg-[#FF0000] group-hover:text-white transition flex-shrink-0">
-                        <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.5 12 3.5 12 3.5s-7.505 0-9.377.55a3.016 3.016 0 0 0-2.122 2.136C0 8.07 0 12 0 12s0 3.93.501 5.814a3.016 3.016 0 0 0 2.122 2.136c1.872.55 9.377.55 9.377.55s7.505 0 9.377-.55a3.016 3.016 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
-                    </div>
-                    <span class="text-xs sm:text-sm font-bold text-slate-700 leading-tight text-center block w-full">유튜브 쇼츠</span>
-                </a>
- 
-                <a href="https://www.instagram.com/heo.on2506/" target="_blank" class="channel-card flex flex-col items-center justify-center p-4 min-h-[130px] bg-white border border-slate-200 hover:border-[#E1306C] rounded-xl shadow-sm hover:shadow-md transition group text-center">
-                    <div class="w-11 h-11 bg-slate-100 text-[#E1306C] rounded-full flex items-center justify-center mb-3 group-hover:bg-gradient-to-tr group-hover:from-[#F58529] group-hover:via-[#DD2A7B] group-hover:to-[#8134AF] group-hover:text-white transition flex-shrink-0">
-                        <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
-                    </div>
-                    <span class="text-xs sm:text-sm font-bold text-slate-700 leading-tight text-center block w-full">인스타그램</span>
-                </a>
- 
-                <a href="https://www.tiktok.com/@heoon2506?lang" target="_blank" class="channel-card flex flex-col items-center justify-center p-4 min-h-[130px] bg-white border border-slate-200 hover:border-[#000000] rounded-xl shadow-sm hover:shadow-md transition group text-center">
-                    <div class="w-11 h-11 bg-slate-100 text-[#000000] rounded-full flex items-center justify-center mb-3 group-hover:bg-[#000000] group-hover:text-white transition flex-shrink-0">
-                        <svg class="w-5 h-5 fill-current" viewBox="0 0 448 512"><path d="M448 209.91a210.06 210.06 0 0 1-122.77-39.25v178.72A162.55 162.55 0 1 1 162.6 161.73v77.52a85 85 0 1 0 85.05 84.97V0h76.45a142.3 142.3 0 0 0 123.9 123.42z"/></svg>
-                    </div>
-                    <span class="text-xs sm:text-sm font-bold text-slate-700 leading-tight text-center block w-full">TikTok</span>
-                </a>
-            </div>
         </div>
     </section>
- 
+
     <!-- 5. 푸터 -->
     <footer id="contact" class="bg-brand-footer text-slate-600 py-12 px-6 border-t border-slate-200">
         <div class="max-w-7xl mx-auto">
@@ -303,7 +376,6 @@
                     <span class="hidden md:inline text-slate-300">|</span>
                     <p>주소 : 서울특별시 강서구 공항대로 168, 8층 813호 , 마곡 747타워 (우편번호: 07807)</p>
                 </div>
-                <!-- 연락처(이메일, 전화, 팩스) -->
                 <div class="flex flex-wrap items-center gap-x-6 gap-y-2 text-sm text-slate-600 mt-2">
                     <p>이메일 : on@on-admin.com</p>
                     <span class="hidden md:inline text-slate-300">|</span>
@@ -312,229 +384,224 @@
                     <p>팩스 : 050-4414-2506</p>
                 </div>
             </div>
- 
-            <div class="flex flex-wrap gap-4 text-sm text-slate-500 mb-8 border-t border-slate-200 pt-8">
-                <span class="hover:text-brand cursor-pointer">외국인 투자법인</span>
-                <span class="hover:text-brand cursor-pointer">취업/투자 비자</span>
-                <span class="hover:text-brand cursor-pointer">영주권·국적 취득 대행</span>
-                <span class="hover:text-brand cursor-pointer">의료기기 수입/제조업</span>
-                <span class="hover:text-brand cursor-pointer">수입·국내 HACCP 인증</span>
-                <span class="hover:text-brand cursor-pointer">비영리 사단·재단법인 설립</span>
-                <span class="hover:text-brand cursor-pointer">영업정지·과징금 행정심판</span>
-                <span class="hover:text-brand cursor-pointer">행정처분·군인징계구제</span>
-                <span class="hover:text-brand cursor-pointer">공인 번역확인증명서</span>
-                <span class="hover:text-brand cursor-pointer">아포스티유·영사확인</span>
-                <span class="hover:text-brand cursor-pointer">기업·법률서류 번역</span>
-                <a href="https://blog.naver.com/juuudy_" target="_blank" class="text-brand font-medium hover:underline ml-auto flex items-center gap-1">
-                    블로그 바로가기 <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
-                </a>
-            </div>
- 
+
             <div class="flex flex-col md:flex-row justify-between items-center text-xs text-slate-400 border-t border-slate-200 pt-6">
                 <p class="notranslate">&copy; 2026 Certified Public Translation & Administrative Attorneys Office ON:ON. All rights reserved.</p>
                 <div class="flex gap-4 mt-4 md:mt-0">
+                    <a href="cases.html" class="hover:text-slate-600">업무 사례·칼럼</a>
+                    <a href="faq.html" class="hover:text-slate-600">자주 묻는 질문</a>
                     <a href="privacy.html" class="hover:text-slate-600">개인정보처리방침</a>
                     <a href="terms.html" class="hover:text-slate-600">이용약관</a>
                 </div>
             </div>
         </div>
     </footer>
- 
-    <!-- 🟢 탭 연동 다중 블로그 추출 스크립트 -->
+
+    <!-- 필터링 + 검색 + 네이버 블로그 API 연동 스크립트 -->
     <script>
-        // 4개 전문 분야의 이중 필터 객체 모음
-        const categories = {
-            'cat1': {
-                label: '투자·비자 사례',
-                title: '01. 외국인 투자법인·비자 최신 사례',
-                roomKeywords: ["투자", "비자", "외국인", "출입국"],
-                expandedKeywords: ["비자", "투자", "외국인", "영주권", "국적", "E-7", "D-8", "D-9", "출입국"]
-            },
-            'cat2': {
-                label: '의료·인허가 사례',
-                title: '02. 의료분야·각종 인허가 최신 사례',
-                roomKeywords: ["의료", "인허가", "식품", "해썹", "제조업", "허가", "등록", "신고"],
-                expandedKeywords: ["의료", "수입", "수출", "공장", "식품", "단체", "환자", "유치", "기기", "여성", "연구소", "연구", "비영리", "관광", "여행", "요양", "재가", "복지", "인허가", "해썹", "등록", "신고", "법인", "허가", "신청", "인증", "장기요양", "의료기기", "품목", "수입업", "제조업", "haccp", "건강기능식품", "화장품", "의약외품", "사단법인", "재단법인", "영업등록", "영업신고", "수입식품", "해외제조업소", "위생", "표기준", "소독업", "축산물", "의료법인", "시설요건", "변경신고", "승인"]
-            },
-            'cat3': {
-                label: '징계·처분 사례',
-                title: '03. 행정처분·군인징계 최신 사례',
-                roomKeywords: ["처분", "징계", "행정심판", "구제", "항고"],
-                expandedKeywords: ["처분", "행정심판", "영업정지", "과징금", "집행정지", "군인", "징계", "항고", "보훈", "유공자", "구제", "의견", "사전통지", "통지", "기각", "인용", "사보행", "투폰", "음주", "적법성", "양정", "기준", "진급", "누락", "강등", "전역", "불명예", "사고", "성실의무", "복종의무", "위반", "군기교육", "휴가단축", "근신", "견책", "경고", "파면", "해임", "징역"]
-            },
-            'cat4': {
-                label: '번역·인증 사례',
-                title: '04. 행정·법률 번역·인증 최신 사례',
-                roomKeywords: ["번역", "인증", "아포스티유", "공증"],
-                expandedKeywords: ["번역", "인증", "아포스티유", "영사확인", "공증", "서류"]
-            }
+        let currentCat = 'all';
+        let fetchedBlogPosts = [];
+
+        const categoryTitles = {
+            'all': '전체 분야 심층 실무 칼럼 · 업무 사례',
+            'cat1': '01. 외국인 투자법인·비자 실무 칼럼',
+            'cat2': '02. 의료분야·각종 인허가 실무 칼럼',
+            'cat3': '03. 행정처분·군인징계 실무 칼럼',
+            'cat4': '04. 행정·법률 번역·인증 실무 칼럼'
         };
- 
-        let globalBlogData = []; // API에서 받아온 데이터를 저장할 전역 변수
- 
-        document.addEventListener("DOMContentLoaded", function() {
-            const rssUrl = "https://rss.blog.naver.com/juuudy_.xml";
-            const apiUrl = `https://api.rss2json.com/v1/api.json?rss_url=${encodeURIComponent(rssUrl)}`;
- 
-            // 초기 데이터 1회 로드
-            fetch(apiUrl)
-                .then(response => response.json())
-                .then(data => {
-                    if (data.items) {
-                        globalBlogData = data.items;
-                        filterCases('all'); // 기본은 전체 보기
-                    } else {
-                        document.getElementById('cases-container').innerHTML = '<p class="text-slate-500 text-sm text-center py-10">최신 사례를 불러올 수 없습니다.</p>';
-                    }
-                })
-                .catch(error => {
-                    console.error('블로그 데이터를 불러오는 중 오류 발생:', error);
-                    document.getElementById('cases-container').innerHTML = '<p class="text-slate-500 text-sm text-center py-10">사례를 불러오는 중 오류가 발생했습니다.</p>';
-                });
-        });
- 
-        // 탭 클릭 시 필터링 및 렌더링 함수
-        function filterCases(filterType) {
-            // 버튼 스타일 업데이트
+
+        function setCategoryFilter(cat) {
+            currentCat = cat;
             document.querySelectorAll('.tab-btn').forEach(btn => btn.classList.remove('active'));
-            document.getElementById(`btn-${filterType}`).classList.add('active');
- 
-            // 타이틀 업데이트
+            const activeBtn = document.getElementById('btn-' + cat);
+            if (activeBtn) activeBtn.classList.add('active');
+
             const titleEl = document.getElementById('current-category-title');
-            if (filterType === 'all') {
-                titleEl.textContent = '전체 분야 최신 사례';
-            } else {
-                titleEl.textContent = categories[filterType].title;
+            if (titleEl) titleEl.textContent = categoryTitles[cat] || categoryTitles['all'];
+
+            applyCaseFilters();
+        }
+
+        function clearCaseSearch() {
+            const input = document.getElementById('case-search-input');
+            if (input) input.value = '';
+            applyCaseFilters();
+        }
+
+        function applyCaseFilters() {
+            const input = document.getElementById('case-search-input');
+            const clearBtn = document.getElementById('case-search-clear');
+            const query = (input ? input.value : '').trim().toLowerCase();
+
+            if (clearBtn) {
+                if (query.length > 0) clearBtn.classList.remove('hidden');
+                else clearBtn.classList.add('hidden');
             }
- 
-            const container = document.getElementById('cases-container');
-            container.innerHTML = '';
-            let selectedPosts = [];
- 
-            if (filterType === 'all') {
-                // 전체보기: 각 카테고리별로 최신 1~2개씩 뽑아서 합침
-                const usedLinks = new Set();
-                Object.keys(categories).forEach(catKey => {
-                    const catInfo = categories[catKey];
-                    const matchedPosts = globalBlogData.filter(post => {
-                        if (usedLinks.has(post.link)) return false;
-                        
-                        const catName = post.categories ? post.categories.join(" ").toLowerCase() : "";
-                        const isCorrectRoom = catInfo.roomKeywords.some(kw => catName.includes(kw.toLowerCase()));
-                        if (!isCorrectRoom) return false;
- 
-                        const targetText = (post.title + " " + catName).toLowerCase();
-                        return catInfo.expandedKeywords.some(keyword => targetText.includes(keyword.toLowerCase()));
-                    }).slice(0, 2); // 각 카테고리당 최대 2개
- 
-                    matchedPosts.forEach(p => {
-                        usedLinks.add(p.link);
-                        p.customLabel = catInfo.label;
-                        selectedPosts.push(p);
-                    });
-                });
-            } else {
-                // 특정 카테고리 보기: 해당 카테고리 로직으로 최대 6개까지
-                const catInfo = categories[filterType];
-                selectedPosts = globalBlogData.filter(post => {
-                    const catName = post.categories ? post.categories.join(" ").toLowerCase() : "";
-                    const isCorrectRoom = catInfo.roomKeywords.some(kw => catName.includes(kw.toLowerCase()));
-                    if (!isCorrectRoom) return false;
- 
-                    const targetText = (post.title + " " + catName).toLowerCase();
-                    return catInfo.expandedKeywords.some(keyword => targetText.includes(keyword.toLowerCase()));
-                }).slice(0, 6); // 단일 카테고리는 최대 6개 노출
- 
-                selectedPosts.forEach(p => p.customLabel = catInfo.label);
+
+            // 1. 자체 누적 칼럼 필터링
+            const localCards = document.querySelectorAll('.local-case-card');
+            let visibleLocalCount = 0;
+
+            localCards.forEach(card => {
+                const cardCat = card.getAttribute('data-category');
+                const searchable = (card.textContent + ' ' + (card.getAttribute('data-keywords') || '')).toLowerCase();
+
+                const matchCat = (currentCat === 'all' || cardCat === currentCat);
+                const matchQuery = (!query || searchable.includes(query));
+
+                if (matchCat && matchQuery) {
+                    card.classList.remove('hidden');
+                    visibleLocalCount++;
+                } else {
+                    card.classList.add('hidden');
+                }
+            });
+
+            const badge = document.getElementById('local-count-badge');
+            if (badge) badge.textContent = `총 ${visibleLocalCount}건`;
+
+            const localEmpty = document.getElementById('local-empty-msg');
+            if (localEmpty) {
+                if (visibleLocalCount === 0) localEmpty.classList.remove('hidden');
+                else localEmpty.classList.add('hidden');
             }
- 
-            // 결과 렌더링
-            if (selectedPosts.length === 0) {
-                container.innerHTML = '<p class="text-slate-500 text-sm text-center py-10 border border-slate-200 rounded-xl bg-white">선택하신 분야의 최신 수임 사례가 없습니다.</p>';
+
+            // 2. 네이버 블로그 사례 필터링 렌더링
+            renderBlogCases(query);
+        }
+
+        function renderBlogCases(query) {
+            const container = document.getElementById('blog-cases-container');
+            if (!container) return;
+
+            if (fetchedBlogPosts.length === 0) return;
+
+            const filtered = fetchedBlogPosts.filter(item => {
+                const matchCat = (currentCat === 'all' || item.catKey === currentCat);
+                const searchable = (item.title + ' ' + item.description + ' ' + item.label).toLowerCase();
+                const matchQuery = (!query || searchable.includes(query));
+                return matchCat && matchQuery;
+            });
+
+            if (filtered.length === 0) {
+                container.innerHTML = `
+                    <div class="bg-white rounded-2xl p-8 border border-slate-200 text-center text-slate-500 text-sm">
+                        선택하신 조건과 일치하는 블로그 최신 사례가 없습니다.
+                    </div>
+                `;
                 return;
             }
- 
-            selectedPosts.forEach((post) => {
-                let tmp = document.createElement("DIV");
-                tmp.innerHTML = post.description;
-                let summary = tmp.textContent || tmp.innerText || "";
-                summary = summary.replace(/\s+/g, ' ').trim();
-                if (summary.length > 320) {
-                    summary = summary.substring(0, 320) + "...";
-                }
- 
-                let pubDate = post.pubDate ? post.pubDate.split(' ')[0] : '';
- 
+
+            container.innerHTML = '';
+            filtered.forEach(post => {
                 const cardHtml = `
                     <article class="bg-white rounded-2xl p-6 md:p-8 border border-slate-200 shadow-sm hover:shadow-md transition">
                         <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
-                            <span class="bg-brand-light text-brand text-xs font-bold px-3 py-1 rounded-md">${post.customLabel}</span>
-                            <span class="text-xs text-slate-400 font-medium">${pubDate}</span>
+                            <span class="bg-brand-light text-brand text-xs font-bold px-3 py-1 rounded-md">${post.label}</span>
+                            <span class="text-xs text-slate-400 font-medium">${post.pubDate || ''}</span>
                         </div>
-                        
-                        <h4 class="text-lg md:text-xl font-bold text-slate-900 mb-4 leading-snug break-keep">${post.title}</h4>
-                        
+                        <h3 class="text-lg md:text-xl font-bold text-slate-900 mb-4 leading-snug break-keep">${post.title}</h3>
                         <div class="bg-slate-50/80 p-5 rounded-xl border border-slate-100 mb-6">
-                            <p class="text-slate-600 text-xs md:text-sm leading-relaxed break-keep font-normal">${summary}</p>
+                            <p class="text-slate-600 text-sm leading-relaxed break-keep font-normal">${post.description}</p>
                         </div>
- 
                         <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between pt-4 border-t border-slate-100 gap-3">
-                            <span class="text-xs text-slate-400">※ 본 내용은 블로그 요약본입니다. 전체 진행 과정 및 상세 검토 사항은 원문에서 확인하실 수 있습니다.</span>
+                            <span class="text-[11px] text-slate-400">※ 본 내용은 블로그 요약본입니다. 전체 진행 과정은 원문에서 확인하실 수 있습니다.</span>
                             <a href="${post.link}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs md:text-sm font-bold text-brand hover:underline flex-shrink-0">
-                                <span>블로그에서 전체 내용 보기</span>
+                                <span>블로그 원문 보기</span>
                                 <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
                             </a>
                         </div>
                     </article>
                 `;
-                container.innerHTML += cardHtml;
+                container.insertAdjacentHTML('beforeend', cardHtml);
             });
         }
+
+        document.addEventListener("DOMContentLoaded", function() {
+            const container = document.getElementById('blog-cases-container');
+            const fetchCategories = [
+                { catKey: 'cat1', categoryNos: ['56'], label: '외국인 투자·비자' },
+                { catKey: 'cat2', categoryNos: ['67'], label: '의료분야·각종 인허가' },
+                { catKey: 'cat3', categoryNos: ['58', '59'], label: '행정처분·군인징계' },
+                { catKey: 'cat4', categoryNos: ['46'], label: '행정·법률 번역·인증' }
+            ];
+
+            Promise.all(
+                fetchCategories.map(cat =>
+                    Promise.all(
+                        cat.categoryNos.map(no =>
+                            fetch(`/api/naver-cases?categoryNo=${no}`)
+                                .then(res => res.ok ? res.json() : { items: [] })
+                                .then(data => data.items || [])
+                                .catch(() => [])
+                        )
+                    ).then(arrays => {
+                        let validItems = arrays.flat();
+                        if (cat.catKey === 'cat3') {
+                            const excludeKeywords = ["의료기기", "해썹", "haccp", "제조업", "수입업"];
+                            validItems = validItems.filter(post => {
+                                const targetText = post.title.toLowerCase();
+                                return !excludeKeywords.some(kw => targetText.includes(kw));
+                            });
+                        }
+                        validItems.sort((a, b) => {
+                            const getLogNo = link => {
+                                const m = link.match(/\/(\d+)$/);
+                                return m ? Number(m[1]) : 0;
+                            };
+                            return getLogNo(b.link) - getLogNo(a.link);
+                        });
+                        return validItems.slice(0, 3).map(post => ({
+                            ...post,
+                            catKey: cat.catKey,
+                            label: cat.label
+                        }));
+                    })
+                )
+            ).then(results => {
+                fetchedBlogPosts = results.flat();
+                if (fetchedBlogPosts.length === 0 && container) {
+                    container.innerHTML = `
+                        <div class="bg-white rounded-2xl p-8 border border-slate-200 text-center">
+                            <p class="text-slate-600 text-sm mb-4">네이버 블로그에서 최신 사례를 직접 확인해 보세요.</p>
+                            <a href="https://blog.naver.com/juuudy_" target="_blank" class="inline-block bg-brand text-white font-bold px-6 py-2 rounded-lg text-xs shadow">공식 블로그 방문하기</a>
+                        </div>
+                    `;
+                    return;
+                }
+                applyCaseFilters();
+            }).catch(() => {
+                if (container) {
+                    container.innerHTML = '<p class="text-slate-500 text-sm text-center py-10">블로그 사례를 불러오는 중 오류가 발생했습니다.</p>';
+                }
+            });
+        });
     </script>
 
-    <!-- 채널톡 플러그인 연동 스크립트 -->
+    <!-- 채널톡 플러그인 -->
     <script>
       (function() {
         var w = window;
-        if (w.ChannelIO) {
-          return w.console.error("ChannelIO script included twice.");
-        }
-        var ch = function() {
-          ch.c(arguments);
-        };
-        ch.q = [];
-        ch.c = function(args) {
-          ch.q.push(args);
-        };
+        if (w.ChannelIO) return;
+        var ch = function() { ch.c(arguments); };
+        ch.q = []; ch.c = function(args) { ch.q.push(args); };
         w.ChannelIO = ch;
         function l() {
-          if (w.ChannelIOInitialized) {
-            return;
-          }
+          if (w.ChannelIOInitialized) return;
           w.ChannelIOInitialized = true;
           var s = document.createElement("script");
-          s.type = "text/javascript";
-          s.async = true;
+          s.type = "text/javascript"; s.async = true;
           s.src = "https://cdn.channel.io/plugin/ch-plugin-web.js";
           var x = document.getElementsByTagName("script")[0];
-          if (x.parentNode) {
-            x.parentNode.insertBefore(s, x);
-          }
+          if (x.parentNode) x.parentNode.insertBefore(s, x);
         }
-        if (document.readyState === "complete") {
-          l();
-        } else {
-          w.addEventListener("DOMContentLoaded", l);
-          w.addEventListener("load", l);
-        }
+        if (document.readyState === "complete") l();
+        else { w.addEventListener("DOMContentLoaded", l); w.addEventListener("load", l); }
       })();
-
-      ChannelIO('boot', {
-        "pluginKey": "f436e58a-598d-460b-860c-8c4f997b8b6e"
-      });
+      ChannelIO('boot', { "pluginKey": "f436e58a-598d-460b-860c-8c4f997b8b6e" });
     </script>
 
-    <!-- 현재 페이지 직통 링크 복사 스크립트 -->
+    <!-- 페이지 링크 복사 스크립트 -->
     <script>
       function copyPageLink(btn) {
         const url = window.location.href;
@@ -566,5 +633,6 @@
         cb();
       }
     </script>
+    <script src="/search-modal.js"></script>
 </body>
 </html>

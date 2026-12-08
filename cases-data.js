@@ -239,5 +239,15 @@ window.ON_CASES_DATA = [
     summary: "해외 파트너사와 체결한 영문 유통계약서·수입계약서를 국내 관공서·은행 등에 제출할 때 필요한 국가자격 외국어번역행정사 국문 번역 및 번역확인증명서 발급 사례.",
     url: "/cases/case-23.html",
     keywords: "해외유통계약서 계약서번역 번역확인증명서 수입계약서 공인번역"
+  },
+  {
+    id: "case-24",
+    category: "translation",
+    categoryLabel: "행정 · 법률 번역 · 인증",
+    badge: "부모여행동의서 · 긴급발급",
+    title: "[부모여행동의서 · 공인번역] 이혼 가정 미성년자 해외여행 동의서(Parental Consent Letter) 출국 전날 긴급 발급 사례",
+    summary: "이혼 후 단독친권자 부모의 동의를 받아 비친권자 부모가 미성년 자녀와 해외여행을 떠날 때 필수인 국·영문 부모여행동의서, 사실확인증명서, 기본·가족관계증명서(상세) 번역확인증명서 긴급 발급 사례.",
+    url: "/cases/case-24.html",
+    keywords: "부모여행동의서 미성년자해외여행동의서 ParentalConsentLetter 단독친권 사실확인증명서 번역확인증명서 긴급번역"
   }
 ];

@@ -55,16 +55,13 @@
         }
 
         function changeLanguage(langCode) {
-            // 현재 페이지의 기본 언어 자동 인식 (한국어 페이지면 'ko', 영문 페이지면 'en')
             const baseLang = document.documentElement.getAttribute('lang') || 'ko';
 
             if (langCode === baseLang) {
-                // 원래 페이지 언어 버튼을 누르면: 번역을 풀고 원본으로 복귀 (새로고침)
                 document.cookie = "googtrans=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;";
                 document.cookie = "googtrans=; expires=Thu, 01 Jan 1970 00:00:00 UTC; domain=" + location.hostname + "; path=/;";
                 location.reload();
             } else {
-                // 다른 언어 버튼을 누르면: 페이지 이동 없이 구글 번역기만 돌림
                 const select = document.querySelector('.goog-te-combo');
                 if (select) { 
                     select.value = langCode; 
@@ -151,20 +148,26 @@
                 </div>
             </a>
 
-            <div class="flex items-center gap-4 w-full md:w-auto justify-between md:justify-end">
-                <nav class="hidden lg:flex gap-8 text-sm font-medium text-slate-600 mr-2">
-                    <a href="about.html" class="hover:text-brand transition">사무소 소개</a>
-                    <a href="index.html#services" class="text-brand font-bold">전문 분야</a>
-                    <a href="index.html#cases" class="hover:text-brand transition">업무 사례</a>
-                    <a href="contact.html#inquiry-form" class="hover:text-brand transition">상담 문의</a>
+            <div class="flex items-center gap-3 w-full md:w-auto justify-between md:justify-end">
+                <nav class="hidden lg:flex gap-6 text-sm font-medium text-slate-600 mr-1">
+                    <a href="about.html" class="hover:text-brand transition py-1 whitespace-nowrap">사무소 소개</a>
+                    <a href="index.html#services" class="text-brand font-bold py-1 whitespace-nowrap">전문 분야</a>
+                    <a href="cases.html" class="hover:text-brand transition py-1 whitespace-nowrap">업무 사례·칼럼</a>
+                    <a href="faq.html" class="hover:text-brand transition py-1 whitespace-nowrap">자주 묻는 질문</a>
                 </nav>
 
-                <div class="flex items-center gap-2.5">
-                    <div class="flex items-center gap-1 bg-slate-100 p-1 rounded-lg text-xs font-semibold flex-shrink-0">
-                        <button onclick="changeLanguage('ko')" data-lang="ko" class="lang-btn bg-white text-slate-900 px-2.5 py-1 rounded shadow-sm transition font-bold">KR</button>
-                        <button onclick="changeLanguage('en')" data-lang="en" class="lang-btn text-slate-500 hover:text-slate-900 px-2 py-1 transition font-medium">EN</button>
-                        <button onclick="changeLanguage('zh-CN')" data-lang="zh-CN" class="lang-btn text-slate-500 hover:text-slate-900 px-2 py-1 transition font-medium">CN</button>
-                        <button onclick="changeLanguage('ja')" data-lang="ja" class="lang-btn text-slate-500 hover:text-slate-900 px-2 py-1 transition font-medium">JP</button>
+                <div class="flex items-center gap-2">
+                    <!-- 전역 통합 검색 버튼 (돋보기 + 미니 검색창 스타일) -->
+                    <button onclick="openGlobalSearch()" type="button" title="사이트 통합 검색 (Ctrl+K)" class="bg-slate-50 hover:bg-slate-100 text-slate-500 px-3 py-1.5 rounded-lg border border-slate-200 hover:border-brand/50 transition cursor-pointer flex items-center gap-2 text-xs font-medium whitespace-nowrap flex-shrink-0">
+                        <svg class="w-3.5 h-3.5 text-brand flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
+                        <span class="hidden sm:inline pr-1">검색</span>
+                    </button>
+
+                    <div class="flex items-center gap-1 bg-slate-100 p-1 rounded-lg text-xs font-semibold flex-shrink-0 notranslate">
+                        <button onclick="changeLanguage('ko')" data-lang="ko" class="lang-btn bg-white text-slate-900 px-2 py-1 rounded shadow-sm transition font-bold">KR</button>
+                        <button onclick="changeLanguage('en')" data-lang="en" class="lang-btn text-slate-500 hover:text-slate-900 px-1.5 py-1 transition font-medium">EN</button>
+                        <button onclick="changeLanguage('zh-CN')" data-lang="zh-CN" class="lang-btn text-slate-500 hover:text-slate-900 px-1.5 py-1 transition font-medium">CN</button>
+                        <button onclick="changeLanguage('ja')" data-lang="ja" class="lang-btn text-slate-500 hover:text-slate-900 px-1.5 py-1 transition font-medium">JP</button>
                     </div>
 
                     <a href="contact.html#inquiry-form" class="bg-brand text-white text-xs md:text-sm font-bold px-3.5 py-1.5 md:px-4 md:py-1.5 rounded-lg shadow-sm hover:bg-brand-hover transition flex items-center gap-1.5 whitespace-nowrap">
@@ -359,7 +362,7 @@
                 <span class="text-brand font-bold text-xs uppercase tracking-widest">Case Studies</span>
                 <h3 class="text-xl md:text-2xl font-bold text-slate-900 mt-1">의료분야 · 인허가 최근 사례</h3>
             </div>
-            <a href="https://blog.naver.com/PostList.naver?blogId=juuudy_&from=postList&categoryNo=67" target="_blank" class="text-brand font-bold text-xs md:text-sm hover:underline">블로그 전체 사례 보기 &rarr;</a>
+            <a href="cases.html" class="text-brand font-bold text-xs md:text-sm hover:underline">전체 사례 및 칼럼 보기 &rarr;</a>
         </div>
 
         <!-- 1열 세로 리스트형 컨테이너 -->
@@ -446,13 +449,15 @@
                 <span class="hover:text-brand cursor-pointer">아포스티유·영사확인</span>
                 <span class="hover:text-brand cursor-pointer">기업·법률서류 번역</span>
                 <a href="https://blog.naver.com/juuudy_" target="_blank" class="text-brand font-medium hover:underline ml-auto flex items-center gap-1">
-                    블로그 바로가기 <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                    블로그 바로가기 <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
                 </a>
             </div>
 
             <div class="flex flex-col md:flex-row justify-between items-center text-xs text-slate-400 border-t border-slate-200 pt-6">
                 <p class="notranslate">&copy; 2026 Certified Public Translation & Administrative Attorneys Office ON:ON. All rights reserved.</p>
                 <div class="flex gap-4 mt-4 md:mt-0">
+                    <a href="cases.html" class="hover:text-slate-600">업무 사례·칼럼</a>
+                    <a href="faq.html" class="hover:text-slate-600">자주 묻는 질문</a>
                     <a href="privacy.html" class="hover:text-slate-600">개인정보처리방침</a>
                     <a href="terms.html" class="hover:text-slate-600">이용약관</a>
                 </div>
@@ -466,7 +471,6 @@
             const container = document.getElementById('service2-posts-container');
             if (!container) return;
 
-            // 67번(의료/인허가) API 호출
             fetch('/api/naver-cases?categoryNo=67')
                 .then(response => {
                     if (!response.ok) throw new Error('API 호출 에러');
@@ -482,7 +486,6 @@
                         return !excludeKeywords.some(kw => targetText.includes(kw.toLowerCase()));
                     });
 
-                    // 최대 3개 자르기
                     const displayPosts = safePosts.slice(0, 3);
 
                     if (!displayPosts || displayPosts.length === 0) {
@@ -490,7 +493,6 @@
                         return;
                     }
 
-                    // 1열 세로 배열에 맞춘 넓은 카드 구조 적용
                     displayPosts.forEach(post => {
                         let categoryName = "의료·인허가 사례";
                         let pubDate = post.pubDate || '';
@@ -620,5 +622,6 @@
         cb();
       }
     </script>
+    <script src="/search-modal.js"></script>
 </body>
 </html>

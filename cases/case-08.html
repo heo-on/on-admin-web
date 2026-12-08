@@ -1,1 +1,411 @@
+<!DOCTYPE html>
+<html lang="ko" data-lang="ko" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="index, follow">
+    <title>[의료기기 인허가] 1등급 품목신고 vs 2등급 인증·식약처 허가 기준 및 절차 총정리 | 행정사사무소 온:ON</title>
+    <meta name="description" content="의료기기 수입·제조업 허가부터 1등급(돋보기안경 등) NIDS 품목신고, 2등급(전자·적외선 체온계, 저주파자극기 등) NIDS 인증과 식약처 임상자료 심사 허가가 갈리는 핵심 기준 및 구비서류 정리.">
+    <link rel="canonical" href="https://on-admin.com/cases/case-08.html">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="[의료기기 인허가] 1등급 품목신고 vs 2등급 인증·식약처 허가 기준 및 절차 총정리 | 행정사사무소 온:ON">
+    <meta property="og:description" content="같은 2등급 의료기기라도 왜 어떤 제품은 NIDS 인증, 어떤 제품은 식약처 허가를 받을까요? 업허가부터 품질책임자, 기술문서, 5년 갱신까지 실무 핵심 정리.">
+    <meta property="og:image" content="https://on-admin.com/og-image.png">
+    <meta property="og:url" content="https://on-admin.com/cases/case-08.html">
+    <link rel="icon" type="image/png" href="/logo.png">
 
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            DEFAULT: '#0020A0',
+                            hover: '#001670',
+                            light: '#EEF2FF',
+                            dark: '#0A122A',
+                            footer: '#F8FAFC'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <script type="text/javascript">
+        function googleTranslateElementInit() {
+            new google.translate.TranslateElement({
+                pageLanguage: 'ko',
+                includedLanguages: 'en,zh-CN,ja,ko',
+                autoDisplay: false
+            }, 'google_translate_element');
+        }
+
+        function updateLanguageState(langCode) {
+            document.documentElement.setAttribute('data-lang', langCode);
+            const buttons = document.querySelectorAll('.lang-btn');
+            buttons.forEach(btn => {
+                if (btn.getAttribute('data-lang') === langCode) {
+                    btn.className = 'lang-btn bg-white text-slate-900 px-2 py-1 rounded shadow-sm transition font-bold';
+                } else {
+                    btn.className = 'lang-btn text-slate-500 hover:text-slate-900 px-1.5 py-1 transition font-medium';
+                }
+            });
+
+            const mainTitleElement = document.getElementById('dynamic-main-title');
+            if (mainTitleElement) {
+                if (langCode === 'en') {
+                    mainTitleElement.textContent = 'Certified Public Translation & Administrative Attorneys Office ON:ON';
+                } else if (langCode === 'zh-CN') {
+                    mainTitleElement.textContent = '公认翻译及行政律师事务所 ON:ON';
+                } else if (langCode === 'ja') {
+                    mainTitleElement.textContent = '公認翻訳および行政書士事務所 ON:ON';
+                } else {
+                    mainTitleElement.textContent = '공인번역&일반 행정사사무소 온:ON';
+                }
+            }
+        }
+
+        function changeLanguage(langCode) {
+            const baseLang = document.documentElement.getAttribute('lang') || 'ko';
+            if (langCode === baseLang) {
+                document.cookie = "googtrans=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;";
+                document.cookie = "googtrans=; expires=Thu, 01 Jan 1970 00:00:00 UTC; domain=" + location.hostname + "; path=/;";
+                location.reload();
+            } else {
+                const select = document.querySelector('.goog-te-combo');
+                if (select) {
+                    select.value = langCode;
+                    select.dispatchEvent(new Event('change'));
+                }
+                updateLanguageState(langCode);
+            }
+        }
+
+        document.addEventListener("DOMContentLoaded", function() {
+            let currentLang = 'ko';
+            const match = document.cookie.match(/googtrans=\/[^\/]+\/([a-zA-Z-]+)/);
+            if (match) currentLang = match[1];
+            updateLanguageState(currentLang);
+        });
+    </script>
+    <script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+    <style>
+        .goog-te-banner-frame, iframe.goog-te-banner-frame,
+        .VIpgJd-Z31SFb-M3B12d-sm2Cdf, iframe.skiptranslate {
+            display: none !important;
+            visibility: hidden !important;
+        }
+        body { top: 0px !important; position: static !important; }
+        #google_translate_element { display: none !important; }
+        #goog-gt-tt, .goog-te-balloon-frame { display: none !important; }
+        .goog-text-highlight { background-color: transparent !important; box-shadow: none !important; }
+    </style>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "[의료기기 인허가] 1등급 품목신고 vs 2등급 인증·식약처 허가 기준 및 절차 총정리",
+          "alternativeHeadline": "Korea Medical Device Licensing: Class I Notification vs Class II Certification & MFDS Approval",
+          "description": "의료기기 수입·제조업 허가 요건, 1등급 품목신고와 2등급 NIDS 인증 및 식약처 임상자료 심사 허가 분기 기준, 유효기간 5년 갱신 실무 가이드.",
+          "datePublished": "2026-11-23",
+          "dateModified": "2026-12-08",
+          "author": {
+            "@type": "Person",
+            "name": "허온 (Heo On)",
+            "jobTitle": "대표 행정사"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "공인번역&일반 행정사사무소 온:ON",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://on-admin.com/logo.png"
+            }
+          },
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://on-admin.com/cases/case-08.html"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            { "@type": "ListItem", "position": 1, "name": "홈", "item": "https://on-admin.com/" },
+            { "@type": "ListItem", "position": 2, "name": "업무 사례·실무 칼럼", "item": "https://on-admin.com/cases.html" },
+            { "@type": "ListItem", "position": 3, "name": "의료기기 1·2등급 인허가 기준 및 절차", "item": "https://on-admin.com/cases/case-08.html" }
+          ]
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased break-keep">
+
+    <div id="google_translate_element"></div>
+
+    <!-- 1. 상단 헤더 & 네비게이션 -->
+    <header class="bg-white/95 backdrop-blur-md border-b border-slate-200 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-6 py-3.5 flex flex-col md:flex-row justify-between items-center gap-3 md:gap-0">
+            <a href="/index.html" class="flex items-center gap-3.5 w-full md:w-auto hover:opacity-80 transition cursor-pointer">
+                <img src="/logo.png" alt="행정사사무소 온 로고" class="h-10 w-auto rounded shadow-sm object-contain border border-slate-100">
+                <div class="flex flex-col">
+                    <span id="dynamic-main-title" class="notranslate text-sm md:text-base font-bold text-slate-900 leading-none">공인번역&일반 행정사사무소 온:ON</span>
+                    <span class="notranslate text-[10px] sm:text-[11px] text-slate-500 font-medium tracking-tight mt-1 leading-none block">Certified Public Translation & Administrative Attorneys Office ON:ON</span>
+                </div>
+            </a>
+
+            <div class="flex items-center gap-3 w-full md:w-auto justify-between md:justify-end">
+                <nav class="hidden lg:flex gap-6 text-sm font-medium text-slate-600 mr-1">
+                    <a href="/about.html" class="hover:text-brand transition py-1 whitespace-nowrap">사무소 소개</a>
+                    <a href="/index.html#services" class="hover:text-brand transition py-1 whitespace-nowrap">전문 분야</a>
+                    <a href="/cases.html" class="text-brand font-bold py-1 whitespace-nowrap">업무 사례·칼럼</a>
+                    <a href="/faq.html" class="hover:text-brand transition py-1 whitespace-nowrap">자주 묻는 질문</a>
+                </nav>
+
+                <div class="flex items-center gap-2">
+                    <button onclick="openGlobalSearch()" type="button" title="사이트 통합 검색 (Ctrl+K)" class="bg-slate-50 hover:bg-slate-100 text-slate-500 px-3 py-1.5 rounded-lg border border-slate-200 hover:border-brand/50 transition cursor-pointer flex items-center gap-2 text-xs font-medium whitespace-nowrap flex-shrink-0">
+                        <svg class="w-3.5 h-3.5 text-brand flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
+                        <span class="hidden sm:inline pr-1">검색</span>
+                    </button>
+
+                    <div class="flex items-center gap-1 bg-slate-100 p-1 rounded-lg text-xs font-semibold flex-shrink-0 notranslate">
+                        <button onclick="changeLanguage('ko')" data-lang="ko" class="lang-btn bg-white text-slate-900 px-2 py-1 rounded shadow-sm transition font-bold">KR</button>
+                        <button onclick="changeLanguage('en')" data-lang="en" class="lang-btn text-slate-500 hover:text-slate-900 px-1.5 py-1 transition font-medium">EN</button>
+                        <button onclick="changeLanguage('zh-CN')" data-lang="zh-CN" class="lang-btn text-slate-500 hover:text-slate-900 px-1.5 py-1 transition font-medium">CN</button>
+                        <button onclick="changeLanguage('ja')" data-lang="ja" class="lang-btn text-slate-500 hover:text-slate-900 px-1.5 py-1 transition font-medium">JP</button>
+                    </div>
+
+                    <a href="/contact.html#inquiry-form" class="bg-brand text-white text-xs md:text-sm font-bold px-3.5 py-1.5 rounded-lg shadow-sm hover:bg-brand-hover transition whitespace-nowrap">
+                        상담 문의
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- 2. 브레드크럼 & 아티클 본문 -->
+    <main class="max-w-4xl mx-auto px-6 py-12">
+        <nav class="flex items-center gap-2 text-xs text-slate-500 mb-6">
+            <a href="/index.html" class="hover:text-brand">홈</a>
+            <span>&gt;</span>
+            <a href="/cases.html" class="hover:text-brand">업무 사례·실무 칼럼</a>
+            <span>&gt;</span>
+            <span class="text-brand font-bold">의료기기 인허가</span>
+        </nav>
+
+        <article class="bg-white rounded-3xl border border-slate-200 shadow-sm overflow-hidden">
+            <!-- 상단 타이틀 -->
+            <div class="p-8 md:p-12 border-b border-slate-100 bg-gradient-to-b from-slate-50/80 to-white">
+                <div class="flex flex-wrap items-center gap-2.5 mb-4">
+                    <span class="bg-brand text-white text-xs font-bold px-3 py-1 rounded-full">의료기기 · 식약처</span>
+                    <span class="bg-brand-light text-brand text-xs font-bold px-3 py-1 rounded-full">의료분야 · 각종 인허가</span>
+                    <span class="text-xs text-slate-400">대표 행정사 허온 · 실무 가이드</span>
+                </div>
+                <h1 class="text-2xl md:text-4xl font-extrabold text-slate-900 leading-tight mb-3">
+                    [의료기기 인허가] 1등급 품목신고 vs 2등급 인증·식약처 허가 기준 및 절차 총정리
+                </h1>
+                <p class="text-sm md:text-base text-slate-500 font-medium">
+                    Korea Medical Device Licensing: Class I Notification vs Class II Certification & MFDS Approval
+                </p>
+            </div>
+
+            <!-- 핵심 요약 박스 -->
+            <div class="mx-8 md:mx-12 mt-8 p-6 bg-blue-50/80 border border-blue-200 rounded-2xl">
+                <h2 class="text-sm font-bold text-brand uppercase tracking-wider mb-2">핵심 요약 (Executive Summary)</h2>
+                <p class="text-sm md:text-base text-slate-800 leading-relaxed font-medium">
+                    해외에서 의료기기를 수입하거나 국내 제조해 판매하려면 먼저 <strong>관할 지방식약청에서 업허가(수입업·제조업)</strong>를 받은 뒤, 등급에 따라 <strong>1등급(돋보기안경 등)은 NIDS 품목신고</strong>, <strong>2등급(전자·적외선 체온계 등)은 동등성 여부에 따라 NIDS 인증 또는 식약처 허가</strong>를 받아야 합니다. 모든 신고·인증·허가의 유효기간은 <strong>5년</strong>입니다.
+                </p>
+            </div>
+
+            <!-- 본문 콘텐츠 -->
+            <div class="p-8 md:p-12 space-y-10 text-slate-700 leading-relaxed text-base">
+
+                <!-- 섹션 1 -->
+                <section>
+                    <h2 class="text-xl md:text-2xl font-bold text-slate-900 mb-4 border-l-4 border-brand pl-3">
+                        1. 1단계 공통 관문: 의료기기 수입업·제조업 허가 요건
+                    </h2>
+                    <p class="mb-4">
+                        제품 품목신고·인증을 진행하기 전에 회사 자체가 먼저 지방식품의약품안전청으로부터 <strong>수입업허가(또는 제조업허가)</strong>를 취득해야 합니다.
+                    </p>
+                    <ul class="space-y-2.5 text-sm md:text-base">
+                        <li class="flex items-start gap-2.5"><span class="text-brand font-bold">✓</span><span><strong>품질책임자 선임:</strong> 자연과학·공학 계열 학사, 의공기사·품질경영기사, 의료기기 RA 전문가 등 법정 자격을 갖춘 품질책임자를 두어야 합니다.</span></li>
+                        <li class="flex items-start gap-2.5"><span class="text-brand font-bold">✓</span><span><strong>시설 및 품질관리체계:</strong> 영업소와 제품을 안전하게 보관할 창고 시설, 품질관리체계를 갖추어야 하며, 품질검사를 공인 시험검사기관에 위탁하면 자체 시험실은 생략할 수 있습니다.</span></li>
+                    </ul>
+                </section>
+
+                <!-- 섹션 2 -->
+                <section>
+                    <h2 class="text-xl md:text-2xl font-bold text-slate-900 mb-4 border-l-4 border-brand pl-3">
+                        2. 2단계 품목별 진행 경로: 1등급 신고 vs 2등급 인증·허가
+                    </h2>
+                    <p class="mb-4 text-sm md:text-base">
+                        같은 2등급 의료기기라도 기존 허가·인증 제품과 <strong>본질적으로 동등한지 여부</strong>와 <strong>임상자료·앱 연동(유헬스케어) 기능 유무</strong>에 따라 한국의료기기안전정보원(NIDS) 인증과 식약처 허가로 경로가 갈립니다.
+                    </p>
+
+                    <div class="overflow-x-auto rounded-xl border border-slate-200 my-5">
+                        <table class="w-full text-left border-collapse text-sm">
+                            <thead>
+                                <tr class="bg-slate-100 text-slate-900 border-b border-slate-200">
+                                    <th class="p-3.5 font-bold whitespace-nowrap">구분</th>
+                                    <th class="p-3.5 font-bold">1등급 품목신고</th>
+                                    <th class="p-3.5 font-bold">2등급 품목인증</th>
+                                    <th class="p-3.5 font-bold">2등급 품목허가</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-slate-200">
+                                <tr>
+                                    <td class="p-3.5 font-bold text-slate-700 whitespace-nowrap">대표 품목 예</td>
+                                    <td class="p-3.5 text-slate-800">시력 보정용 돋보기안경(A76010.01)</td>
+                                    <td class="p-3.5 text-slate-800">동등성 인정 전자·적외선 체온계, 저주파자극기</td>
+                                    <td class="p-3.5 text-slate-800">임상자료 심사 필요 체온계, 유헬스케어 체온계</td>
+                                </tr>
+                                <tr class="bg-slate-50/50">
+                                    <td class="p-3.5 font-bold text-slate-700 whitespace-nowrap">심사 기관</td>
+                                    <td class="p-3.5 text-slate-800">한국의료기기안전정보원 (NIDS)</td>
+                                    <td class="p-3.5 text-slate-800">한국의료기기안전정보원 (NIDS)</td>
+                                    <td class="p-3.5 text-brand font-bold">식품의약품안전처 (MFDS)</td>
+                                </tr>
+                                <tr>
+                                    <td class="p-3.5 font-bold text-slate-700 whitespace-nowrap">번호 표기</td>
+                                    <td class="p-3.5 text-slate-800">수신 / 제신 ○○-○○○○호</td>
+                                    <td class="p-3.5 text-slate-800">수인 / 제인 ○○-○○○○호</td>
+                                    <td class="p-3.5 text-slate-800">수허 / 제허 ○○-○○○호</td>
+                                </tr>
+                                <tr class="bg-slate-50/50">
+                                    <td class="p-3.5 font-bold text-slate-700 whitespace-nowrap">GMP / 기술문서</td>
+                                    <td class="p-3.5 text-slate-800">GMP 심사 면제·기술문서 심사 없음</td>
+                                    <td class="p-3.5 text-slate-800">GMP 적합성인정 + 기술문서 심사</td>
+                                    <td class="p-3.5 text-slate-800">GMP 적합성인정 + 기술문서·임상자료 심사</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+
+                <!-- 섹션 3 -->
+                <section>
+                    <h2 class="text-xl md:text-2xl font-bold text-slate-900 mb-4 border-l-4 border-brand pl-3">
+                        3. 기업 준비 기초 자료 체크리스트
+                    </h2>
+                    <div class="overflow-x-auto rounded-xl border border-slate-200">
+                        <table class="w-full text-left border-collapse text-sm">
+                            <thead>
+                                <tr class="bg-slate-100 text-slate-900 border-b border-slate-200">
+                                    <th class="p-3.5 font-bold whitespace-nowrap">단계</th>
+                                    <th class="p-3.5 font-bold">준비 서류</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-slate-200">
+                                <tr>
+                                    <td class="p-3.5 font-bold text-slate-700 whitespace-nowrap">업허가 준비</td>
+                                    <td class="p-3.5 text-slate-800">사업자등록증, 영업소·보관시설 임대차계약서 및 도면·사진, 품질책임자 학력·자격·경력 증빙</td>
+                                </tr>
+                                <tr class="bg-slate-50/50">
+                                    <td class="p-3.5 font-bold text-slate-700 whitespace-nowrap">품목 신고·인증·허가</td>
+                                    <td class="p-3.5 text-slate-800">제품 사진·카탈로그·사용설명서, 해외 제조원 정보(상호·공장 주소), 원재료·사양서, 시험성적서(전기안전·전자파·정확도 등), 임상 정확도 자료(보유 시)</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+
+                <!-- 섹션 4: 실무 팁 -->
+                <section class="bg-slate-900 text-white p-7 md:p-9 rounded-2xl">
+                    <h2 class="text-lg md:text-xl font-bold text-blue-300 mb-4">💡 행정사사무소 온:ON 현장 실무 팁</h2>
+                    <div class="space-y-4 text-sm text-slate-200 leading-relaxed">
+                        <div>
+                            <p class="font-bold text-white mb-1">Tip 1. 첫 선적 전에 반드시 업허가와 품목신고·인증을 끝내세요</p>
+                            <p>인허가 완료 전에 물건이 먼저 입항하면 세관 통관이 보류되어 막대한 창고 보관료가 발생하거나 반송해야 합니다. 또한 해외 제조사 자료가 중국어·영어로 되어 있을 때 국내 품목 고시 명칭과 정확히 매칭·번역해야 보완 지연을 막을 수 있습니다.</p>
+                        </div>
+                        <div class="border-t border-slate-700 pt-4">
+                            <p class="font-bold text-white mb-1">Tip 2. 앱 연동 기능·겸용 제품은 사전 품목분류 질의로 경로를 먼저 확정하세요</p>
+                            <p>스마트폰 앱으로 측정값을 전송하는 기능이나 귀·이마 겸용 측정처럼 복합 기능이 들어가면 2등급 인증이 아닌 유헬스케어 의료기기(식약처 허가)로 분류될 수 있습니다. 시작 전에 정확한 경로를 진단받는 것이 전체 일정의 절반입니다.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <div class="pt-6 border-t border-slate-200 flex justify-between items-center text-sm font-bold">
+                    <a href="/cases/case-07.html" class="px-5 py-3 rounded-xl border border-slate-300 text-slate-700 hover:bg-slate-100 transition">&larr; 이전 글: 카프인증 가이드</a>
+                    <a href="/cases/case-09.html" class="px-5 py-3 rounded-xl bg-brand text-white hover:bg-brand-hover transition">다음 글: 벤처기업인증·연구개발전담부서 &rarr;</a>
+                </div>
+            </div>
+
+            <!-- 하단 상담 CTA 박스 -->
+            <div class="bg-brand-light p-8 md:p-10 border-t border-blue-100 flex flex-col md:flex-row items-center justify-between gap-6">
+                <div>
+                    <h3 class="text-lg md:text-xl font-bold text-slate-900 mb-1">의료기기 수입·제조업 허가부터 품목신고·인증·해외서류 번역까지</h3>
+                    <p class="text-xs md:text-sm text-slate-600">제품 사양서만 보내주시면 등급 분류, 인증·허가 경로 진단, 해외 제조사 서류 공인번역까지 한 번에 진행합니다.</p>
+                </div>
+                <div class="flex flex-wrap gap-3 flex-shrink-0">
+                    <a href="/contact.html#inquiry-form" class="bg-brand hover:bg-brand-hover text-white text-sm font-bold px-6 py-3 rounded-xl shadow transition">1:1 상담 신청하기</a>
+                    <a href="/cases.html" class="bg-white hover:bg-slate-100 text-slate-700 border border-slate-300 text-sm font-bold px-5 py-3 rounded-xl transition">목록으로</a>
+                </div>
+            </div>
+        </article>
+    </main>
+
+    <!-- 3. 푸터 -->
+    <footer class="bg-brand-footer text-slate-600 py-12 px-6 border-t border-slate-200 mt-12">
+        <div class="max-w-7xl mx-auto">
+            <div class="mb-8">
+                <a href="/index.html" class="inline-block hover:opacity-80 transition">
+                    <h2 class="text-xl font-bold text-slate-900 mb-4">공인번역&일반 행정사사무소 온:ON</h2>
+                </a>
+                <div class="flex flex-wrap items-center gap-x-6 gap-y-2 text-sm text-slate-600">
+                    <p>대표 행정사 : 허온(Heo On)</p>
+                    <span class="hidden md:inline text-slate-300">|</span>
+                    <p>사업자등록번호 : 889-22-02024</p>
+                    <span class="hidden md:inline text-slate-300">|</span>
+                    <p>주소 : 서울특별시 강서구 공항대로 168, 8층 813호 , 마곡 747타워 (우편번호: 07807)</p>
+                </div>
+                <div class="flex flex-wrap items-center gap-x-6 gap-y-2 text-sm text-slate-600 mt-2">
+                    <p>이메일 : on@on-admin.com</p>
+                    <span class="hidden md:inline text-slate-300">|</span>
+                    <p>전화 : 010-7905-2506</p>
+                    <span class="hidden md:inline text-slate-300">|</span>
+                    <p>팩스 : 050-4414-2506</p>
+                </div>
+            </div>
+            <div class="flex flex-col md:flex-row justify-between items-center text-xs text-slate-400 border-t border-slate-200 pt-6">
+                <p class="notranslate">&copy; 2026 Certified Public Translation & Administrative Attorneys Office ON:ON. All rights reserved.</p>
+                <div class="flex gap-4 mt-4 md:mt-0">
+                    <a href="/cases.html" class="hover:text-slate-600">업무 사례·칼럼</a>
+                    <a href="/faq.html" class="hover:text-slate-600">자주 묻는 질문</a>
+                    <a href="/privacy.html" class="hover:text-slate-600">개인정보처리방침</a>
+                    <a href="/terms.html" class="hover:text-slate-600">이용약관</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+      (function() {
+        var w = window;
+        if (w.ChannelIO) return;
+        var ch = function() { ch.c(arguments); };
+        ch.q = []; ch.c = function(args) { ch.q.push(args); };
+        w.ChannelIO = ch;
+        function l() {
+          if (w.ChannelIOInitialized) return;
+          w.ChannelIOInitialized = true;
+          var s = document.createElement("script");
+          s.type = "text/javascript"; s.async = true;
+          s.src = "https://cdn.channel.io/plugin/ch-plugin-web.js";
+          var x = document.getElementsByTagName("script")[0];
+          if (x.parentNode) x.parentNode.insertBefore(s, x);
+        }
+        if (document.readyState === "complete") l();
+        else { w.addEventListener("DOMContentLoaded", l); w.addEventListener("load", l); }
+      })();
+      ChannelIO('boot', { "pluginKey": "f436e58a-598d-460b-860c-8c4f997b8b6e" });
+    </script>
+    <script src="/search-modal.js"></script>
+</body>
+</html>

@@ -24,7 +24,6 @@
     <meta property="og:description" content="성공적인 글로벌 비즈니스를 위해 '온' 힘을 다합니다. 외국인 투자법인 설립부터 D-8·E-7 비자 발급까지 원스톱 대행.">
     <meta property="og:image" content="https://on-admin.com/og-image.png">
     <meta property="og:url" content="https://on-admin.com/service1.html">
-    <!-- 파비콘(로고) 설정 -->
     <link rel="icon" type="image/png" href="logo.png">
 
     <script src="https://cdn.tailwindcss.com"></script>
@@ -134,19 +133,25 @@
                     <span class="notranslate text-[10px] sm:text-[11px] text-slate-500 font-medium tracking-tight mt-1 leading-none block">Certified Public Translation & Administrative Attorneys Office ON:ON</span>
                 </div>
             </a>
-            <div class="flex items-center gap-4 w-full md:w-auto justify-between md:justify-end">
-                <nav class="hidden lg:flex gap-8 text-sm font-medium text-slate-600 mr-2">
-                    <a href="about.html" class="hover:text-brand transition py-1"><span class="notranslate">사무소 소개</span></a>
-                    <a href="index.html#services" class="text-brand font-bold py-1"><span class="notranslate">전문 분야</span></a>
-                    <a href="index.html#cases" class="hover:text-brand transition py-1"><span class="notranslate">업무 사례</span></a>
-                    <a href="contact.html#inquiry-form" class="hover:text-brand transition py-1"><span class="notranslate">상담 문의</span></a>
+            <div class="flex items-center gap-3 w-full md:w-auto justify-between md:justify-end">
+                <nav class="hidden lg:flex gap-6 text-sm font-medium text-slate-600 mr-1">
+                    <a href="about.html" class="hover:text-brand transition py-1 whitespace-nowrap">사무소 소개</a>
+                    <a href="index.html#services" class="text-brand font-bold py-1 whitespace-nowrap">전문 분야</a>
+                    <a href="cases.html" class="hover:text-brand transition py-1 whitespace-nowrap">업무 사례·칼럼</a>
+                    <a href="faq.html" class="hover:text-brand transition py-1 whitespace-nowrap">자주 묻는 질문</a>
                 </nav>
-                <div class="flex items-center gap-2.5">
-                    <div class="flex items-center gap-1 bg-slate-100 p-1 rounded-lg text-xs font-semibold flex-shrink-0">
-                        <button onclick="changeLanguage('ko')" data-lang="ko" class="lang-btn bg-white text-slate-900 px-2.5 py-1 rounded shadow-sm transition font-bold">KR</button>
-                        <button onclick="changeLanguage('en')" data-lang="en" class="lang-btn text-slate-500 hover:text-slate-900 px-2 py-1 transition font-medium">EN</button>
-                        <button onclick="changeLanguage('zh-CN')" data-lang="zh-CN" class="lang-btn text-slate-500 hover:text-slate-900 px-2 py-1 transition font-medium">CN</button>
-                        <button onclick="changeLanguage('ja')" data-lang="ja" class="lang-btn text-slate-500 hover:text-slate-900 px-2 py-1 transition font-medium">JP</button>
+                <div class="flex items-center gap-2">
+                    <!-- 전역 통합 검색 버튼 (돋보기 + 미니 검색창 스타일) --> 
+                        <button onclick="openGlobalSearch()" type="button" title="사이트 통합 검색 (Ctrl+K)" class="bg-slate-50 hover:bg-slate-100 text-slate-500 px-3 py-1.5 rounded-lg border border-slate-200 hover:border-brand/50 transition cursor-pointer flex items-center gap-2 text-xs font-medium whitespace-nowrap flex-shrink-0">
+                            <svg class="w-3.5 h-3.5 text-brand flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
+                            <span class="hidden sm:inline pr-1">검색</span>
+                    </button>
+
+                    <div class="flex items-center gap-1 bg-slate-100 p-1 rounded-lg text-xs font-semibold flex-shrink-0 notranslate">
+                        <button onclick="changeLanguage('ko')" data-lang="ko" class="lang-btn bg-white text-slate-900 px-2 py-1 rounded shadow-sm transition font-bold">KR</button>
+                        <button onclick="changeLanguage('en')" data-lang="en" class="lang-btn text-slate-500 hover:text-slate-900 px-1.5 py-1 transition font-medium">EN</button>
+                        <button onclick="changeLanguage('zh-CN')" data-lang="zh-CN" class="lang-btn text-slate-500 hover:text-slate-900 px-1.5 py-1 transition font-medium">CN</button>
+                        <button onclick="changeLanguage('ja')" data-lang="ja" class="lang-btn text-slate-500 hover:text-slate-900 px-1.5 py-1 transition font-medium">JP</button>
                     </div>
                     <a href="contact.html#inquiry-form" class="bg-brand text-white text-xs md:text-sm font-bold px-3.5 py-1.5 md:px-4 md:py-1.5 rounded-lg shadow-sm hover:bg-brand-hover transition flex items-center gap-1.5 whitespace-nowrap">
                         <svg class="w-3.5 h-3.5 hidden sm:block" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
@@ -364,7 +369,7 @@
                 <span class="text-brand font-bold text-xs uppercase tracking-widest">Case Studies</span>
                 <h3 class="text-xl md:text-2xl font-bold text-slate-900 mt-1">외국인 투자·비자 최신 수임 사례</h3>
             </div>
-            <a href="https://blog.naver.com/juuudy_" target="_blank" class="text-brand text-xs md:text-sm font-bold hover:underline">전체 블로그 사례 보기 &rarr;</a>
+            <a href="cases.html" class="text-brand text-xs md:text-sm font-bold hover:underline">전체 사례 및 칼럼 보기 &rarr;</a>
         </div>
         <div id="service-cases-container" class="grid grid-cols-1 gap-6">
             <div class="col-span-full bg-white rounded-2xl p-8 border border-slate-200 text-center text-slate-400 font-medium text-sm">
@@ -471,6 +476,8 @@
             <div class="flex flex-col md:flex-row justify-between items-center text-xs text-slate-400 border-t border-slate-200 pt-6">
                 <p class="notranslate">&copy; 2026 Certified Public Translation & Administrative Attorneys Office ON:ON. All rights reserved.</p>
                 <div class="flex gap-4 mt-4 md:mt-0">
+                    <a href="cases.html" class="hover:text-slate-600">업무 사례·칼럼</a>
+                    <a href="faq.html" class="hover:text-slate-600">자주 묻는 질문</a>
                     <a href="privacy.html" class="hover:text-slate-600">개인정보처리방침</a>
                     <a href="terms.html" class="hover:text-slate-600">이용약관</a>
                 </div>
@@ -552,5 +559,6 @@
         cb();
       }
     </script>
+    <script src="/search-modal.js"></script>
 </body>
 </html>

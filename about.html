@@ -56,16 +56,13 @@
         }
  
         function changeLanguage(langCode) {
-            // 현재 페이지의 기본 언어 자동 인식 (한국어 페이지면 'ko', 영문 페이지면 'en')
             const baseLang = document.documentElement.getAttribute('lang') || 'ko';
 
             if (langCode === baseLang) {
-                // 원래 페이지 언어 버튼을 누르면: 번역을 풀고 원본으로 복귀 (새로고침)
                 document.cookie = "googtrans=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;";
                 document.cookie = "googtrans=; expires=Thu, 01 Jan 1970 00:00:00 UTC; domain=" + location.hostname + "; path=/;";
                 location.reload();
             } else {
-                // 다른 언어 버튼을 누르면: 페이지 이동 없이 구글 번역기만 돌림
                 const select = document.querySelector('.goog-te-combo');
                 if (select) { 
                     select.value = langCode; 
@@ -133,20 +130,26 @@
                 </div>
             </a>
  
-            <div class="flex items-center gap-4 w-full md:w-auto justify-between md:justify-end">
-                <nav class="hidden lg:flex gap-8 text-sm font-medium text-slate-600 mr-2">
-                    <a href="about.html" class="text-brand font-bold">사무소 소개</a>
-                    <a href="index.html#services" class="hover:text-brand transition">전문 분야</a>
-                    <a href="index.html#cases" class="hover:text-brand transition">업무 사례</a>
-                    <a href="index.html#guide" class="hover:text-brand transition">상담 문의</a>
+            <div class="flex items-center gap-3 w-full md:w-auto justify-between md:justify-end">
+                <nav class="hidden lg:flex gap-6 text-sm font-medium text-slate-600 mr-1">
+                    <a href="about.html" class="text-brand font-bold py-1 whitespace-nowrap">사무소 소개</a>
+                    <a href="index.html#services" class="hover:text-brand transition py-1 whitespace-nowrap">전문 분야</a>
+                    <a href="cases.html" class="hover:text-brand transition py-1 whitespace-nowrap">업무 사례·칼럼</a>
+                    <a href="faq.html" class="hover:text-brand transition py-1 whitespace-nowrap">자주 묻는 질문</a>
                 </nav>
  
-                <div class="flex items-center gap-2.5">
-                    <div class="flex items-center gap-1 bg-slate-100 p-1 rounded-lg text-xs font-semibold flex-shrink-0">
-                        <button onclick="changeLanguage('ko')" data-lang="ko" class="lang-btn bg-white text-slate-900 px-2.5 py-1 rounded shadow-sm transition font-bold">KR</button>
-                        <button onclick="changeLanguage('en')" data-lang="en" class="lang-btn text-slate-500 hover:text-slate-900 px-2 py-1 transition font-medium">EN</button>
-                        <button onclick="changeLanguage('zh-CN')" data-lang="zh-CN" class="lang-btn text-slate-500 hover:text-slate-900 px-2 py-1 transition font-medium">CN</button>
-                        <button onclick="changeLanguage('ja')" data-lang="ja" class="lang-btn text-slate-500 hover:text-slate-900 px-2 py-1 transition font-medium">JP</button>
+                <div class="flex items-center gap-2">
+                    <!-- 전역 통합 검색 버튼 -->
+                    <button onclick="openGlobalSearch()" type="button" title="사이트 통합 검색" class="bg-slate-100 hover:bg-slate-200 text-slate-700 p-2 rounded-lg border border-slate-200 transition cursor-pointer flex items-center gap-1.5 text-xs font-bold">
+                        <svg class="w-4 h-4 text-brand flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
+                        <span class="hidden sm:inline">통합검색</span>
+                    </button>
+
+                    <div class="flex items-center gap-1 bg-slate-100 p-1 rounded-lg text-xs font-semibold flex-shrink-0 notranslate">
+                        <button onclick="changeLanguage('ko')" data-lang="ko" class="lang-btn bg-white text-slate-900 px-2 py-1 rounded shadow-sm transition font-bold">KR</button>
+                        <button onclick="changeLanguage('en')" data-lang="en" class="lang-btn text-slate-500 hover:text-slate-900 px-1.5 py-1 transition font-medium">EN</button>
+                        <button onclick="changeLanguage('zh-CN')" data-lang="zh-CN" class="lang-btn text-slate-500 hover:text-slate-900 px-1.5 py-1 transition font-medium">CN</button>
+                        <button onclick="changeLanguage('ja')" data-lang="ja" class="lang-btn text-slate-500 hover:text-slate-900 px-1.5 py-1 transition font-medium">JP</button>
                     </div>
  
                     <a href="contact.html#inquiry-form" class="bg-brand text-white text-xs md:text-sm font-bold px-3.5 py-1.5 md:px-4 md:py-1.5 rounded-lg shadow-sm hover:bg-brand-hover transition flex items-center gap-1.5 whitespace-nowrap">
@@ -282,7 +285,7 @@
         </div>
     </section>
  
-    <!-- 5. CONTACT & GUIDE (💡 scroll-mt-32 및 소통/미디어 채널 분리) -->
+    <!-- 5. CONTACT & GUIDE -->
     <section id="guide" class="py-16 px-6 max-w-7xl mx-auto mb-10 scroll-mt-32">
         <div class="text-center mb-16">
             <span class="text-brand font-bold text-sm tracking-widest uppercase">Contact & Guide</span>
@@ -313,7 +316,7 @@
             </div>
         </div>
  
-        <!-- 💡 소통 채널 분리 -->
+        <!-- 소통 채널 -->
         <div class="bg-slate-50 p-6 md:p-10 rounded-2xl border border-slate-200 shadow-inner mb-8">
             <h3 class="text-lg font-bold text-slate-900 mb-8 text-center">빠르고 편리한 소통 채널</h3>
             
@@ -347,7 +350,7 @@
             </div>
         </div>
  
-        <!-- 💡 미디어 채널 분리 (bg-slate-50 + shadow-inner 디자인 완벽 통일) -->
+        <!-- 미디어 채널 -->
         <div class="bg-slate-50 p-6 md:p-10 rounded-2xl border border-slate-200 shadow-inner">
             <h3 class="text-lg font-bold text-slate-900 mb-2 text-center">ON:ON 공식 미디어 채널</h3>
             <p class="text-xs md:text-sm text-slate-500 text-center mb-8">행정사사무소 온:ON의 생생한 업무 현장과 최신 소식을 영상으로 만나보세요.</p>
@@ -419,6 +422,8 @@
             <div class="flex flex-col md:flex-row justify-between items-center text-xs text-slate-400 border-t border-slate-200 pt-6">
                 <p class="notranslate">&copy; 2026 Certified Public Translation & Administrative Attorneys Office ON:ON. All rights reserved.</p>
                 <div class="flex gap-4 mt-4 md:mt-0">
+                    <a href="cases.html" class="hover:text-slate-600">업무 사례·칼럼</a>
+                    <a href="faq.html" class="hover:text-slate-600">자주 묻는 질문</a>
                     <a href="privacy.html" class="hover:text-slate-600">개인정보처리방침</a>
                     <a href="terms.html" class="hover:text-slate-600">이용약관</a>
                 </div>
@@ -500,6 +505,6 @@
         cb();
       }
     </script>
- 
+    <script src="/search-modal.js"></script>
 </body>
 </html>

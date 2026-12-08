@@ -55,16 +55,13 @@
         }
 
         function changeLanguage(langCode) {
-            // 현재 페이지의 기본 언어 자동 인식 (한국어 페이지면 'ko', 영문 페이지면 'en')
             const baseLang = document.documentElement.getAttribute('lang') || 'ko';
 
             if (langCode === baseLang) {
-                // 원래 페이지 언어 버튼을 누르면: 번역을 풀고 원본으로 복귀 (새로고침)
                 document.cookie = "googtrans=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;";
                 document.cookie = "googtrans=; expires=Thu, 01 Jan 1970 00:00:00 UTC; domain=" + location.hostname + "; path=/;";
                 location.reload();
             } else {
-                // 다른 언어 버튼을 누르면: 페이지 이동 없이 구글 번역기만 돌림
                 const select = document.querySelector('.goog-te-combo');
                 if (select) { 
                     select.value = langCode; 
@@ -102,7 +99,6 @@
             width: 100% !important;
         }
 
-        /* 영어 변환 시 작은 영문 상호(.sub-title)가 사라지지 않고 그대로 유지되도록 처리 */
         [data-lang="en"] .kr-title {
             display: none !important;
         }
@@ -115,7 +111,6 @@
             display: none !important;
         }
 
-        /* 일본어/중국어 번역 시 띄어쓰기 없는 문장의 박스 이탈(Overflow) 방지 자동 줄바꿈 강제 스타일 */
         [data-lang="ja"] *, [data-lang="zh-CN"] * {
             word-break: break-all !important;
             overflow-wrap: break-word !important;
@@ -141,41 +136,32 @@
             <a href="index.html" class="flex items-center gap-3.5 w-full md:w-auto hover:opacity-80 transition cursor-pointer">
                 <img src="logo.png" alt="행정사사무소 온 로고" class="h-10 w-auto rounded shadow-sm object-contain border border-slate-100">
                 <div>
-                    <!-- 한국어 타이틀 -->
                     <span class="kr-title text-sm md:text-base font-bold text-slate-900 block leading-none">공인번역&일반 행정사사무소 온:ON</span>
-                    <!-- 영어 타이틀 (번역기 작동 시 표시) -->
                     <span class="en-title notranslate text-sm md:text-base font-bold text-slate-900 leading-none hidden">Certified Public Translation & Administrative Attorneys Office ON:ON</span>
-                    <!-- 영어 작은 상호 (항상 표시) -->
                     <span class="sub-title notranslate text-[10px] sm:text-[11px] text-slate-500 font-medium tracking-tight mt-1 block">Certified Public Translation & Administrative Attorneys Office ON:ON</span>
                 </div>
             </a>
 
-            <div class="flex items-center gap-4 w-full md:w-auto justify-between md:justify-end">
-                <nav class="hidden lg:flex gap-8 text-sm font-medium text-slate-600 mr-2">
-                    <a href="about.html" class="hover:text-brand transition">
-                        <span class="kr-title">사무소 소개</span>
-                        <span class="en-title notranslate hidden">Office Introduction</span>
-                    </a>
-                    <a href="index.html#services" class="text-brand font-bold transition">
-                        <span class="kr-title">전문 분야</span>
-                        <span class="en-title notranslate hidden">Specialized Fields</span>
-                    </a>
-                    <a href="index.html#cases" class="hover:text-brand transition">
-                        <span class="kr-title">업무 사례</span>
-                        <span class="en-title notranslate hidden">Work Cases</span>
-                    </a>
-                    <a href="contact.html#inquiry-form" class="hover:text-brand transition">
-                        <span class="kr-title">상담 문의</span>
-                        <span class="en-title notranslate hidden">Consultation Inquiry</span>
-                    </a>
+            <div class="flex items-center gap-3 w-full md:w-auto justify-between md:justify-end">
+                <nav class="hidden lg:flex gap-6 text-sm font-medium text-slate-600 mr-1">
+                    <a href="about.html" class="hover:text-brand transition py-1 whitespace-nowrap">사무소 소개</a>
+                    <a href="index.html#services" class="text-brand font-bold py-1 whitespace-nowrap">전문 분야</a>
+                    <a href="cases.html" class="hover:text-brand transition py-1 whitespace-nowrap">업무 사례·칼럼</a>
+                    <a href="faq.html" class="hover:text-brand transition py-1 whitespace-nowrap">자주 묻는 질문</a>
                 </nav>
 
-                <div class="flex items-center gap-2.5">
-                    <div class="flex items-center gap-1 bg-slate-100 p-1 rounded-lg text-xs font-semibold flex-shrink-0">
-                        <button onclick="changeLanguage('ko')" data-lang="ko" class="lang-btn bg-white text-slate-900 px-2.5 py-1 rounded shadow-sm transition font-bold">KR</button>
-                        <button onclick="changeLanguage('en')" data-lang="en" class="lang-btn text-slate-500 hover:text-slate-900 px-2 py-1 transition font-medium">EN</button>
-                        <button onclick="changeLanguage('zh-CN')" data-lang="zh-CN" class="lang-btn text-slate-500 hover:text-slate-900 px-2 py-1 transition font-medium">CN</button>
-                        <button onclick="changeLanguage('ja')" data-lang="ja" class="lang-btn text-slate-500 hover:text-slate-900 px-2 py-1 transition font-medium">JP</button>
+                <div class="flex items-center gap-2">
+                    <!-- 전역 통합 검색 버튼 (돋보기 + 미니 검색창 스타일) -->
+                    <button onclick="openGlobalSearch()" type="button" title="사이트 통합 검색 (Ctrl+K)" class="bg-slate-50 hover:bg-slate-100 text-slate-500 px-3 py-1.5 rounded-lg border border-slate-200 hover:border-brand/50 transition cursor-pointer flex items-center gap-2 text-xs font-medium whitespace-nowrap flex-shrink-0">
+                        <svg class="w-3.5 h-3.5 text-brand flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
+                        <span class="hidden sm:inline pr-1">검색</span>
+                    </button>
+
+                    <div class="flex items-center gap-1 bg-slate-100 p-1 rounded-lg text-xs font-semibold flex-shrink-0 notranslate">
+                        <button onclick="changeLanguage('ko')" data-lang="ko" class="lang-btn bg-white text-slate-900 px-2 py-1 rounded shadow-sm transition font-bold">KR</button>
+                        <button onclick="changeLanguage('en')" data-lang="en" class="lang-btn text-slate-500 hover:text-slate-900 px-1.5 py-1 transition font-medium">EN</button>
+                        <button onclick="changeLanguage('zh-CN')" data-lang="zh-CN" class="lang-btn text-slate-500 hover:text-slate-900 px-1.5 py-1 transition font-medium">CN</button>
+                        <button onclick="changeLanguage('ja')" data-lang="ja" class="lang-btn text-slate-500 hover:text-slate-900 px-1.5 py-1 transition font-medium">JP</button>
                     </div>
 
                     <a href="contact.html#inquiry-form" class="bg-brand text-white text-xs md:text-sm font-bold px-3.5 py-1.5 md:px-4 md:py-1.5 rounded-lg shadow-sm hover:bg-brand-hover transition flex items-center gap-1.5 whitespace-nowrap">
@@ -370,8 +356,7 @@
                 <span class="text-brand font-bold text-xs uppercase tracking-widest">Case Studies</span>
                 <h3 class="text-xl md:text-2xl font-bold text-slate-900 mt-1">행정처분 · 군인징계 최근 사례</h3>
             </div>
-            <!-- 58번(행정처분), 59번(징계) 블로그 카테고리로 연결 -->
-            <a href="https://blog.naver.com/PostList.naver?blogId=juuudy_&from=postList&categoryNo=58" target="_blank" class="text-brand font-bold text-xs md:text-sm hover:underline">블로그 전체 사례 보기 &rarr;</a>
+            <a href="cases.html" class="text-brand font-bold text-xs md:text-sm hover:underline">전체 사례 및 칼럼 보기 &rarr;</a>
         </div>
 
         <!-- 1열 세로 리스트형 컨테이너 -->
@@ -465,6 +450,8 @@
             <div class="flex flex-col md:flex-row justify-between items-center text-xs text-slate-400 border-t border-slate-200 pt-6">
                 <p class="notranslate">&copy; 2026 Certified Public Translation & Administrative Attorneys Office ON:ON. All rights reserved.</p>
                 <div class="flex gap-4 mt-4 md:mt-0">
+                    <a href="cases.html" class="hover:text-slate-600">업무 사례·칼럼</a>
+                    <a href="faq.html" class="hover:text-slate-600">자주 묻는 질문</a>
                     <a href="privacy.html" class="hover:text-slate-600">개인정보처리방침</a>
                     <a href="terms.html" class="hover:text-slate-600">이용약관</a>
                 </div>
@@ -478,7 +465,6 @@
             const container = document.getElementById('service3-posts-container');
             if (!container) return;
 
-            // 58번(행정처분)과 59번(징계) 두 카테고리의 글을 동시에 요청합니다.
             Promise.all([
                 fetch('/api/naver-cases?categoryNo=58').then(res => res.ok ? res.json() : { items: [] }),
                 fetch('/api/naver-cases?categoryNo=59').then(res => res.ok ? res.json() : { items: [] })
@@ -504,7 +490,6 @@
                     return dateB - dateA;
                 });
 
-                // 최대 3개 자르기
                 safePosts = safePosts.slice(0, 3);
 
                 if (!safePosts || safePosts.length === 0) {
@@ -512,7 +497,6 @@
                     return;
                 }
 
-                // 1열 세로 배열 맞춤형 넓은 카드 렌더링
                 safePosts.forEach(post => {
                     let categoryName = "징계·행정처분 사례";
                     let pubDate = post.pubDate || '';
@@ -642,5 +626,6 @@
         cb();
       }
     </script>
+    <script src="/search-modal.js"></script>
 </body>
 </html>

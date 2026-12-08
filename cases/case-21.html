@@ -1,1 +1,123 @@
+<!DOCTYPE html>
+<html lang="ko" data-lang="ko" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="index, follow">
+    <title>자주 묻는 질문 (FAQ) | 행정사사무소 온:ON</title>
+    <meta name="description" content="외국인투자법인 설립·D-8 비자, 외국인환자 유치기관·KAHF 카프인증·의료기기 인허가·벤처기업·기업부설연구소, 군인 징계항고·계급복원·행정심판, 공인번역·원본대조필·아포스티유 자주 묻는 질문과 실무 가이드.">
+    <link rel="canonical" href="https://on-admin.com/faq.html">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="자주 묻는 질문 (FAQ) | 행정사사무소 온:ON">
+    <meta property="og:description" content="분야별 핵심 질문에 대한 대표 행정사 허온의 명쾌한 답변과 상세 실무 가이드 연결.">
+    <meta property="og:image" content="https://on-admin.com/og-image.png">
+    <meta property="og:url" content="https://on-admin.com/faq.html">
+    <link rel="icon" type="image/png" href="/logo.png">
 
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            DEFAULT: '#0020A0',
+                            hover: '#001670',
+                            light: '#EEF2FF',
+                            dark: '#0A122A',
+                            footer: '#F8FAFC'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- 구글 웹사이트 번역 스크립트 -->
+    <script type="text/javascript">
+        function googleTranslateElementInit() {
+            new google.translate.TranslateElement({
+                pageLanguage: 'ko',
+                includedLanguages: 'en,zh-CN,ja,ko',
+                autoDisplay: false
+            }, 'google_translate_element');
+        }
+
+        function updateLanguageState(langCode) {
+            document.documentElement.setAttribute('data-lang', langCode);
+            const buttons = document.querySelectorAll('.lang-btn');
+            buttons.forEach(btn => {
+                if (btn.getAttribute('data-lang') === langCode) {
+                    btn.className = 'lang-btn bg-white text-slate-900 px-2 py-1 rounded shadow-sm transition font-bold';
+                } else {
+                    btn.className = 'lang-btn text-slate-500 hover:text-slate-900 px-1.5 py-1 transition font-medium';
+                }
+            });
+
+            const mainTitleElement = document.getElementById('dynamic-main-title');
+            if (mainTitleElement) {
+                if (langCode === 'en') {
+                    mainTitleElement.textContent = 'Certified Public Translation & Administrative Attorneys Office ON:ON';
+                } else if (langCode === 'zh-CN') {
+                    mainTitleElement.textContent = '公认翻译及行政律师事务所 ON:ON';
+                } else if (langCode === 'ja') {
+                    mainTitleElement.textContent = '公認翻訳および行政書士事務所 ON:ON';
+                } else {
+                    mainTitleElement.textContent = '공인번역&일반 행정사사무소 온:ON';
+                }
+            }
+        }
+
+        function changeLanguage(langCode) {
+            const baseLang = document.documentElement.getAttribute('lang') || 'ko';
+            if (langCode === baseLang) {
+                document.cookie = "googtrans=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;";
+                document.cookie = "googtrans=; expires=Thu, 01 Jan 1970 00:00:00 UTC; domain=" + location.hostname + "; path=/;";
+                location.reload();
+            } else {
+                const select = document.querySelector('.goog-te-combo');
+                if (select) {
+                    select.value = langCode;
+                    select.dispatchEvent(new Event('change'));
+                }
+                updateLanguageState(langCode);
+            }
+        }
+
+        document.addEventListener("DOMContentLoaded", function() {
+            let currentLang = 'ko';
+            const match = document.cookie.match(/googtrans=\/[^\/]+\/([a-zA-Z-]+)/);
+            if (match) currentLang = match[1];
+            updateLanguageState(currentLang);
+        });
+    </script>
+    <script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+    <style>
+        .goog-te-banner-frame, iframe.goog-te-banner-frame,
+        .VIpgJd-Z31SFb-M3B12d-sm2Cdf, iframe.skiptranslate {
+            display: none !important;
+            visibility: hidden !important;
+        }
+        body { top: 0px !important; position: static !important; }
+        #google_translate_element { display: none !important; }
+        #goog-gt-tt, .goog-te-balloon-frame { display: none !important; }
+        .goog-text-highlight { background-color: transparent !important; box-shadow: none !important; }
+        details > summary::-webkit-details-marker { display: none; }
+    </style>
+
+    <!-- FAQPage 구조화 데이터 (AEO / GEO 최적화) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "외국인투자법인(외투법인) 설립과 D-8 비자 신청 시 최소 투자금은 얼마이고 순서가 어떻게 되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "외국인 1인당 1억 원 이상을 해외에서 본인 명의로 송금하고 의결권 있는 주식 10% 이상을 취득해야 합니다. 반드시 법인등기 전에 KOTRA 또는 외국환은행에 사전 외국인투자신고를 마친 뒤 투자금을 송금해야 하며, 이후 법인설립등기, 사업자등록·환전, 납입 후 30일 이내 외국인투자기업 등록, D-8 비자 신청 순서로 진행됩니다."
+          }
+        },
+        {

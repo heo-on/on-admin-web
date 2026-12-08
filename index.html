@@ -172,20 +172,26 @@
                 </div>
             </a>
 
-            <div class="flex items-center gap-4 w-full md:w-auto justify-between md:justify-end">
-                <nav class="hidden lg:flex gap-7 text-sm font-medium text-slate-600 mr-2" id="main-nav">
+            <div class="flex items-center gap-3 w-full md:w-auto justify-between md:justify-end">
+                <nav class="hidden lg:flex gap-6 text-sm font-medium text-slate-600 mr-1" id="main-nav">
                     <a href="about.html" class="nav-link hover:text-brand transition py-1 whitespace-nowrap">사무소 소개</a>
                     <a href="#services" id="link-services" class="nav-link hover:text-brand transition py-1 whitespace-nowrap">전문 분야</a>
-                    <a href="#cases" id="link-cases" class="nav-link hover:text-brand transition py-1 whitespace-nowrap">업무 사례</a>
-                    <a href="contact.html#inquiry-form" id="link-guide" class="nav-link hover:text-brand transition py-1 whitespace-nowrap">상담 문의</a>
+                    <a href="cases.html" id="link-cases" class="nav-link hover:text-brand transition py-1 whitespace-nowrap">업무 사례·칼럼</a>
+                    <a href="faq.html" id="link-faq" class="nav-link hover:text-brand transition py-1 whitespace-nowrap">자주 묻는 질문</a>
                 </nav>
 
-                <div class="flex items-center gap-2.5">
+                <div class="flex items-center gap-2">
+                    <!-- 전역 통합 검색 버튼 -->
+                    <button onclick="openGlobalSearch()" type="button" title="사이트 통합 검색" class="bg-slate-100 hover:bg-slate-200 text-slate-700 p-2 rounded-lg border border-slate-200 transition cursor-pointer flex items-center gap-1.5 text-xs font-bold">
+                        <svg class="w-4 h-4 text-brand flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
+                        <span class="hidden sm:inline">통합검색</span>
+                    </button>
+
                     <div class="flex items-center gap-1 bg-slate-100 p-1 rounded-lg text-xs font-semibold flex-shrink-0 notranslate">
-                        <button onclick="changeLanguage('ko')" data-lang="ko" class="lang-btn bg-white text-slate-900 px-2.5 py-1 rounded shadow-sm transition font-bold">KR</button>
-                        <button onclick="changeLanguage('en')" data-lang="en" class="lang-btn text-slate-500 hover:text-slate-900 px-2 py-1 transition font-medium">EN</button>
-                        <button onclick="changeLanguage('zh-CN')" data-lang="zh-CN" class="lang-btn text-slate-500 hover:text-slate-900 px-2 py-1 transition font-medium">CN</button>
-                        <button onclick="changeLanguage('ja')" data-lang="ja" class="lang-btn text-slate-500 hover:text-slate-900 px-2 py-1 transition font-medium">JP</button>
+                        <button onclick="changeLanguage('ko')" data-lang="ko" class="lang-btn bg-white text-slate-900 px-2 py-1 rounded shadow-sm transition font-bold">KR</button>
+                        <button onclick="changeLanguage('en')" data-lang="en" class="lang-btn text-slate-500 hover:text-slate-900 px-1.5 py-1 transition font-medium">EN</button>
+                        <button onclick="changeLanguage('zh-CN')" data-lang="zh-CN" class="lang-btn text-slate-500 hover:text-slate-900 px-1.5 py-1 transition font-medium">CN</button>
+                        <button onclick="changeLanguage('ja')" data-lang="ja" class="lang-btn text-slate-500 hover:text-slate-900 px-1.5 py-1 transition font-medium">JP</button>
                     </div>
                     <a href="contact.html" class="bg-brand text-white text-xs md:text-sm font-bold px-3.5 py-1.5 md:px-4 md:py-1.5 rounded-lg shadow-sm hover:bg-brand-hover transition flex items-center gap-1.5 whitespace-nowrap">
                         <svg class="w-3.5 h-3.5 hidden sm:block flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
@@ -335,10 +341,10 @@
         <div class="max-w-5xl mx-auto">
             <div class="flex flex-col md:flex-row md:items-end justify-between mb-10">
                 <div>
-                    <span class="text-brand font-bold text-sm tracking-widest uppercase">Case Studies</span>
+                    <span class="text-brand font-bold text-sm tracking-widest uppercase">Case Studies & Columns</span>
                     <h2 class="text-2xl md:text-3xl font-bold text-slate-900 mt-1">분야별 최신 업무 사례</h2>
                 </div>
-                <a href="https://blog.naver.com/juuudy_" target="_blank" class="text-brand font-semibold text-sm hover:underline mt-2 md:mt-0 flex items-center gap-1">모든 사례 보기 <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg></a>
+                <a href="cases.html" class="text-brand font-semibold text-sm hover:underline mt-2 md:mt-0 flex items-center gap-1">모든 사례 및 칼럼 보기 <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg></a>
             </div>
 
             <div id="blog-posts-container" class="grid grid-cols-1 gap-6">
@@ -423,6 +429,8 @@
             <div class="flex flex-col md:flex-row justify-between items-center text-xs text-slate-400 border-t border-slate-200 pt-6">
                 <p class="notranslate">&copy; 2026 Certified Public Translation & Administrative Attorneys Office ON:ON. All rights reserved.</p>
                 <div class="flex gap-4 mt-4 md:mt-0">
+                    <a href="cases.html" class="hover:text-slate-600">업무 사례·칼럼</a>
+                    <a href="faq.html" class="hover:text-slate-600">자주 묻는 질문</a>
                     <a href="privacy.html" class="hover:text-slate-600">개인정보처리방침</a>
                     <a href="terms.html" class="hover:text-slate-600">이용약관</a>
                 </div>
@@ -434,38 +442,21 @@
     <script>
         document.addEventListener("DOMContentLoaded", function() {
             const navLinks = {
-                'services': document.getElementById('link-services'),
-                'cases': document.getElementById('link-cases'),
-                'guide': document.getElementById('link-guide')
+                'services': document.getElementById('link-services')
             };
 
             function setActiveNav() {
                 const scrollPos = window.scrollY + 250;
                 const servicesSec = document.getElementById('services');
                 const guideSec = document.getElementById('guide');
-                const casesSec = document.getElementById('cases');
 
-                Object.values(navLinks).forEach(link => {
-                    if (link) {
-                        link.classList.remove('text-brand', 'font-bold');
-                        link.classList.add('text-slate-600');
-                    }
-                });
-
-                if (casesSec && scrollPos >= casesSec.offsetTop) {
-                    if (navLinks['cases']) {
-                        navLinks['cases'].classList.add('text-brand', 'font-bold');
-                        navLinks['cases'].classList.remove('text-slate-600');
-                    }
-                } else if (guideSec && scrollPos >= guideSec.offsetTop) {
-                    if (navLinks['guide']) {
-                        navLinks['guide'].classList.add('text-brand', 'font-bold');
-                        navLinks['guide'].classList.remove('text-slate-600');
-                    }
-                } else if (servicesSec && scrollPos >= servicesSec.offsetTop) {
-                    if (navLinks['services']) {
+                if (navLinks['services']) {
+                    if (servicesSec && guideSec && scrollPos >= servicesSec.offsetTop && scrollPos < guideSec.offsetTop) {
                         navLinks['services'].classList.add('text-brand', 'font-bold');
                         navLinks['services'].classList.remove('text-slate-600');
+                    } else {
+                        navLinks['services'].classList.remove('text-brand', 'font-bold');
+                        navLinks['services'].classList.add('text-slate-600');
                     }
                 }
             }
@@ -476,7 +467,7 @@
             const container = document.getElementById('blog-posts-container');
             if (!container) return;
 
-            // 분야별 네이버 블로그 카테고리 매핑 (행정처분·군인징계: 58번 군인항고 + 59번 행정심판 통합 조회)
+            // 분야별 네이버 블로그 카테고리 매핑
             const fetchCategories = [
                 { categoryNos: ['56'], label: '외국인 투자·비자' },
                 { categoryNos: ['67'], label: '의료분야·각종 인허가' },
@@ -496,14 +487,12 @@
                     ).then(arrays => {
                         let validItems = arrays.flat();
                         
-                        // 타 분야 혼입 방지 필터링
                         const excludeKeywords = ["의료기기", "해썹", "haccp", "제조업", "수입업"];
                         validItems = validItems.filter(post => {
                             const targetText = post.title.toLowerCase();
                             return !excludeKeywords.some(kw => targetText.includes(kw));
                         });
 
-                        // 글 번호(logNo) 기준 최신순 정렬
                         validItems.sort((a, b) => {
                             const getLogNo = link => {
                                 const m = link.match(/\/(\d+)$/);
@@ -649,5 +638,6 @@
         cb();
       }
     </script>
+    <script src="/search-modal.js"></script>
 </body>
 </html>

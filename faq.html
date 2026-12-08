@@ -5,14 +5,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="robots" content="index, follow">
     <title>자주 묻는 질문 (FAQ) | 공인번역&일반 행정사사무소 온:ON</title>
-    <meta name="description" content="외국인투자법인 설립 및 D-8 비자, 의료기기·수입식품 HACCP 인허가, 군인 징계 항고 및 영업정지 행정심판, 공인번역·아포스티유 관련 자주 묻는 질문(FAQ) 총정리.">
+    <meta name="description" content="외국인 투자법인(D-8 비자), 의료기기 인허가·KAHF·벤처인증·기업부설연구소, 군인 징계항고·계급복원·행정심판, 외국어번역행정사 번역확인증명서·여권 원본대조필·아포스티유 자주 묻는 질문 총정리.">
     <link rel="canonical" href="https://on-admin.com/faq.html">
     <meta property="og:type" content="website">
-    <meta property="og:title" content="자주 묻는 질문 (FAQ) | 행정사사무소 온:ON">
-    <meta property="og:description" content="의뢰인들이 가장 많이 묻는 외투법인·비자, 의료·식품 인허가, 군인징계·행정심판, 공인번역·아포스티유 핵심 Q&A.">
+    <meta property="og:title" content="자주 묻는 질문 (FAQ) | 공인번역&일반 행정사사무소 온:ON">
+    <meta property="og:description" content="외투법인·비자, 의료기기·기업인증, 군인징계항고·행정처분, 공인번역·아포스티유 실무 핵심 Q&A와 분야별 실무 가이드.">
     <meta property="og:image" content="https://on-admin.com/og-image.png">
     <meta property="og:url" content="https://on-admin.com/faq.html">
-    <link rel="icon" type="image/png" href="logo.png">
+    <link rel="icon" type="image/png" href="/logo.png">
 
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
@@ -48,9 +48,9 @@
             const buttons = document.querySelectorAll('.lang-btn');
             buttons.forEach(btn => {
                 if (btn.getAttribute('data-lang') === langCode) {
-                    btn.className = 'lang-btn bg-white text-slate-900 px-2.5 py-1 rounded shadow-sm transition font-bold';
+                    btn.className = 'lang-btn bg-white text-slate-900 px-2 py-1 rounded shadow-sm transition font-bold';
                 } else {
-                    btn.className = 'lang-btn text-slate-500 hover:text-slate-900 px-2 py-1 transition font-medium';
+                    btn.className = 'lang-btn text-slate-500 hover:text-slate-900 px-1.5 py-1 transition font-medium';
                 }
             });
 
@@ -103,22 +103,8 @@
         #google_translate_element { display: none !important; }
         #goog-gt-tt, .goog-te-balloon-frame { display: none !important; }
         .goog-text-highlight { background-color: transparent !important; box-shadow: none !important; }
-
-        .tab-btn.active {
-            background-color: #0020A0;
-            color: white;
-            border-color: #0020A0;
-            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
-        }
-        .tab-btn {
-            background-color: white;
-            color: #64748b;
-            border-color: #e2e8f0;
-        }
-        .tab-btn:hover:not(.active) {
-            border-color: #0020A0;
-            color: #0020A0;
-        }
+        details > summary { list-style: none; }
+        details > summary::-webkit-details-marker { display: none; }
     </style>
 
     <!-- AEO / GEO FAQPage 구조화 데이터 -->
@@ -129,82 +115,90 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "외국인투자법인 설립 시 투자금 1억 원을 먼저 송금하고 나중에 신고해도 되나요?",
+          "name": "외국인투자법인(외투법인) 설립과 D-8 비자 신청을 위한 최소 자본금 요건은 얼마인가요?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "아니요, 반드시 외국환은행 또는 KOTRA에 외국인투자신고를 먼저 완료하고 외국인투자신고필증을 발급받은 뒤에 투자자 본인 명의 해외 계좌에서 1억 원 이상을 송금해야 합니다. 사전 신고 없이 먼저 송금된 자금은 외국인투자 자본금으로 인정받기 어렵습니다."
+            "text": "외국인투자촉진법상 외국인 1인당 1억 원 이상을 해외에서 적법하게 송금하여 투자하고, 신설 또는 기존 한국 법인의 의결권 있는 주식 총수의 10% 이상을 취득해야 합니다. 법인설립 전 반드시 외국환은행 또는 KOTRA에 사전 외국인투자신고를 먼저 마쳐야 합니다."
           }
         },
         {
           "@type": "Question",
-          "name": "외국인투자기업 등록은 언제까지 마쳐야 D-8 비자를 신청할 수 있나요?",
+          "name": "D-8 기업투자 비자 신청 시 가상오피스(비상주 사무실)도 사업장으로 인정되나요?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "자본금 납입(환전 및 법인계좌 이체) 완료일로부터 30일 이내에 외국환은행 또는 KOTRA에 외국인투자기업 등록을 신청해야 합니다. 이 절차를 거쳐 발급되는 외국인투자기업 등록증명서가 있어야 출입국·외국인관서에 D-8 기업투자 비자를 접수할 수 있습니다."
+            "text": "원칙적으로 독립된 실제 사업장 공간이 확보된 임대차계약서와 사무실 내부 집기·간판 사진이 필수입니다. 단순 우편함 주소지만 제공하는 가상오피스(비상주 사무실)는 출입국 실태조사에서 사업장 실체가 없는 것으로 판단되어 불허될 가능성이 높습니다."
           }
         },
         {
           "@type": "Question",
-          "name": "공유오피스(비상주 사무실) 주소로도 외투법인 설립과 D-8 비자 발급이 가능한가요?",
+          "name": "외국인이 한국에서 종합여행사를 창업하려면 어떤 비자와 요건이 필요한가요?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "비상주 가상 오피스는 세무서 사업자등록 현장확인 및 출입국·외국인관서의 실제 사업장 실사에서 불허될 가능성이 매우 높습니다. 독립된 사무 공간과 집기(책상, PC, 간판 등)가 갖추어진 실제 사업장 임대차계약을 체결해야 안전합니다."
+            "text": "자본금 5,000만 원 이상, 건축물대장상 제1·2종 근린생활시설 또는 업무시설 용도의 독립 사무실, 그리고 경영활동이 허용된 체류자격(F-2·F-5·F-6 비자 또는 1억 원 이상 투자법인 설립 후 D-8 비자)을 모두 갖추어야 관할 시·군·구청 관광과 등록이 가능합니다."
           }
         },
         {
           "@type": "Question",
-          "name": "의료기기 수입업 허가와 품목 인증·허가는 동시에 진행할 수 있나요?",
+          "name": "같은 2등급 의료기기(전자·적외선 체온계 등)인데 어떤 제품은 NIDS 인증, 어떤 제품은 식약처 허가를 받나요?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "의료기기 수입업을 영위하려면 먼저 지방식품의약품안전청으로부터 수입업 허가를 받아야 하며, 이와 연계하여 수입하려는 의료기기의 등급(1~4등급)에 따른 품목신고·인증·허가 및 KGMP(품질관리기준) 적합인정을 갖추어야 합니다."
+            "text": "기존에 허가·인증된 의료기기와 본질적으로 동등한 제품은 한국의료기기안전정보원(NIDS)의 2등급 인증으로 진행되지만, 임상자료로 정확도를 입증해야 하거나 스마트폰 앱 연동(원격 전송) 기능이 있는 유헬스케어 제품은 식품의약품안전처(MFDS) 허가 대상이 됩니다."
           }
         },
         {
           "@type": "Question",
-          "name": "수입식품 해외제조업소 등록과 수입신고는 어떻게 진행되나요?",
+          "name": "벤처기업인증의 가장 큰 혜택인 법인세 50% 감면은 언제까지 받아야 하나요?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "수입식품안전관리 특별법에 따라 통관 전 반드시 수출국 해외제조업소 등록을 먼저 완료해야 하며, 한국 내 수입식품등 인터넷 구매대행업 또는 수입·판매업 영업등록 후 식약처 수입신고 및 정밀검사를 거쳐 통관됩니다."
+            "text": "벤처기업인증의 핵심 조세 혜택인 법인세·소득세 50% 감면 및 취득세 75% 감면은 창업 후 3년 이내에 벤처기업확인을 받은 기업에 한하여 적용됩니다. 연구개발전담부서(연구원 1명 이상) 또는 기업부설연구소(소기업 2~3명 이상)를 함께 구축하면 연구인력개발비 25% 세액공제까지 연계할 수 있습니다."
           }
         },
         {
           "@type": "Question",
-          "name": "비영리 사단법인이나 재단법인 설립 시 기본재산(출연금) 기준은 얼마인가요?",
+          "name": "성형외과·피부과가 외국인환자 유치의료기관으로 등록하려면 일반 배상책임보험으로 가능한가요?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "주무관청(보건복지부, 문화체육관광부, 서울시 등)과 목적사업 성격에 따라 상이하나, 사단법인은 회원 회비 및 운영 재원 조달 계획이 명확해야 하며 재단법인은 목적사업을 안정적으로 수행할 수 있는 기본재산 출연이 필수입니다. 주무관청별 내부 심사 기준을 사전 검토하여 정관을 설계해야 합니다."
+            "text": "일반 국내 환자용 배상책임보험으로는 등록이 반려됩니다. 해당 진료과목 전문의 보유와 함께, 약관 또는 특약에 외국인 환자 진료 시 발생한 손해배상을 명시 보장하는 연간 배상한도 1억 원 이상(종합병원 2억 원 이상)의 의료사고 배상책임보험에 가입해야 합니다."
           }
         },
         {
           "@type": "Question",
-          "name": "군인 징계위원회 출석통지서를 받았습니다. 언제부터 대응해야 하나요?",
+          "name": "군 복무 중 휴가단축 징계를 2번 받으면 정말 상병으로 전역하게 되나요?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "출석통지서를 받은 즉시(징계위원회 개최 전)부터 사실관계 정리와 의견서 제출을 준비해야 합니다. 징계위원회 의결 이후 항고 단계에서는 원심의 양정 부당성이나 절차적 하자를 뒤집기가 훨씬 까다로우므로 초기 진술과 감경 사유 입증이 가장 중요합니다."
+            "text": "네, 군인사법 시행규칙에 따라 휴가단축이나 감봉 처분을 받으면 1회당 진급이 2개월 제한됩니다. 현 의무복무기간 18개월 중 2회 누적 시 총 4개월이 지연되어 병장 진급일보다 전역일이 먼저 도래해 상병전역하게 되므로, 징계위 전 사전 의견서와 처분 후 30일 이내 징계항고로 방어해야 합니다."
           }
         },
         {
           "@type": "Question",
-          "name": "음식점이나 숙박업 영업정지 처분을 받았는데 당장 영업을 멈춰야 하나요?",
+          "name": "강등 처분을 받고 이미 상병·일병으로 전역했는데, 전역 후에도 징계항고로 계급을 복원할 수 있나요?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "행정심판 청구와 동시에 '집행정지 신청'을 접수하여 인용 결정을 받으면 행정심판 재결이 나올 때까지 영업을 계속할 수 있습니다. 처분 통지서를 받은 날로부터 90일 이내에 행정심판을 청구해야 하며, 영업정지 개시일 전에 집행정지를 신청하는 것이 핵심입니다."
+            "text": "네, 가능합니다. 징계처분통지서를 받은 날부터 30일 이내라면 전역 후 민간인 신분이 되었더라도 상급부대 항고심사위원회에 징계항고를 제기할 수 있으며, 불이익변경금지 원칙이 적용되어 원처분보다 무거운 징계를 받지 않습니다. 감경 의결 시 전역 계급과 급여 차액까지 원상복귀됩니다."
           }
         },
         {
           "@type": "Question",
-          "name": "행정사의 번역확인증명서와 변호사·공증사무소 번역공증은 어떤 차이가 있나요?",
+          "name": "구청에서 건축법 위반(무단용도변경) 시정명령 사전통지서를 받았는데 어떻게 대응해야 하나요?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "행정사법 제2조에 따라 외국어번역행정사가 발급하는 '번역확인증명서'는 국내 출입국·외국인관서, 구청·시청, 등기소, 세무서 등 행정기관 제출 시 공신력을 인정받습니다. 반면 해외 국가기관이나 해외 대학·은행에 제출할 서류는 외교부 아포스티유 또는 영사확인을 위해 공증인의 번역공증이 필요한 경우가 많으므로 제출처에 맞춰 안내해 드립니다."
+            "text": "사전통지서는 본 처분(위반건축물 등재 및 이행강제금 부과) 전 소명 기회를 주는 마지막 골든타임입니다. 의견제출 기한 내에 법리적 의견제출서와 선제적 시정 증빙을 제출하고, 구청 주무관의 현장 실사 기준에 맞춰 공간 배치를 정비하면 불이익 없이 처분 종결을 이끌어낼 수 있습니다."
           }
         },
         {
           "@type": "Question",
-          "name": "해외에서 발급받은 범죄경력증명서나 학위증명서를 한국 관공서에 제출하려면 어떻게 해야 하나요?",
+          "name": "미국·캐나다 이민이나 배우자 초청비자 신청 시 한국 가족·혼인관계증명서는 어떻게 번역·인증해야 하나요?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "발급 국가가 아포스티유 협약국인 경우 해당 국가 권한기관에서 아포스티유(Apostille) 확인을 받고, 협약국이 아닌 경우 주재국 한국영사관의 영사확인을 받은 뒤 한국어 번역문과 행정사 번역확인증명서를 첨부하여 제출해야 합니다."
+            "text": "반드시 일반이 아닌 모든 이력이 기재된 상세(Detailed) 유형으로 가족·기본·혼인관계증명서를 발급받은 뒤, 행정사법 제20조에 따른 국가자격 외국어번역행정사의 영문 번역 및 번역확인증명서(Certificate of Translation)를 첨부하면 별도의 고액 변호사 공증 없이 USCIS 및 IRCC 심사를 통과할 수 있습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "여권 사본 원본대조필(Certified True Copy)과 해외 제출 서류 아포스티유는 어떤 순서로 진행되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "일반 공증사무소에서 거절되는 정부 발급 여권 사본은 외국어번역행정사가 원본을 직접 육안 대조한 뒤 사본 각 면에 원본대조필과 영문 사실확인증명서를 발급합니다. 또한 해외 제출용 아포스티유는 영문 공문서 원문은 외교부에서 즉시 발급되며, 국문 서류 번역본은 공증촉탁을 거쳐 법무부 아포스티유를 발급받습니다."
           }
         }
       ]
@@ -218,8 +212,8 @@
     <!-- 1. 상단 헤더 & 네비게이션 -->
     <header class="bg-white/95 backdrop-blur-md border-b border-slate-200 sticky top-0 z-50">
         <div class="max-w-7xl mx-auto px-6 py-3.5 flex flex-col md:flex-row justify-between items-center gap-3 md:gap-0">
-            <a href="index.html" class="flex items-center gap-3.5 w-full md:w-auto hover:opacity-80 transition cursor-pointer">
-                <img src="logo.png" alt="행정사사무소 온 로고" class="h-10 w-auto rounded shadow-sm object-contain border border-slate-100">
+            <a href="/index.html" class="flex items-center gap-3.5 w-full md:w-auto hover:opacity-80 transition cursor-pointer">
+                <img src="/logo.png" alt="행정사사무소 온 로고" class="h-10 w-auto rounded shadow-sm object-contain border border-slate-100">
                 <div class="flex flex-col">
                     <span id="dynamic-main-title" class="notranslate text-sm md:text-base font-bold text-slate-900 leading-none">공인번역&일반 행정사사무소 온:ON</span>
                     <span class="notranslate text-[10px] sm:text-[11px] text-slate-500 font-medium tracking-tight mt-1 leading-none block">Certified Public Translation & Administrative Attorneys Office ON:ON</span>
@@ -228,17 +222,16 @@
 
             <div class="flex items-center gap-3 w-full md:w-auto justify-between md:justify-end">
                 <nav class="hidden lg:flex gap-6 text-sm font-medium text-slate-600 mr-1">
-                    <a href="about.html" class="hover:text-brand transition py-1 whitespace-nowrap">사무소 소개</a>
-                    <a href="index.html#services" class="hover:text-brand transition py-1 whitespace-nowrap">전문 분야</a>
-                    <a href="cases.html" class="hover:text-brand transition py-1 whitespace-nowrap">업무 사례·칼럼</a>
-                    <a href="faq.html" class="text-brand font-bold py-1 whitespace-nowrap">자주 묻는 질문</a>
+                    <a href="/about.html" class="hover:text-brand transition py-1 whitespace-nowrap">사무소 소개</a>
+                    <a href="/index.html#services" class="hover:text-brand transition py-1 whitespace-nowrap">전문 분야</a>
+                    <a href="/cases.html" class="hover:text-brand transition py-1 whitespace-nowrap">업무 사례·칼럼</a>
+                    <a href="/faq.html" class="text-brand font-bold py-1 whitespace-nowrap">자주 묻는 질문</a>
                 </nav>
 
                 <div class="flex items-center gap-2">
-                     <!-- 전역 통합 검색 버튼 (돋보기 + 미니 검색창 스타일) --> 
-                        <button onclick="openGlobalSearch()" type="button" title="사이트 통합 검색 (Ctrl+K)" class="bg-slate-50 hover:bg-slate-100 text-slate-500 px-3 py-1.5 rounded-lg border border-slate-200 hover:border-brand/50 transition cursor-pointer flex items-center gap-2 text-xs font-medium whitespace-nowrap flex-shrink-0">
-                            <svg class="w-3.5 h-3.5 text-brand flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
-                            <span class="hidden sm:inline pr-1">검색</span>
+                    <button onclick="openGlobalSearch()" type="button" title="사이트 통합 검색 (Ctrl+K)" class="bg-slate-50 hover:bg-slate-100 text-slate-500 px-3 py-1.5 rounded-lg border border-slate-200 hover:border-brand/50 transition cursor-pointer flex items-center gap-2 text-xs font-medium whitespace-nowrap flex-shrink-0">
+                        <svg class="w-3.5 h-3.5 text-brand flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
+                        <span class="hidden sm:inline pr-1">검색</span>
                     </button>
 
                     <div class="flex items-center gap-1 bg-slate-100 p-1 rounded-lg text-xs font-semibold flex-shrink-0 notranslate">
@@ -248,234 +241,290 @@
                         <button onclick="changeLanguage('ja')" data-lang="ja" class="lang-btn text-slate-500 hover:text-slate-900 px-1.5 py-1 transition font-medium">JP</button>
                     </div>
 
-                    <a href="contact.html" class="bg-brand text-white text-xs md:text-sm font-bold px-3.5 py-1.5 rounded-lg shadow-sm hover:bg-brand-hover transition flex items-center gap-1.5 whitespace-nowrap">
-                        <svg class="w-3.5 h-3.5 hidden sm:block" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
-                        <span>상담 문의</span>
+                    <a href="/contact.html#inquiry-form" class="bg-brand text-white text-xs md:text-sm font-bold px-3.5 py-1.5 rounded-lg shadow-sm hover:bg-brand-hover transition whitespace-nowrap">
+                        상담 문의
                     </a>
                 </div>
             </div>
         </div>
     </header>
 
-    <!-- 2. 서브페이지 타이틀 헤더 -->
-    <section class="bg-brand py-14 px-6 border-b border-slate-200">
+    <!-- 2. 상단 히어로 배너 -->
+    <section class="bg-gradient-to-br from-brand to-brand-dark text-white py-16 px-6">
         <div class="max-w-4xl mx-auto text-center">
-            <span class="inline-block bg-white/20 text-white text-xs font-bold px-3 py-1 rounded-full mb-3 tracking-widest">FREQUENTLY ASKED QUESTIONS</span>
-            <h1 class="text-3xl md:text-4xl font-extrabold text-white mb-3">자주 묻는 질문 (FAQ)</h1>
-            <p class="text-blue-100 text-sm md:text-base font-light">
-                의뢰인분들이 가장 자주 문의하시는 핵심 질문과 실무 답변을 분야별로 정리했습니다.
+            <span class="inline-block bg-white/15 border border-white/25 text-blue-100 text-xs font-bold tracking-widest uppercase px-4 py-1.5 rounded-full mb-4">
+                FREQUENTLY ASKED QUESTIONS
+            </span>
+            <h1 class="text-3xl md:text-4xl font-extrabold tracking-tight mb-4">
+                자주 묻는 질문 (FAQ)
+            </h1>
+            <p class="text-sm md:text-base text-blue-100 max-w-2xl mx-auto leading-relaxed">
+                의뢰인께서 가장 많이 문의하시는 핵심 실무 질문과 명쾌한 해답을 분야별로 정리했습니다.<br class="hidden sm:inline">
+                각 답변 하단의 <strong>실무 가이드 링크</strong>를 클릭하시면 상세 절차와 표를 바로 확인하실 수 있습니다.
             </p>
         </div>
     </section>
 
-    <!-- 3. FAQ 전용 검색창 + 분야별 탭 필터 + 아코디언 목록 -->
-    <section class="py-12 px-6 max-w-4xl mx-auto min-h-[550px]">
-        <!-- FAQ 전용 실시간 키워드 검색창 -->
-        <div class="max-w-2xl mx-auto mb-8">
-            <div class="relative">
-                <span class="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none text-slate-400">
-                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
-                </span>
-                <input
-                    type="text"
-                    id="faq-search-input"
-                    oninput="applyFaqFilters()"
-                    placeholder="자주 묻는 질문 내 키워드 검색 (예: 1억원, 30일, 공유오피스, 집행정지, 번역확인증명서...)"
-                    class="w-full pl-12 pr-20 py-3.5 bg-white border-2 border-slate-200 focus:border-brand rounded-2xl text-sm md:text-base text-slate-900 shadow-sm outline-none transition"
-                >
-                <button
-                    type="button"
-                    id="faq-search-clear"
-                    onclick="clearFaqSearch()"
-                    class="hidden absolute inset-y-0 right-3 my-auto h-8 px-3 text-xs font-bold text-slate-500 hover:text-slate-900 bg-slate-100 rounded-lg transition cursor-pointer"
-                >
-                    초기화
-                </button>
-            </div>
+    <!-- 3. 분야 바로가기 앵커 바 -->
+    <div class="bg-white border-b border-slate-200 sticky top-[61px] z-40">
+        <div class="max-w-4xl mx-auto px-6 py-3 flex flex-wrap justify-center gap-2 text-xs md:text-sm font-bold">
+            <a href="#faq-visa" class="px-3.5 py-1.5 rounded-full bg-brand-light text-brand hover:bg-brand hover:text-white transition">01. 외투법인 · 비자</a>
+            <a href="#faq-license" class="px-3.5 py-1.5 rounded-full bg-slate-100 text-slate-700 hover:bg-brand hover:text-white transition">02. 의료 · 인허가 · 기업인증</a>
+            <a href="#faq-military" class="px-3.5 py-1.5 rounded-full bg-slate-100 text-slate-700 hover:bg-brand hover:text-white transition">03. 군인징계 · 행정처분</a>
+            <a href="#faq-translation" class="px-3.5 py-1.5 rounded-full bg-slate-100 text-slate-700 hover:bg-brand hover:text-white transition">04. 공인번역 · 아포스티유</a>
         </div>
+    </div>
 
-        <!-- 분야별 탭 버튼 영역 -->
-        <div class="flex flex-wrap justify-center gap-2 md:gap-2.5 mb-10">
-            <button onclick="setFaqCategory('all')" id="faq-btn-all" class="tab-btn active px-4 py-2 rounded-full border text-xs md:text-sm font-bold transition cursor-pointer">전체 보기 (10)</button>
-            <button onclick="setFaqCategory('cat1')" id="faq-btn-cat1" class="tab-btn px-4 py-2 rounded-full border text-xs md:text-sm font-bold transition cursor-pointer">외국인 투자·비자</button>
-            <button onclick="setFaqCategory('cat2')" id="faq-btn-cat2" class="tab-btn px-4 py-2 rounded-full border text-xs md:text-sm font-bold transition cursor-pointer">의료·인허가·법인</button>
-            <button onclick="setFaqCategory('cat3')" id="faq-btn-cat3" class="tab-btn px-4 py-2 rounded-full border text-xs md:text-sm font-bold transition cursor-pointer">행정처분·군인징계</button>
-            <button onclick="setFaqCategory('cat4')" id="faq-btn-cat4" class="tab-btn px-4 py-2 rounded-full border text-xs md:text-sm font-bold transition cursor-pointer">공인번역·아포스티유</button>
-        </div>
+    <!-- 4. FAQ 아코디언 본문 -->
+    <main class="max-w-4xl mx-auto px-6 py-12 space-y-14">
 
-        <div class="flex justify-between items-center mb-5 pb-2 border-b border-slate-200">
-            <span id="faq-count-label" class="text-xs font-bold text-slate-500">총 10개의 질문</span>
-            <button type="button" onclick="toggleAllFaqs()" id="toggle-all-btn" class="text-xs font-bold text-brand hover:underline cursor-pointer">모두 펼치기</button>
-        </div>
-
-        <!-- Q&A 아코디언 리스트 -->
-        <div id="faq-list" class="space-y-4">
-
-            <!-- Q1 -->
-            <div class="faq-item bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden transition" data-category="cat1" data-keywords="외투법인 설립 1억원 송금 사전신고 외국인투자신고필증 KOTRA 외국환은행">
-                <button type="button" onclick="toggleFaqItem(this)" class="w-full text-left p-6 flex items-start justify-between gap-4 hover:bg-slate-50/80 transition cursor-pointer">
-                    <div class="flex items-start gap-3">
-                        <span class="bg-brand-light text-brand text-xs font-extrabold px-2.5 py-1 rounded-md flex-shrink-0 mt-0.5">외투·비자</span>
-                        <h3 class="text-base md:text-lg font-bold text-slate-900 leading-snug">Q. 외국인투자법인 설립 시 투자금 1억 원을 먼저 송금하고 나중에 신고해도 되나요?</h3>
-                    </div>
-                    <svg class="faq-arrow w-5 h-5 text-slate-400 flex-shrink-0 mt-1 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
-                </button>
-                <div class="faq-answer hidden px-6 pb-6 pt-2 border-t border-slate-100 bg-slate-50/50 text-sm md:text-base text-slate-700 leading-relaxed">
-                    <p class="mb-3"><strong>아니요, 반드시 신고가 먼저입니다.</strong> 외국환은행 또는 KOTRA에 외국인투자신고를 먼저 완료하고 <strong>외국인투자신고필증</strong>을 발급받은 뒤에 투자자 본인 명의 해외 계좌에서 1억 원 이상(환율 및 수수료 고려하여 여유 있게) 송금해야 합니다.</p>
-                    <p class="text-xs text-slate-500">※ 사전 신고 없이 먼저 송금된 자금은 외국인투자 자본금으로 인정받기 어렵습니다. <a href="/cases/case-01.html" class="text-brand font-bold hover:underline ml-1">&rarr; 외투법인 설립 5단계 총정리 보기</a></p>
-                </div>
+        <!-- 분야 01 -->
+        <section id="faq-visa" class="scroll-mt-32">
+            <div class="flex items-center gap-3 mb-5">
+                <span class="bg-brand text-white text-xs font-extrabold px-3 py-1 rounded-lg">01</span>
+                <h2 class="text-xl md:text-2xl font-extrabold text-slate-900">외국인 투자법인 · D-8 비자 · 창업</h2>
             </div>
-
-            <!-- Q2 -->
-            <div class="faq-item bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden transition" data-category="cat1" data-keywords="외국인투자기업 등록 30일 기한 D-8 비자 외화매입증명서 등록증명서">
-                <button type="button" onclick="toggleFaqItem(this)" class="w-full text-left p-6 flex items-start justify-between gap-4 hover:bg-slate-50/80 transition cursor-pointer">
-                    <div class="flex items-start gap-3">
-                        <span class="bg-brand-light text-brand text-xs font-extrabold px-2.5 py-1 rounded-md flex-shrink-0 mt-0.5">외투·비자</span>
-                        <h3 class="text-base md:text-lg font-bold text-slate-900 leading-snug">Q. 외국인투자기업 등록은 언제까지 마쳐야 D-8 비자를 신청할 수 있나요?</h3>
+            <div class="space-y-3">
+                <details class="group bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden" open>
+                    <summary class="flex items-center justify-between gap-4 p-6 cursor-pointer font-bold text-slate-900 hover:text-brand transition">
+                        <span class="flex items-start gap-3"><span class="text-brand font-extrabold">Q1.</span><span>외국인투자법인(외투법인) 설립과 D-8 비자 신청을 위한 최소 자본금 요건은 얼마인가요?</span></span>
+                        <span class="text-brand text-xl font-bold transition-transform group-open:rotate-45 flex-shrink-0">+</span>
+                    </summary>
+                    <div class="px-6 pb-6 pt-2 text-sm md:text-base text-slate-600 leading-relaxed border-t border-slate-100">
+                        <p class="mb-4">
+                            「외국인투자 촉진법」에 따라 <strong>외국인 1인당 1억 원 이상</strong>을 해외에서 적법하게 송금하여 투자하고, 신설 또는 기존 한국 법인의 <strong>의결권 있는 주식 총수의 10% 이상</strong>을 취득해야 합니다. 특히 법인설립 등기 전에 반드시 외국환은행 또는 KOTRA에 <strong>사전 외국인투자신고</strong>를 먼저 마쳐야 외투법인으로 인정됩니다.
+                        </p>
+                        <a href="/cases/case-01.html" class="inline-flex items-center gap-1.5 text-xs md:text-sm font-bold text-brand hover:underline bg-brand-light px-3.5 py-2 rounded-lg">
+                            &rarr; [외투법인] 외국인투자법인 설립부터 D-8 비자까지 5단계 실무 가이드 보기
+                        </a>
                     </div>
-                    <svg class="faq-arrow w-5 h-5 text-slate-400 flex-shrink-0 mt-1 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
-                </button>
-                <div class="faq-answer hidden px-6 pb-6 pt-2 border-t border-slate-100 bg-slate-50/50 text-sm md:text-base text-slate-700 leading-relaxed">
-                    <p>자본금 납입(외화 환전 및 법인계좌 이체) 완료일로부터 <strong>30일 이내</strong>에 외국환은행 또는 KOTRA에 외국인투자기업 등록을 신청해야 합니다. 이 절차를 거쳐 발급되는 <strong>외국인투자기업 등록증명서</strong>가 있어야 출입국·외국인관서에 D-8 기업투자 비자를 접수할 수 있습니다.</p>
-                </div>
-            </div>
+                </details>
 
-            <!-- Q3 -->
-            <div class="faq-item bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden transition" data-category="cat1" data-keywords="공유오피스 비상주 사무실 D-8 비자 실사 임대차계약서 사업장">
-                <button type="button" onclick="toggleFaqItem(this)" class="w-full text-left p-6 flex items-start justify-between gap-4 hover:bg-slate-50/80 transition cursor-pointer">
-                    <div class="flex items-start gap-3">
-                        <span class="bg-brand-light text-brand text-xs font-extrabold px-2.5 py-1 rounded-md flex-shrink-0 mt-0.5">외투·비자</span>
-                        <h3 class="text-base md:text-lg font-bold text-slate-900 leading-snug">Q. 공유오피스(비상주 사무실) 주소로도 외투법인 설립과 D-8 비자 발급이 가능한가요?</h3>
+                <details class="group bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-6 cursor-pointer font-bold text-slate-900 hover:text-brand transition">
+                        <span class="flex items-start gap-3"><span class="text-brand font-extrabold">Q2.</span><span>D-8 기업투자 비자 신청 시 가상오피스(비상주 사무실)도 사업장으로 인정되나요?</span></span>
+                        <span class="text-brand text-xl font-bold transition-transform group-open:rotate-45 flex-shrink-0">+</span>
+                    </summary>
+                    <div class="px-6 pb-6 pt-2 text-sm md:text-base text-slate-600 leading-relaxed border-t border-slate-100">
+                        <p class="mb-4">
+                            원칙적으로 <strong>독립된 실제 사업장 공간이 확보된 법인 명의 임대차계약서</strong>와 사무실 내부 집기·간판 사진이 필수입니다. 단순 우편함 주소지만 제공하는 가상오피스(비상주 사무실)는 출입국 실태조사에서 사업장 실체가 없는 것으로 판단되어 D-8 비자가 불허될 가능성이 높습니다.
+                        </p>
+                        <a href="/cases/case-06.html" class="inline-flex items-center gap-1.5 text-xs md:text-sm font-bold text-brand hover:underline bg-brand-light px-3.5 py-2 rounded-lg">
+                            &rarr; [외투법인] D-8 비자 신청·체류자격 변경 및 실사 대비 가이드 보기
+                        </a>
                     </div>
-                    <svg class="faq-arrow w-5 h-5 text-slate-400 flex-shrink-0 mt-1 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
-                </button>
-                <div class="faq-answer hidden px-6 pb-6 pt-2 border-t border-slate-100 bg-slate-50/50 text-sm md:text-base text-slate-700 leading-relaxed">
-                    <p><strong>비상주 가상 오피스는 불허될 가능성이 매우 높습니다.</strong> 세무서 사업자등록 현장확인 및 출입국·외국인관서의 실사에서 실제 업무 가능 여부를 엄격히 점검하므로, 독립된 사무 공간과 책상·PC·간판 등 집기가 갖추어진 실제 사업장 임대차계약을 체결해야 안전합니다.</p>
-                </div>
-            </div>
+                </details>
 
-            <!-- Q4 -->
-            <div class="faq-item bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden transition" data-category="cat2" data-keywords="의료기기 수입업 허가 품목 인증 KGMP 식약처">
-                <button type="button" onclick="toggleFaqItem(this)" class="w-full text-left p-6 flex items-start justify-between gap-4 hover:bg-slate-50/80 transition cursor-pointer">
-                    <div class="flex items-start gap-3">
-                        <span class="bg-emerald-50 text-emerald-700 text-xs font-extrabold px-2.5 py-1 rounded-md flex-shrink-0 mt-0.5">의료·인허가</span>
-                        <h3 class="text-base md:text-lg font-bold text-slate-900 leading-snug">Q. 의료기기 수입업 허가와 품목 인증·허가는 동시에 진행할 수 있나요?</h3>
+                <details class="group bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-6 cursor-pointer font-bold text-slate-900 hover:text-brand transition">
+                        <span class="flex items-start gap-3"><span class="text-brand font-extrabold">Q3.</span><span>외국인이 한국에서 종합여행사를 창업하려면 어떤 비자와 요건이 필요한가요?</span></span>
+                        <span class="text-brand text-xl font-bold transition-transform group-open:rotate-45 flex-shrink-0">+</span>
+                    </summary>
+                    <div class="px-6 pb-6 pt-2 text-sm md:text-base text-slate-600 leading-relaxed border-t border-slate-100">
+                        <p class="mb-4">
+                            <strong>자본금 5,000만 원 이상</strong>, 건축물대장상 <strong>제1·2종 근린생활시설 또는 업무시설 용도의 독립 사무실</strong>, 그리고 경영활동이 허용된 체류자격(<strong>F-2·F-5·F-6 비자</strong> 또는 1억 원 이상 외투법인 설립 후 <strong>D-8 비자</strong>)을 모두 갖추어야 관할 시·군·구청 관광과 등록이 가능합니다.
+                        </p>
+                        <a href="/cases/case-11.html" class="inline-flex items-center gap-1.5 text-xs md:text-sm font-bold text-brand hover:underline bg-brand-light px-3.5 py-2 rounded-lg">
+                            &rarr; [여행업] 비자별 외국인 종합여행사 창업·등록 요건 실무 가이드 보기
+                        </a>
                     </div>
-                    <svg class="faq-arrow w-5 h-5 text-slate-400 flex-shrink-0 mt-1 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
-                </button>
-                <div class="faq-answer hidden px-6 pb-6 pt-2 border-t border-slate-100 bg-slate-50/50 text-sm md:text-base text-slate-700 leading-relaxed">
-                    <p>의료기기 수입업을 영위하려면 먼저 지방식품의약품안전청으로부터 <strong>수입업 허가(시설·품질책임자 요건 구비)</strong>를 받아야 하며, 이와 연계하여 수입하려는 의료기기의 등급(1~4등급)에 따른 품목신고·인증·허가 및 KGMP(의료기기 제조 및 품질관리기준) 적합인정을 갖추어야 합니다.</p>
-                </div>
+                </details>
             </div>
+        </section>
 
-            <!-- Q5 -->
-            <div class="faq-item bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden transition" data-category="cat2" data-keywords="수입식품 해외제조업소 등록 수입신고 HACCP 해썹 통관">
-                <button type="button" onclick="toggleFaqItem(this)" class="w-full text-left p-6 flex items-start justify-between gap-4 hover:bg-slate-50/80 transition cursor-pointer">
-                    <div class="flex items-start gap-3">
-                        <span class="bg-emerald-50 text-emerald-700 text-xs font-extrabold px-2.5 py-1 rounded-md flex-shrink-0 mt-0.5">의료·인허가</span>
-                        <h3 class="text-base md:text-lg font-bold text-slate-900 leading-snug">Q. 수입식품 해외제조업소 등록과 수입신고는 어떻게 진행되나요?</h3>
+        <!-- 분야 02 -->
+        <section id="faq-license" class="scroll-mt-32">
+            <div class="flex items-center gap-3 mb-5">
+                <span class="bg-brand text-white text-xs font-extrabold px-3 py-1 rounded-lg">02</span>
+                <h2 class="text-xl md:text-2xl font-extrabold text-slate-900">의료기기 · 의료관광(KAHF) · 기업인증 · R&amp;D</h2>
+            </div>
+            <div class="space-y-3">
+                <details class="group bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-6 cursor-pointer font-bold text-slate-900 hover:text-brand transition">
+                        <span class="flex items-start gap-3"><span class="text-brand font-extrabold">Q4.</span><span>같은 2등급 의료기기(전자·적외선 체온계 등)인데 어떤 제품은 NIDS 인증, 어떤 제품은 식약처 허가를 받나요?</span></span>
+                        <span class="text-brand text-xl font-bold transition-transform group-open:rotate-45 flex-shrink-0">+</span>
+                    </summary>
+                    <div class="px-6 pb-6 pt-2 text-sm md:text-base text-slate-600 leading-relaxed border-t border-slate-100">
+                        <p class="mb-4">
+                            기존에 허가·인증된 의료기기와 <strong>본질적으로 동등한 제품</strong>은 한국의료기기안전정보원(NIDS)의 2등급 인증으로 진행되지만, <strong>임상자료로 정확도를 입증해야 하거나 스마트폰 앱 연동(원격 전송) 기능</strong>이 있는 유헬스케어 제품은 식품의약품안전처(MFDS) 허가 대상이 됩니다. 선적 전에 수입업허가와 품목 인허가를 먼저 마쳐야 합니다.
+                        </p>
+                        <a href="/cases/case-08.html" class="inline-flex items-center gap-1.5 text-xs md:text-sm font-bold text-brand hover:underline bg-brand-light px-3.5 py-2 rounded-lg">
+                            &rarr; [의료기기 인허가] 1등급 품목신고 vs 2등급 인증·식약처 허가 가이드 보기
+                        </a>
                     </div>
-                    <svg class="faq-arrow w-5 h-5 text-slate-400 flex-shrink-0 mt-1 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
-                </button>
-                <div class="faq-answer hidden px-6 pb-6 pt-2 border-t border-slate-100 bg-slate-50/50 text-sm md:text-base text-slate-700 leading-relaxed">
-                    <p>「수입식품안전관리 특별법」에 따라 통관 전 반드시 <strong>수출국 해외제조업소 등록</strong>을 먼저 완료해야 하며, 한국 내 수입식품등 수입·판매업 영업등록 후 식약처 수입신고 및 한글표시사항·정밀검사를 거쳐 통관됩니다.</p>
-                </div>
-            </div>
+                </details>
 
-            <!-- Q6 -->
-            <div class="faq-item bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden transition" data-category="cat2" data-keywords="비영리 사단법인 재단법인 설립 기본재산 출연금 주무관청">
-                <button type="button" onclick="toggleFaqItem(this)" class="w-full text-left p-6 flex items-start justify-between gap-4 hover:bg-slate-50/80 transition cursor-pointer">
-                    <div class="flex items-start gap-3">
-                        <span class="bg-emerald-50 text-emerald-700 text-xs font-extrabold px-2.5 py-1 rounded-md flex-shrink-0 mt-0.5">의료·인허가</span>
-                        <h3 class="text-base md:text-lg font-bold text-slate-900 leading-snug">Q. 비영리 사단법인이나 재단법인 설립 시 기본재산(출연금) 기준은 얼마인가요?</h3>
+                <details class="group bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-6 cursor-pointer font-bold text-slate-900 hover:text-brand transition">
+                        <span class="flex items-start gap-3"><span class="text-brand font-extrabold">Q5.</span><span>성형외과·피부과가 외국인환자 유치기관으로 등록하려면 일반 배상책임보험으로 가능한가요?</span></span>
+                        <span class="text-brand text-xl font-bold transition-transform group-open:rotate-45 flex-shrink-0">+</span>
+                    </summary>
+                    <div class="px-6 pb-6 pt-2 text-sm md:text-base text-slate-600 leading-relaxed border-t border-slate-100">
+                        <p class="mb-4">
+                            일반 국내 환자용 배상보험으로는 등록이 반려됩니다. 해당 진료과목 전문의 보유와 함께, 약관 또는 특약에 <strong>외국인 환자 진료 시 발생한 손해배상을 명시 보장하는 연간 배상한도 1억 원 이상</strong>(종합병원 2억 원 이상)의 배상책임보험에 가입해야 하며, 등록 후 매년 2월 말 실적보고(무실적 포함) 의무를 이행해야 합니다.
+                        </p>
+                        <div class="flex flex-wrap gap-2">
+                            <a href="/cases/case-12.html" class="inline-flex items-center gap-1.5 text-xs md:text-sm font-bold text-brand hover:underline bg-brand-light px-3.5 py-2 rounded-lg">
+                                &rarr; 성형외과·피부과 유치기관 등록 가이드
+                            </a>
+                            <a href="/cases/case-07.html" class="inline-flex items-center gap-1.5 text-xs md:text-sm font-bold text-brand hover:underline bg-brand-light px-3.5 py-2 rounded-lg">
+                                &rarr; 카프인증(KAHF) 혜택 8가지 총정리
+                            </a>
+                        </div>
                     </div>
-                    <svg class="faq-arrow w-5 h-5 text-slate-400 flex-shrink-0 mt-1 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
-                </button>
-                <div class="faq-answer hidden px-6 pb-6 pt-2 border-t border-slate-100 bg-slate-50/50 text-sm md:text-base text-slate-700 leading-relaxed">
-                    <p>민법 제32조에 따른 비영리법인 설립은 주무관청(보건복지부, 문화체육관광부, 시·도 등)과 목적사업 성격에 따라 심사 기준이 다릅니다. 사단법인은 회원 회비 및 운영 재원 조달 계획이 명확해야 하며, 재단법인은 목적사업을 영속적으로 수행할 수 있는 기본재산 출연이 필수입니다.</p>
-                </div>
-            </div>
+                </details>
 
-            <!-- Q7 -->
-            <div class="faq-item bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden transition" data-category="cat3" data-keywords="군인 징계 출석통지서 항고 징계위원회 의견서 감경">
-                <button type="button" onclick="toggleFaqItem(this)" class="w-full text-left p-6 flex items-start justify-between gap-4 hover:bg-slate-50/80 transition cursor-pointer">
-                    <div class="flex items-start gap-3">
-                        <span class="bg-amber-50 text-amber-800 text-xs font-extrabold px-2.5 py-1 rounded-md flex-shrink-0 mt-0.5">처분·군인징계</span>
-                        <h3 class="text-base md:text-lg font-bold text-slate-900 leading-snug">Q. 군인 징계위원회 출석통지서를 받았습니다. 언제부터 대응해야 하나요?</h3>
+                <details class="group bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-6 cursor-pointer font-bold text-slate-900 hover:text-brand transition">
+                        <span class="flex items-start gap-3"><span class="text-brand font-extrabold">Q6.</span><span>벤처기업인증의 법인세 50% 감면 골든타임과 연구개발전담부서·기업부설연구소 설립 기준은 무엇인가요?</span></span>
+                        <span class="text-brand text-xl font-bold transition-transform group-open:rotate-45 flex-shrink-0">+</span>
+                    </summary>
+                    <div class="px-6 pb-6 pt-2 text-sm md:text-base text-slate-600 leading-relaxed border-t border-slate-100">
+                        <p class="mb-4">
+                            벤처기업인증의 핵심 혜택인 <strong>법인세·소득세 50% 감면 및 취득세 75% 감면은 창업 후 3년 이내</strong> 인증받은 기업에만 적용됩니다. 또한 연구원이 1명뿐인 초기 기업은 <strong>연구개발전담부서(연구원 1명 이상)</strong>로, 연구원이 2~3명 이상이면 <strong>기업부설연구소</strong>로 설립해 연구·인력개발비 25% 세액공제까지 연계할 수 있습니다.
+                        </p>
+                        <div class="flex flex-wrap gap-2">
+                            <a href="/cases/case-09.html" class="inline-flex items-center gap-1.5 text-xs md:text-sm font-bold text-brand hover:underline bg-brand-light px-3.5 py-2 rounded-lg">
+                                &rarr; 벤처기업인증 유형별 요건 가이드
+                            </a>
+                            <a href="/cases/case-10.html" class="inline-flex items-center gap-1.5 text-xs md:text-sm font-bold text-brand hover:underline bg-brand-light px-3.5 py-2 rounded-lg">
+                                &rarr; 기업부설연구소 vs 연구개발전담부서 비교
+                            </a>
+                        </div>
                     </div>
-                    <svg class="faq-arrow w-5 h-5 text-slate-400 flex-shrink-0 mt-1 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
-                </button>
-                <div class="faq-answer hidden px-6 pb-6 pt-2 border-t border-slate-100 bg-slate-50/50 text-sm md:text-base text-slate-700 leading-relaxed">
-                    <p><strong>출석통지서를 받은 즉시(원심 징계위원회 개최 전)</strong>부터 사실관계 정리와 의견서 제출을 준비해야 합니다. 징계위원회 의결 이후 항고 단계에서는 원심의 양정 부당성이나 절차적 하자를 뒤집기가 훨씬 까다로우므로 초기 진술과 감경 사유 입증이 가장 중요합니다.</p>
-                </div>
+                </details>
             </div>
+        </section>
 
-            <!-- Q8 -->
-            <div class="faq-item bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden transition" data-category="cat3" data-keywords="영업정지 행정심판 집행정지 과징금 90일 음식점 숙박업">
-                <button type="button" onclick="toggleFaqItem(this)" class="w-full text-left p-6 flex items-start justify-between gap-4 hover:bg-slate-50/80 transition cursor-pointer">
-                    <div class="flex items-start gap-3">
-                        <span class="bg-amber-50 text-amber-800 text-xs font-extrabold px-2.5 py-1 rounded-md flex-shrink-0 mt-0.5">처분·군인징계</span>
-                        <h3 class="text-base md:text-lg font-bold text-slate-900 leading-snug">Q. 음식점이나 숙박업 영업정지 처분을 받았는데 당장 영업을 멈춰야 하나요?</h3>
+        <!-- 분야 03 -->
+        <section id="faq-military" class="scroll-mt-32">
+            <div class="flex items-center gap-3 mb-5">
+                <span class="bg-brand text-white text-xs font-extrabold px-3 py-1 rounded-lg">03</span>
+                <h2 class="text-xl md:text-2xl font-extrabold text-slate-900">군인 징계항고 · 계급복원 · 행정처분 대응</h2>
+            </div>
+            <div class="space-y-3">
+                <details class="group bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-6 cursor-pointer font-bold text-slate-900 hover:text-brand transition">
+                        <span class="flex items-start gap-3"><span class="text-brand font-extrabold">Q7.</span><span>군 복무 중 휴가단축 징계를 2번 받으면 정말 상병으로 전역하게 되나요?</span></span>
+                        <span class="text-brand text-xl font-bold transition-transform group-open:rotate-45 flex-shrink-0">+</span>
+                    </summary>
+                    <div class="px-6 pb-6 pt-2 text-sm md:text-base text-slate-600 leading-relaxed border-t border-slate-100">
+                        <p class="mb-4">
+                            네, 「군인사법 시행규칙」에 따라 휴가단축이나 감봉 처분을 받으면 1회당 진급이 2개월 제한됩니다. 현 의무복무기간 18개월 중 <strong>2회 누적 시 총 4개월이 지연</strong>되어 병장 진급일보다 전역일이 먼저 도래해 <strong>상병전역</strong>하게 되므로, 징계위원회 전 사전 의견서와 처분 후 30일 이내 징계항고로 방어해야 합니다.
+                        </p>
+                        <a href="/cases/case-13.html" class="inline-flex items-center gap-1.5 text-xs md:text-sm font-bold text-brand hover:underline bg-brand-light px-3.5 py-2 rounded-lg">
+                            &rarr; [군인징계] 휴가단축 2회 상병전역 방어 및 징계항고 실무 가이드 보기
+                        </a>
                     </div>
-                    <svg class="faq-arrow w-5 h-5 text-slate-400 flex-shrink-0 mt-1 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
-                </button>
-                <div class="faq-answer hidden px-6 pb-6 pt-2 border-t border-slate-100 bg-slate-50/50 text-sm md:text-base text-slate-700 leading-relaxed">
-                    <p>행정심판 청구와 동시에 <strong>'집행정지 신청'</strong>을 접수하여 인용 결정을 받으면 행정심판 재결이 나올 때까지 영업을 계속할 수 있습니다. 처분이 있음을 알게 된 날로부터 <strong>90일 이내</strong>에 행정심판을 청구해야 하며, 영업정지 개시일 전에 집행정지를 신청하는 것이 핵심입니다.</p>
-                </div>
-            </div>
+                </details>
 
-            <!-- Q9 -->
-            <div class="faq-item bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden transition" data-category="cat4" data-keywords="번역확인증명서 번역공증 차이 외국어번역행정사 출입국 등기소">
-                <button type="button" onclick="toggleFaqItem(this)" class="w-full text-left p-6 flex items-start justify-between gap-4 hover:bg-slate-50/80 transition cursor-pointer">
-                    <div class="flex items-start gap-3">
-                        <span class="bg-purple-50 text-purple-800 text-xs font-extrabold px-2.5 py-1 rounded-md flex-shrink-0 mt-0.5">번역·인증</span>
-                        <h3 class="text-base md:text-lg font-bold text-slate-900 leading-snug">Q. 행정사의 번역확인증명서와 공증사무소 번역공증은 어떤 차이가 있나요?</h3>
+                <details class="group bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-6 cursor-pointer font-bold text-slate-900 hover:text-brand transition">
+                        <span class="flex items-start gap-3"><span class="text-brand font-extrabold">Q8.</span><span>강등 처분을 받고 이미 상병·일병으로 전역했는데, 전역 후에도 항고하면 더 세게 처벌받지는 않나요?</span></span>
+                        <span class="text-brand text-xl font-bold transition-transform group-open:rotate-45 flex-shrink-0">+</span>
+                    </summary>
+                    <div class="px-6 pb-6 pt-2 text-sm md:text-base text-slate-600 leading-relaxed border-t border-slate-100">
+                        <p class="mb-4">
+                            <strong>징계처분통지서를 받은 날부터 30일 이내</strong>라면 전역 후 민간인 신분이 되었더라도 상급부대 항고심사위원회에 징계항고를 제기할 수 있습니다. 또한 항고심사에는 <strong>불이익변경금지 원칙</strong>이 적용되어 원처분보다 무거운 징계를 내릴 수 없으며, 감경 의결 시 병장·상병 전역 계급과 급여 차액까지 원상복귀됩니다.
+                        </p>
+                        <div class="flex flex-wrap gap-2">
+                            <a href="/cases/case-14.html" class="inline-flex items-center gap-1.5 text-xs md:text-sm font-bold text-brand hover:underline bg-brand-light px-3.5 py-2 rounded-lg">
+                                &rarr; 전역 후 30일 강등→감봉 계급복원 사례
+                            </a>
+                            <a href="/cases/case-16.html" class="inline-flex items-center gap-1.5 text-xs md:text-sm font-bold text-brand hover:underline bg-brand-light px-3.5 py-2 rounded-lg">
+                                &rarr; 강등→휴가단축 5일 병장 원상복귀 사례
+                            </a>
+                        </div>
                     </div>
-                    <svg class="faq-arrow w-5 h-5 text-slate-400 flex-shrink-0 mt-1 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
-                </button>
-                <div class="faq-answer hidden px-6 pb-6 pt-2 border-t border-slate-100 bg-slate-50/50 text-sm md:text-base text-slate-700 leading-relaxed">
-                    <p>「행정사법」 제2조에 따라 국가자격 외국어번역행정사가 발급하는 <strong>'번역확인증명서'</strong>는 국내 출입국·외국인관서, 시·구청, 등기소, 세무서 등 행정기관 제출 시 공신력을 인정받습니다. 반면 해외 국가기관·해외 대학에 제출할 서류는 외교부 아포스티유 또는 영사확인을 위해 공증인의 번역공증이 필요한 경우가 많으므로 제출처에 맞춰 정확히 안내해 드립니다.</p>
-                </div>
-            </div>
+                </details>
 
-            <!-- Q10 -->
-            <div class="faq-item bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden transition" data-category="cat4" data-keywords="해외범죄경력증명서 학위증명서 아포스티유 영사확인 비자 서류">
-                <button type="button" onclick="toggleFaqItem(this)" class="w-full text-left p-6 flex items-start justify-between gap-4 hover:bg-slate-50/80 transition cursor-pointer">
-                    <div class="flex items-start gap-3">
-                        <span class="bg-purple-50 text-purple-800 text-xs font-extrabold px-2.5 py-1 rounded-md flex-shrink-0 mt-0.5">번역·인증</span>
-                        <h3 class="text-base md:text-lg font-bold text-slate-900 leading-snug">Q. 해외에서 발급받은 범죄경력증명서나 학위증명서를 한국 관공서에 제출하려면 어떻게 해야 하나요?</h3>
+                <details class="group bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-6 cursor-pointer font-bold text-slate-900 hover:text-brand transition">
+                        <span class="flex items-start gap-3"><span class="text-brand font-extrabold">Q9.</span><span>건축법 위반 시정명령 사전통지서나 공시지가 이의신청은 언제까지 대응해야 하나요?</span></span>
+                        <span class="text-brand text-xl font-bold transition-transform group-open:rotate-45 flex-shrink-0">+</span>
+                    </summary>
+                    <div class="px-6 pb-6 pt-2 text-sm md:text-base text-slate-600 leading-relaxed border-t border-slate-100">
+                        <p class="mb-4">
+                            건축법 위반(무단용도변경 등) 시정명령 사전통지서는 본 처분(위반건축물 등재 및 이행강제금 부과) 전 <strong>지정된 의견제출 기한 내</strong>에 법리적 의견제출서와 현장 실사 대비 정비를 마쳐야 처분 종결이 가능합니다. 개별공시지가·공시가격 이의신청 역시 <strong>결정·공시일부터 30일 이내</strong>에 상향 또는 하향 근거를 갖추어 제출해야 합니다.
+                        </p>
+                        <a href="/cases/case-18.html" class="inline-flex items-center gap-1.5 text-xs md:text-sm font-bold text-brand hover:underline bg-brand-light px-3.5 py-2 rounded-lg">
+                            &rarr; [행정처분·이의신청] 공시가격 이의신청 및 건축법 위반 사전통지 대응 가이드 보기
+                        </a>
                     </div>
-                    <svg class="faq-arrow w-5 h-5 text-slate-400 flex-shrink-0 mt-1 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
-                </button>
-                <div class="faq-answer hidden px-6 pb-6 pt-2 border-t border-slate-100 bg-slate-50/50 text-sm md:text-base text-slate-700 leading-relaxed">
-                    <p>발급 국가가 <strong>아포스티유 협약국</strong>인 경우 해당 국가 권한기관에서 아포스티유(Apostille) 확인을 받고, <strong>협약국이 아닌 경우</strong> 주재국 한국영사관의 영사확인을 받은 뒤 한국어 번역문과 행정사 번역확인증명서를 첨부하여 제출해야 합니다.</p>
-                </div>
+                </details>
             </div>
+        </section>
 
-        </div>
+        <!-- 분야 04 -->
+        <section id="faq-translation" class="scroll-mt-32">
+            <div class="flex items-center gap-3 mb-5">
+                <span class="bg-brand text-white text-xs font-extrabold px-3 py-1 rounded-lg">04</span>
+                <h2 class="text-xl md:text-2xl font-extrabold text-slate-900">공인번역 · 번역확인증명서 · 원본대조필 · 아포스티유</h2>
+            </div>
+            <div class="space-y-3">
+                <details class="group bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-6 cursor-pointer font-bold text-slate-900 hover:text-brand transition">
+                        <span class="flex items-start gap-3"><span class="text-brand font-extrabold">Q10.</span><span>미국(USCIS)·캐나다(IRCC) 영주권 및 배우자 초청비자 제출 시 한국 증명서는 어떻게 번역·인증하나요?</span></span>
+                        <span class="text-brand text-xl font-bold transition-transform group-open:rotate-45 flex-shrink-0">+</span>
+                    </summary>
+                    <div class="px-6 pb-6 pt-2 text-sm md:text-base text-slate-600 leading-relaxed border-t border-slate-100">
+                        <p class="mb-4">
+                            반드시 '일반'이 아닌 모든 이력이 기재된 <strong>'상세(Detailed)' 유형</strong>으로 가족·기본·혼인관계증명서를 발급받은 뒤, 행정사법 제20조에 따른 국가자격 <strong>외국어번역행정사의 영문 번역 및 번역확인증명서(Certificate of Translation)</strong>를 첨부하면 별도의 고액 변호사 공증 없이 USCIS 및 IRCC 심사를 안전하게 통과할 수 있습니다.
+                        </p>
+                        <div class="flex flex-wrap gap-2">
+                            <a href="/cases/case-19.html" class="inline-flex items-center gap-1.5 text-xs md:text-sm font-bold text-brand hover:underline bg-brand-light px-3.5 py-2 rounded-lg">
+                                &rarr; 미국 배우자 초청비자(USCIS) 번역확인증명서 가이드
+                            </a>
+                            <a href="/cases/case-21.html" class="inline-flex items-center gap-1.5 text-xs md:text-sm font-bold text-brand hover:underline bg-brand-light px-3.5 py-2 rounded-lg">
+                                &rarr; 캐나다 영주권(IRCC) 가·기·혼 공인번역 가이드
+                            </a>
+                        </div>
+                    </div>
+                </details>
 
-        <div id="faq-empty-msg" class="hidden bg-white rounded-2xl p-10 border border-slate-200 text-center text-slate-500 text-sm">
-            입력하신 검색어와 일치하는 질문이 없습니다. 아래 상담 채널로 직접 문의해 주시면 빠르게 안내해 드리겠습니다.
-        </div>
+                <details class="group bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-6 cursor-pointer font-bold text-slate-900 hover:text-brand transition">
+                        <span class="flex items-start gap-3"><span class="text-brand font-extrabold">Q11.</span><span>공증사무소에서 거절된 여권 원본대조필(Certified True Copy)과 해외 제출용 아포스티유는 어떻게 진행되나요?</span></span>
+                        <span class="text-brand text-xl font-bold transition-transform group-open:rotate-45 flex-shrink-0">+</span>
+                    </summary>
+                    <div class="px-6 pb-6 pt-2 text-sm md:text-base text-slate-600 leading-relaxed border-t border-slate-100">
+                        <p class="mb-4">
+                            일반 공증사무소에서 사본 인증이 어려운 대한민국 여권 등 정부 발급 신분증은 <strong>외국어번역행정사가 원본을 직접 육안 대조한 뒤 사본 각 면에 원본대조필과 영문 사실확인증명서를 발급</strong>합니다. 또한 해외 제출용 아포스티유는 영문 공문서 원문은 외교부에서 즉시 발급되며, 국문 서류 번역본은 공증촉탁을 거쳐 법무부 스티커형 아포스티유를 발급받습니다.
+                        </p>
+                        <div class="flex flex-wrap gap-2">
+                            <a href="/cases/case-20.html" class="inline-flex items-center gap-1.5 text-xs md:text-sm font-bold text-brand hover:underline bg-brand-light px-3.5 py-2 rounded-lg">
+                                &rarr; 여권 원본대조필 및 사실확인증명서 가이드
+                            </a>
+                            <a href="/cases/case-22.html" class="inline-flex items-center gap-1.5 text-xs md:text-sm font-bold text-brand hover:underline bg-brand-light px-3.5 py-2 rounded-lg">
+                                &rarr; 공문서 vs 사문서 맞춤형 아포스티유 인증 가이드
+                            </a>
+                            <a href="/cases/case-23.html" class="inline-flex items-center gap-1.5 text-xs md:text-sm font-bold text-brand hover:underline bg-brand-light px-3.5 py-2 rounded-lg">
+                                &rarr; 해외 유통계약서 국내 제출용 번역확인증명서
+                            </a>
+                        </div>
+                    </div>
+                </details>
+            </div>
+        </section>
 
-        <!-- 하단 맞춤 상담 유도 배너 -->
-        <div class="mt-14 bg-brand-light border border-blue-200 rounded-2xl p-8 flex flex-col md:flex-row items-center justify-between gap-6">
+        <!-- 하단 1:1 상담 유도 박스 -->
+        <section class="bg-brand-light rounded-3xl p-8 md:p-10 border border-blue-100 flex flex-col md:flex-row items-center justify-between gap-6">
             <div>
-                <h3 class="text-lg md:text-xl font-bold text-slate-900 mb-1">찾으시는 답변이 없으신가요?</h3>
-                <p class="text-xs md:text-sm text-slate-600">개별 사안의 구체적인 조건과 서류 요건을 대표 행정사가 직접 검토해 드립니다.</p>
+                <h3 class="text-lg md:text-xl font-extrabold text-slate-900 mb-1.5">찾으시는 답변이 없거나 개별 사안 검토가 필요하신가요?</h3>
+                <p class="text-xs md:text-sm text-slate-600">서류 사진이나 처분 통지서를 보내주시면 대표 행정사가 직접 검토 후 최적의 해결 절차와 견적을 안내해 드립니다.</p>
             </div>
             <div class="flex flex-wrap gap-3 flex-shrink-0">
-                <a href="contact.html#inquiry-form" class="bg-brand hover:bg-brand-hover text-white text-sm font-bold px-6 py-3 rounded-xl shadow transition">1:1 상담 신청하기</a>
-                <a href="cases.html" class="bg-white hover:bg-slate-100 text-slate-700 border border-slate-300 text-sm font-bold px-5 py-3 rounded-xl transition">실무 칼럼 보기</a>
+                <a href="/contact.html#inquiry-form" class="bg-brand hover:bg-brand-hover text-white text-sm font-bold px-6 py-3 rounded-xl shadow transition">1:1 상담 신청하기</a>
+                <a href="/cases.html" class="bg-white hover:bg-slate-100 text-slate-700 border border-slate-300 text-sm font-bold px-5 py-3 rounded-xl transition">실무 칼럼 전체보기</a>
             </div>
-        </div>
-    </section>
+        </section>
+    </main>
 
-    <!-- 4. 푸터 -->
+    <!-- 5. 푸터 -->
     <footer class="bg-brand-footer text-slate-600 py-12 px-6 border-t border-slate-200 mt-12">
         <div class="max-w-7xl mx-auto">
             <div class="mb-8">
-                <a href="index.html" class="inline-block hover:opacity-80 transition">
+                <a href="/index.html" class="inline-block hover:opacity-80 transition">
                     <h2 class="text-xl font-bold text-slate-900 mb-4">공인번역&일반 행정사사무소 온:ON</h2>
                 </a>
                 <div class="flex flex-wrap items-center gap-x-6 gap-y-2 text-sm text-slate-600">
@@ -496,113 +545,15 @@
             <div class="flex flex-col md:flex-row justify-between items-center text-xs text-slate-400 border-t border-slate-200 pt-6">
                 <p class="notranslate">&copy; 2026 Certified Public Translation & Administrative Attorneys Office ON:ON. All rights reserved.</p>
                 <div class="flex gap-4 mt-4 md:mt-0">
-                    <a href="cases.html" class="hover:text-slate-600">업무 사례·칼럼</a>
-                    <a href="faq.html" class="hover:text-slate-600">자주 묻는 질문</a>
-                    <a href="privacy.html" class="hover:text-slate-600">개인정보처리방침</a>
-                    <a href="terms.html" class="hover:text-slate-600">이용약관</a>
+                    <a href="/cases.html" class="hover:text-slate-600">업무 사례·칼럼</a>
+                    <a href="/faq.html" class="hover:text-slate-600">자주 묻는 질문</a>
+                    <a href="/privacy.html" class="hover:text-slate-600">개인정보처리방침</a>
+                    <a href="/terms.html" class="hover:text-slate-600">이용약관</a>
                 </div>
             </div>
         </div>
     </footer>
 
-    <!-- FAQ 아코디언 + 실시간 필터링 스크립트 -->
-    <script>
-        let currentFaqCat = 'all';
-        let allExpanded = false;
-
-        function toggleFaqItem(btn) {
-            const item = btn.closest('.faq-item');
-            const answer = item.querySelector('.faq-answer');
-            const arrow = item.querySelector('.faq-arrow');
-            const isHidden = answer.classList.contains('hidden');
-
-            if (isHidden) {
-                answer.classList.remove('hidden');
-                arrow.classList.add('rotate-180');
-            } else {
-                answer.classList.add('hidden');
-                arrow.classList.remove('rotate-180');
-            }
-        }
-
-        function toggleAllFaqs() {
-            const items = document.querySelectorAll('.faq-item:not(.hidden)');
-            const btn = document.getElementById('toggle-all-btn');
-            allExpanded = !allExpanded;
-
-            items.forEach(item => {
-                const answer = item.querySelector('.faq-answer');
-                const arrow = item.querySelector('.faq-arrow');
-                if (allExpanded) {
-                    answer.classList.remove('hidden');
-                    arrow.classList.add('rotate-180');
-                } else {
-                    answer.classList.add('hidden');
-                    arrow.classList.remove('rotate-180');
-                }
-            });
-
-            if (btn) btn.textContent = allExpanded ? '모두 접기' : '모두 펼치기';
-        }
-
-        function setFaqCategory(cat) {
-            currentFaqCat = cat;
-            document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
-            const active = document.getElementById('faq-btn-' + cat);
-            if (active) active.classList.add('active');
-            applyFaqFilters();
-        }
-
-        function clearFaqSearch() {
-            const input = document.getElementById('faq-search-input');
-            if (input) input.value = '';
-            applyFaqFilters();
-        }
-
-        function applyFaqFilters() {
-            const input = document.getElementById('faq-search-input');
-            const clearBtn = document.getElementById('faq-search-clear');
-            const query = (input ? input.value : '').trim().toLowerCase();
-
-            if (clearBtn) {
-                if (query.length > 0) clearBtn.classList.remove('hidden');
-                else clearBtn.classList.add('hidden');
-            }
-
-            const items = document.querySelectorAll('.faq-item');
-            let visibleCount = 0;
-
-            items.forEach(item => {
-                const itemCat = item.getAttribute('data-category');
-                const searchable = (item.textContent + ' ' + (item.getAttribute('data-keywords') || '')).toLowerCase();
-                const matchCat = (currentFaqCat === 'all' || itemCat === currentFaqCat);
-                const matchQuery = (!query || searchable.includes(query));
-
-                if (matchCat && matchQuery) {
-                    item.classList.remove('hidden');
-                    visibleCount++;
-                    // 검색어 입력 시 일치하는 답변은 자동으로 펼쳐서 보여줌
-                    if (query.length > 0) {
-                        item.querySelector('.faq-answer').classList.remove('hidden');
-                        item.querySelector('.faq-arrow').classList.add('rotate-180');
-                    }
-                } else {
-                    item.classList.add('hidden');
-                }
-            });
-
-            const countLabel = document.getElementById('faq-count-label');
-            if (countLabel) countLabel.textContent = `총 ${visibleCount}개의 질문`;
-
-            const emptyMsg = document.getElementById('faq-empty-msg');
-            if (emptyMsg) {
-                if (visibleCount === 0) emptyMsg.classList.remove('hidden');
-                else emptyMsg.classList.add('hidden');
-            }
-        }
-    </script>
-
-    <!-- 채널톡 플러그인 -->
     <script>
       (function() {
         var w = window;

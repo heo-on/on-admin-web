@@ -17,10 +17,17 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="robots" content="index, follow">
-    <title>Certified Translation & Legal Apostille in Seoul | Certified Public Translation & Administrative Attorneys Office ON:ON</title>
+    <title>Certified Translation &amp; Legal Apostille in Seoul | Certified Public Translation &amp; Administrative Attorneys Office ON:ON</title>
     <meta name="description" content="Issuance of Certificate of Translation, consular legalization, and Apostille in Seoul. Legal translation of POA, CPA reports, corporate contracts, and academic records.">
+    <link rel="canonical" href="https://on-admin.com/en/service4.html">
+    <link rel="alternate" hreflang="ko" href="https://on-admin.com/service4.html">
+    <link rel="alternate" hreflang="en" href="https://on-admin.com/en/service4.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://on-admin.com/cn/service4.html">
+    <link rel="alternate" hreflang="ja" href="https://on-admin.com/jp/service4.html">
+    <link rel="alternate" hreflang="x-default" href="https://on-admin.com/en/service4.html">
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Office ON:ON | Certified Translation & Legal Apostille in Korea">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Office ON:ON | Certified Translation &amp; Legal Apostille in Korea">
     <meta property="og:description" content="Giving our 'ON' (all) for your successful global business. Official translation confirmation certificates, POA notarization, graduation certificates, and Hague Apostille agency.">
     <meta property="og:image" content="https://on-admin.com/og-image.png">
     <meta property="og:url" content="https://on-admin.com/en/service4.html">
@@ -63,41 +70,26 @@
             const mainTitleElement = document.getElementById('dynamic-main-title');
             if (mainTitleElement) {
                 if (langCode === 'ko') {
-                    mainTitleElement.innerHTML = '공인번역&일반 행정사사무소 온:ON';
+                    mainTitleElement.innerHTML = '공인번역&amp;일반 행정사사무소 온:ON';
                 } else if (langCode === 'zh-CN') {
                     mainTitleElement.innerHTML = '公认翻译及行政律师事务所 ON:ON';
                 } else if (langCode === 'ja') {
                     mainTitleElement.innerHTML = '公認翻訳および行政書士事務所 ON:ON';
                 } else {
-                    mainTitleElement.innerHTML = 'Certified Public Translation &<br>Administrative Attorneys Office ON:ON';
+                    mainTitleElement.innerHTML = 'Certified Public Translation &amp;<br>Administrative Attorneys Office ON:ON';
                 }
             }
         }
 
         function changeLanguage(langCode) {
-            const baseLang = document.documentElement.getAttribute('lang') || 'en';
-
-            if (langCode === baseLang) {
-                document.cookie = "googtrans=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;";
-                document.cookie = "googtrans=; expires=Thu, 01 Jan 1970 00:00:00 UTC; domain=" + location.hostname + "; path=/;";
-                location.reload();
-            } else {
-                const select = document.querySelector('.goog-te-combo');
-                if (select) { 
-                    select.value = langCode; 
-                    select.dispatchEvent(new Event('change')); 
-                }
-                updateLanguageState(langCode);
-            }
+            if (langCode === 'ko') { window.location.href = '/service4.html'; return; }
+            if (langCode === 'en') { window.location.href = '/en/service4.html'; return; }
+            if (langCode === 'zh-CN') { window.location.href = '/cn/service4.html'; return; }
+            if (langCode === 'ja') { window.location.href = '/jp/service4.html'; return; }
         }
 
         document.addEventListener("DOMContentLoaded", function() {
-            let currentLang = 'en';
-            const match = document.cookie.match(/googtrans=\/[^\/]+\/([a-zA-Z-]+)/);
-            if (match) {
-                currentLang = match[1];
-            }
-            updateLanguageState(currentLang);
+            updateLanguageState('en');
         });
     </script>
     <script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
@@ -132,19 +124,19 @@
     <!-- 1. Header -->
     <header class="bg-white/95 backdrop-blur-md border-b border-slate-200 sticky top-0 z-50">
         <div class="max-w-7xl mx-auto px-6 py-3.5 flex flex-col md:flex-row justify-between items-center gap-3 md:gap-0">
-            <a href="index.html" class="flex items-center gap-3.5 w-full md:w-auto hover:opacity-80 transition cursor-pointer">
+            <a href="/en/index.html" class="flex items-center gap-3.5 w-full md:w-auto hover:opacity-80 transition cursor-pointer">
                 <img src="/logo.png" alt="Office ON:ON Logo" class="h-10 w-auto rounded shadow-sm object-contain border border-slate-100">
                 <div class="flex flex-col">
-                    <span id="dynamic-main-title" class="notranslate text-xs sm:text-sm md:text-base font-bold text-slate-900 leading-tight">Certified Public Translation &<br>Administrative Attorneys Office ON:ON</span>
-                    <span class="notranslate text-[10px] sm:text-[11px] text-slate-500 font-medium tracking-tight mt-1 leading-none block">Certified Public Translation & Administrative Attorneys Office ON:ON</span>
+                    <span id="dynamic-main-title" class="notranslate text-xs sm:text-sm md:text-base font-bold text-slate-900 leading-tight">Certified Public Translation &amp;<br>Administrative Attorneys Office ON:ON</span>
+                    <span class="notranslate text-[10px] sm:text-[11px] text-slate-500 font-medium tracking-tight mt-1 leading-none block">Certified Public Translation &amp; Administrative Attorneys Office ON:ON</span>
                 </div>
             </a>
             <div class="flex items-center gap-4 w-full md:w-auto justify-between md:justify-end">
-                <nav class="hidden lg:flex gap-8 text-sm font-medium text-slate-600 mr-2">
-                    <a href="about.html" class="hover:text-brand transition py-1">About Us</a>
-                    <a href="index.html#services" class="text-brand font-bold py-1">Services</a>
-                    <a href="index.html#cases" class="hover:text-brand transition py-1">Case Studies</a>
-                    <a href="inquiry.html" class="hover:text-brand transition py-1">Inquiry</a>
+                <nav class="hidden lg:flex gap-6 text-sm font-medium text-slate-600 mr-2">
+                    <a href="/en/about.html" class="hover:text-brand transition py-1 whitespace-nowrap">About Us</a>
+                    <a href="/en/index.html#services" class="text-brand font-bold py-1 whitespace-nowrap">Services</a>
+                    <a href="/en/cases.html" class="hover:text-brand transition py-1 whitespace-nowrap">Case Studies</a>
+                    <a href="/en/faq.html" class="hover:text-brand transition py-1 whitespace-nowrap">FAQ</a>
                 </nav>
                 <div class="flex items-center gap-2.5">
                     <div class="flex items-center gap-1 bg-slate-100 p-1 rounded-lg text-xs font-semibold flex-shrink-0">
@@ -153,7 +145,7 @@
                         <button onclick="changeLanguage('zh-CN')" data-lang="zh-CN" class="lang-btn text-slate-500 hover:text-slate-900 px-2 py-1 transition font-medium">CN</button>
                         <button onclick="changeLanguage('ja')" data-lang="ja" class="lang-btn text-slate-500 hover:text-slate-900 px-2 py-1 transition font-medium">JP</button>
                     </div>
-                    <a href="inquiry.html" class="bg-brand text-white text-xs md:text-sm font-bold px-3.5 py-1.5 md:px-4 md:py-1.5 rounded-lg shadow-sm hover:bg-brand-hover transition flex items-center gap-1.5 whitespace-nowrap">
+                    <a href="/en/inquiry.html" class="bg-brand text-white text-xs md:text-sm font-bold px-3.5 py-1.5 md:px-4 md:py-1.5 rounded-lg shadow-sm hover:bg-brand-hover transition flex items-center gap-1.5 whitespace-nowrap">
                         <svg class="w-3.5 h-3.5 hidden sm:block" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
                         <span class="notranslate">Inquiry</span>
                     </a>
@@ -169,14 +161,14 @@
     <!-- 2. Services Navigation Bar -->
     <div class="bg-white border-b border-slate-200 sticky top-[65px] z-40 shadow-sm overflow-x-auto">
         <div class="max-w-5xl mx-auto px-6 flex items-center gap-2 text-xs md:text-sm font-bold py-2.5">
-            <a href="index.html#services" class="py-2 px-3.5 rounded-lg bg-brand text-white hover:bg-brand-hover shadow-sm transition whitespace-nowrap flex items-center gap-1.5 flex-shrink-0">
+            <a href="/en/index.html#services" class="py-2 px-3.5 rounded-lg bg-brand text-white hover:bg-brand-hover shadow-sm transition whitespace-nowrap flex items-center gap-1.5 flex-shrink-0">
                 <svg class="w-4 h-4 stroke-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path></svg> <span>All Services</span>
             </a>
             <span class="text-slate-300">|</span>
-            <a href="service1.html" class="py-2 px-3 border-b-2 border-transparent text-slate-500 hover:text-brand whitespace-nowrap transition">01. FDI & Corporate Setup</a>
-            <a href="service2.html" class="py-2 px-3 border-b-2 border-transparent text-slate-500 hover:text-brand whitespace-nowrap transition">02. Visa, Immigration & Nationality</a>
-            <a href="service3.html" class="py-2 px-3 border-b-2 border-transparent text-slate-500 hover:text-brand whitespace-nowrap transition">03. Corporate Permits & Licenses</a>
-            <a href="service4.html" class="py-2 px-3 border-b-2 border-brand text-brand whitespace-nowrap bg-brand-light/40 rounded">04. Certified Translation & Apostille</a>
+            <a href="/en/service1.html" class="py-2 px-3 border-b-2 border-transparent text-slate-500 hover:text-brand whitespace-nowrap transition">01. FDI &amp; Corporate Setup</a>
+            <a href="/en/service2.html" class="py-2 px-3 border-b-2 border-transparent text-slate-500 hover:text-brand whitespace-nowrap transition">02. Visa, Immigration &amp; Nationality</a>
+            <a href="/en/service3.html" class="py-2 px-3 border-b-2 border-transparent text-slate-500 hover:text-brand whitespace-nowrap transition">03. Corporate Permits &amp; Licenses</a>
+            <a href="/en/service4.html" class="py-2 px-3 border-b-2 border-brand text-brand whitespace-nowrap bg-brand-light/40 rounded">04. Certified Translation &amp; Apostille</a>
         </div>
     </div>
 
@@ -185,8 +177,8 @@
         <div class="max-w-5xl mx-auto text-center relative z-10">
             <span class="inline-block bg-white/20 text-white text-xs font-bold px-3 py-1 rounded-full mb-3 tracking-widest">SERVICES 04</span>
             <h1 class="text-3xl md:text-4xl font-extrabold text-white mb-3 leading-snug">
-                Certified Translation & Legal Apostille<br>
-                <span class="text-xl md:text-2xl font-semibold opacity-90">(Translation & Legalization)</span>
+                Certified Translation &amp; Legal Apostille<br>
+                <span class="text-xl md:text-2xl font-semibold opacity-90">(Translation &amp; Legalization)</span>
             </h1>
             <p class="text-blue-100 text-sm md:text-base font-light max-w-3xl mx-auto">Official issuance of statutory Certificates of Translation by licensed administrative attorneys, Hague Apostille certification by the Ministry of Foreign Affairs (MOFA), and consular legalization.</p>
         </div>
@@ -198,7 +190,7 @@
             <div class="w-12 h-12 bg-brand text-white rounded-full flex items-center justify-center mx-auto mb-5 shadow-md">
                 <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
             </div>
-            <h3 class="text-xl md:text-2xl font-bold text-brand mb-4">Statutory Certified Translation & Administrative Legal Office</h3>
+            <h3 class="text-xl md:text-2xl font-bold text-brand mb-4">Statutory Certified Translation &amp; Administrative Legal Office</h3>
             <p class="text-slate-600 text-sm md:text-base leading-relaxed max-w-3xl mx-auto">
                 Under Article 20 of the Administrative Scrivener Act of Korea, only licensed Certified Foreign Language Administrative Attorneys are legally authorized to issue official "Certificates of Translation Confirmation" for submission to government bodies and judicial authorities. As a fully licensed administrative law office, we provide translation and legalization services strictly compliant with official standards for global immigration agencies (such as IRCC, USCIS), embassies, and international corporate transactions.
             </p>
@@ -214,7 +206,7 @@
 
         <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6">
             <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm hover:shadow-md transition">
-                <h3 class="font-bold text-slate-900 mb-4 text-base border-b border-slate-100 pb-3">Civil & Vital Records</h3>
+                <h3 class="font-bold text-slate-900 mb-4 text-base border-b border-slate-100 pb-3">Civil &amp; Vital Records</h3>
                 <ul class="text-xs text-slate-600 space-y-3 pl-3">
                     <li class="bullet-point">Family Relation Certificate</li>
                     <li class="bullet-point">Basic Certificate (Birth Records)</li>
@@ -225,23 +217,23 @@
                 </ul>
             </div>
             <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm hover:shadow-md transition">
-                <h3 class="font-bold text-slate-900 mb-4 text-base border-b border-slate-100 pb-3">Academic & Immigration</h3>
+                <h3 class="font-bold text-slate-900 mb-4 text-base border-b border-slate-100 pb-3">Academic &amp; Immigration</h3>
                 <ul class="text-xs text-slate-600 space-y-3 pl-3">
                     <li class="bullet-point">Cumulative Student Record Book</li>
                     <li class="bullet-point">Official Academic Transcripts</li>
                     <li class="bullet-point">Graduation / Enrollment Certificates</li>
-                    <li class="bullet-point">Degree Certificates & Diplomas</li>
+                    <li class="bullet-point">Degree Certificates &amp; Diplomas</li>
                     <li class="bullet-point">Recommendation Letters</li>
                     <li class="bullet-point">Statement of Purpose (SOP)</li>
-                    <li class="bullet-point">Financial Affidavit & Bank Statements</li>
+                    <li class="bullet-point">Financial Affidavit &amp; Bank Statements</li>
                 </ul>
             </div>
             <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm hover:shadow-md transition">
-                <h3 class="font-bold text-slate-900 mb-4 text-base border-b border-slate-100 pb-3">Corporate & Commercial</h3>
+                <h3 class="font-bold text-slate-900 mb-4 text-base border-b border-slate-100 pb-3">Corporate &amp; Commercial</h3>
                 <ul class="text-xs text-slate-600 space-y-3 pl-3">
                     <li class="bullet-point">Articles of Incorporation</li>
                     <li class="bullet-point">Corporate Registry (Certified Copy)</li>
-                    <li class="bullet-point">Shareholder Register & Stock Proof</li>
+                    <li class="bullet-point">Shareholder Register &amp; Stock Proof</li>
                     <li class="bullet-point">Board Meeting / Shareholder Minutes</li>
                     <li class="bullet-point">Business Registration Certificate</li>
                     <li class="bullet-point">Financial Statements (Balance Sheet)</li>
@@ -249,14 +241,14 @@
                 </ul>
             </div>
             <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm hover:shadow-md transition">
-                <h3 class="font-bold text-slate-900 mb-4 text-base border-b border-slate-100 pb-3">Legal & Contracts</h3>
+                <h3 class="font-bold text-slate-900 mb-4 text-base border-b border-slate-100 pb-3">Legal &amp; Contracts</h3>
                 <ul class="text-xs text-slate-600 space-y-3 pl-3">
                     <li class="bullet-point">International Commercial Contracts</li>
                     <li class="bullet-point">Power of Attorney (POA)</li>
-                    <li class="bullet-point">Legal Affidavits & Sworn Declarations</li>
+                    <li class="bullet-point">Legal Affidavits &amp; Sworn Declarations</li>
                     <li class="bullet-point">Memorandum of Understanding (MOU)</li>
-                    <li class="bullet-point">Civil & Criminal Court Judgments</li>
-                    <li class="bullet-point">Lawsuits, Petitions & Evidentiary Files</li>
+                    <li class="bullet-point">Civil &amp; Criminal Court Judgments</li>
+                    <li class="bullet-point">Lawsuits, Petitions &amp; Evidentiary Files</li>
                 </ul>
             </div>
         </div>
@@ -292,7 +284,7 @@
             <div class="flex flex-col md:flex-row gap-8 items-start">
                 <div class="md:w-1/3 flex-shrink-0">
                     <div class="text-brand text-4xl font-extrabold opacity-20 mb-2">02</div>
-                    <h3 class="text-xl font-bold text-slate-900">Hague Apostille &<br>Consular Legalization</h3>
+                    <h3 class="text-xl font-bold text-slate-900">Hague Apostille &amp;<br>Consular Legalization</h3>
                 </div>
                 <div class="md:w-2/3">
                     <p class="text-slate-600 leading-relaxed mb-4 text-sm md:text-base">
@@ -315,7 +307,7 @@
             <div class="flex flex-col md:flex-row gap-8 items-start">
                 <div class="md:w-1/3 flex-shrink-0">
                     <div class="text-brand text-4xl font-extrabold opacity-20 mb-2">03</div>
-                    <h3 class="text-xl font-bold text-slate-900">Precision Legal &<br>Commercial Contracts</h3>
+                    <h3 class="text-xl font-bold text-slate-900">Precision Legal &amp;<br>Commercial Contracts</h3>
                 </div>
                 <div class="md:w-2/3">
                     <p class="text-slate-600 leading-relaxed mb-4 text-sm md:text-base">
@@ -336,7 +328,7 @@
         <!-- Statutory Obligations & Limitation of Liability Notice -->
         <div class="mt-8 bg-blue-50/70 border border-blue-100 rounded-xl p-6">
             <h4 class="font-bold text-slate-900 mb-2 text-base flex items-center gap-2">
-                <span>📌</span> Statutory Obligations & Scope of Liability
+                <span>📌</span> Statutory Obligations &amp; Scope of Liability
             </h4>
             <p class="text-xs md:text-sm text-slate-600 leading-relaxed mb-3">
                 A Certificate of Translation Confirmation is an official statutory procedure verifying that the translation faithfully and accurately reflects the original text. Its legal scope of liability is defined as follows:
@@ -354,8 +346,8 @@
     <!-- 7. Process (5 Steps) & Client Guidelines -->
     <section id="guide" class="py-16 px-6 max-w-7xl mx-auto scroll-mt-32 border-t border-slate-200">
         <div class="text-center mb-12">
-            <span class="text-brand font-bold text-sm tracking-widest uppercase">Contact & Guide</span>
-            <h2 class="text-2xl md:text-3xl font-bold text-slate-900 mt-2">Procedure & Workflow</h2>
+            <span class="text-brand font-bold text-sm tracking-widest uppercase">Contact &amp; Guide</span>
+            <h2 class="text-2xl md:text-3xl font-bold text-slate-900 mt-2">Procedure &amp; Workflow</h2>
             <p class="text-slate-600 mt-2 text-sm md:text-base">Transparent, swift, and precise procedures for certified translation and international legalization.</p>
         </div>
         
@@ -391,7 +383,7 @@
             <div class="bg-white p-6 rounded-xl border border-slate-200 flex gap-4 items-start shadow-sm">
                 <div class="w-10 h-10 bg-slate-100 rounded-lg flex items-center justify-center text-xl flex-shrink-0">🛡️</div>
                 <div>
-                    <h4 class="font-bold text-slate-900 mb-1 text-sm">Strict Confidentiality & NDA Protection</h4>
+                    <h4 class="font-bold text-slate-900 mb-1 text-sm">Strict Confidentiality &amp; NDA Protection</h4>
                     <p class="text-xs text-slate-500 leading-relaxed">Pursuant to the Administrative Scrivener Act and the Personal Information Protection Act, all corporate secrets and private records are strictly safeguarded under full confidentiality agreements and securely destroyed upon task completion.</p>
                 </div>
             </div>
@@ -406,9 +398,9 @@
 
         <!-- Communication Channels -->
         <div class="bg-slate-50 p-6 md:p-10 rounded-2xl border border-slate-200 shadow-inner mb-8">
-            <h3 class="text-lg font-bold text-slate-900 mb-8 text-center">Fast & Convenient Communication Channels</h3>
+            <h3 class="text-lg font-bold text-slate-900 mb-8 text-center">Fast &amp; Convenient Communication Channels</h3>
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 max-w-2xl mx-auto">
-                <a href="inquiry.html" onclick="trackContactClick('Email Form Page')" class="channel-card flex flex-col items-center justify-center p-4 min-h-[130px] bg-white border border-slate-200 hover:border-brand rounded-xl shadow-sm hover:shadow-md transition group text-center cursor-pointer">
+                <a href="/en/inquiry.html" onclick="trackContactClick('Email Form Page')" class="channel-card flex flex-col items-center justify-center p-4 min-h-[130px] bg-white border border-slate-200 hover:border-brand rounded-xl shadow-sm hover:shadow-md transition group text-center cursor-pointer">
                     <div class="w-11 h-11 bg-slate-100 text-brand rounded-full flex items-center justify-center mb-3 group-hover:bg-brand group-hover:text-white transition flex-shrink-0">
                         <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
                     </div>
@@ -429,15 +421,16 @@
         <div class="flex justify-between items-end mb-8">
             <div>
                 <span class="text-brand font-bold text-xs uppercase tracking-widest">SUCCESS STORIES</span>
-                <h3 class="text-xl md:text-2xl font-bold text-slate-900 mt-1">Certified Translation & Apostille Cases</h3>
+                <h3 class="text-xl md:text-2xl font-bold text-slate-900 mt-1">Certified Translation &amp; Apostille Cases</h3>
             </div>
-            <a href="https://on-admin.blogspot.com" target="_blank" class="text-brand text-xs md:text-sm font-bold hover:underline">View All Cases &rarr;</a>
+            <a href="/en/cases.html" class="text-brand text-xs md:text-sm font-bold hover:underline">View All Practice Guides &rarr;</a>
         </div>
         <div id="service-cases-container" class="grid grid-cols-1 gap-6">
             <div class="col-span-full text-center py-10 text-slate-400 font-medium">Loading latest case studies from blog...</div>
         </div>
     </section>
-<section class="py-12 px-6 max-w-5xl mx-auto border-t border-slate-200">
+
+    <section class="py-12 px-6 max-w-5xl mx-auto border-t border-slate-200">
         <div class="text-center mb-8">
             <span class="text-brand font-bold text-xs uppercase tracking-widest">WHICH ONE DO I NEED</span>
            <h2 class="text-2xl font-bold text-slate-900 mt-1 text-center">
@@ -460,7 +453,7 @@
                     <tr class="hover:bg-slate-50/50 transition">
                         <td class="px-6 py-4 font-bold text-brand">Certificate of Translation</td>
                         <td class="px-6 py-4">Certified Administrative Attorney</td>
-                        <td class="px-6 py-4">Exact fidelity of translation & statutory certification credentials</td>
+                        <td class="px-6 py-4">Exact fidelity of translation &amp; statutory certification credentials</td>
                         <td class="px-6 py-4 text-xs">Official authorities requiring certified translation (Immigration, Universities, Courts)</td>
                     </tr>
                     <tr class="hover:bg-slate-50/50 transition">
@@ -477,7 +470,7 @@
                     </tr>
                     <tr class="hover:bg-slate-50/50 transition">
                         <td class="px-6 py-4 font-bold text-brand">Consular Legalization</td>
-                        <td class="px-6 py-4">MOFA & Embassy Consular Section</td>
+                        <td class="px-6 py-4">MOFA &amp; Embassy Consular Section</td>
                         <td class="px-6 py-4">Final diplomatic validation for cross-border documents</td>
                         <td class="px-6 py-4 text-xs">Submissions to non-Hague member countries</td>
                     </tr>
@@ -488,7 +481,7 @@
 
     <!-- 10. Apostille Process & Contracting States -->
     <section class="py-12 px-6 max-w-5xl mx-auto border-t border-slate-100">
-        <h3 class="font-bold text-slate-900 mb-6 text-xl text-center">Legalization Comparison & Member States Overview</h3>
+        <h3 class="font-bold text-slate-900 mb-6 text-xl text-center">Legalization Comparison &amp; Member States Overview</h3>
         
         <div class="overflow-x-auto bg-white rounded-xl shadow-sm border border-slate-200 mb-8">
             <table class="w-full text-left text-sm text-slate-600">
@@ -500,8 +493,8 @@
                 </thead>
                 <tbody class="divide-y divide-slate-100">
                     <tr>
-                        <td class="px-6 py-5 leading-relaxed">Document Issuance → MOFA Consular Confirmation → <strong class="text-slate-800">Embassy Consular Legalization</strong> → Legal validity in destination country</td>
-                        <td class="px-6 py-5 leading-relaxed font-medium bg-brand-light/20">Document Issuance → <strong class="text-brand">Hague Apostille by MOFA</strong> → Immediate legal recognition across all member states</td>
+                        <td class="px-6 py-5 leading-relaxed">Document Issuance &rarr; MOFA Consular Confirmation &rarr; <strong class="text-slate-800">Embassy Consular Legalization</strong> &rarr; Legal validity in destination country</td>
+                        <td class="px-6 py-5 leading-relaxed font-medium bg-brand-light/20">Document Issuance &rarr; <strong class="text-brand">Hague Apostille by MOFA</strong> &rarr; Immediate legal recognition across all member states</td>
                     </tr>
                 </tbody>
             </table>
@@ -527,7 +520,7 @@
                         <td class="px-5 py-4 leading-relaxed">Canada, United States of America (incl. Guam, Northern Mariana Islands, Puerto Rico)</td>
                     </tr>
                     <tr class="hover:bg-slate-50/50 transition">
-                        <td class="px-5 py-4 font-bold text-slate-800 bg-slate-50 align-top">Latin America & Caribbean<br><span class="text-[11px] font-normal text-slate-500">(31 States)</span></td>
+                        <td class="px-5 py-4 font-bold text-slate-800 bg-slate-50 align-top">Latin America &amp; Caribbean<br><span class="text-[11px] font-normal text-slate-500">(31 States)</span></td>
                         <td class="px-5 py-4 leading-relaxed">Antigua and Barbuda, Argentina, Bahamas, Barbados, Belize, Bolivia, Brazil, Chile, Colombia, Costa Rica, Dominica, Dominican Republic, Ecuador, El Salvador, Grenada, Guatemala, Guyana, Honduras, Jamaica, Mexico, Nicaragua, Panama, Paraguay, Peru, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, Suriname, Trinidad and Tobago, Uruguay, Venezuela</td>
                     </tr>
                     <tr class="hover:bg-slate-50/50 transition">
@@ -542,9 +535,9 @@
     <!-- 11. Consultation CTA -->
     <section class="max-w-5xl mx-auto px-6 pb-16">
         <div class="bg-slate-50/80 rounded-xl p-8 text-center border border-slate-200">
-            <h4 class="text-lg md:text-xl font-bold text-slate-900 mb-1">Book a Certified Translation & Apostille Consultation</h4>
+            <h4 class="text-lg md:text-xl font-bold text-slate-900 mb-1">Book a Certified Translation &amp; Apostille Consultation</h4>
             <p class="text-sm text-slate-500 mb-6">Completely eliminate the risk of document rejection by foreign immigration offices, courts, and institutions.</p>
-            <a href="inquiry.html" class="inline-block bg-brand hover:bg-brand-hover text-white font-bold px-8 py-3.5 rounded-lg text-sm shadow-md transition">
+            <a href="/en/inquiry.html" class="inline-block bg-brand hover:bg-brand-hover text-white font-bold px-8 py-3.5 rounded-lg text-sm shadow-md transition">
                 Book 1:1 Consultation
             </a>
         </div>
@@ -663,7 +656,7 @@
     <footer id="contact" class="bg-brand-footer text-slate-600 py-12 px-6 border-t border-slate-200">
         <div class="max-w-7xl mx-auto">
             <div class="mb-8">
-                <a href="index.html" class="inline-block hover:opacity-80 transition"><h2 class="text-xl font-bold text-slate-900 mb-4">Certified Public Translation & Administrative Attorneys Office ON:ON</h2></a>
+                <a href="/en/index.html" class="inline-block hover:opacity-80 transition"><h2 class="text-xl font-bold text-slate-900 mb-4">Certified Public Translation &amp; Administrative Attorneys Office ON:ON</h2></a>
                 <div class="flex flex-wrap items-center gap-x-6 gap-y-2 text-sm text-slate-600">
                     <p>Managing Attorney : Heo On</p><span class="hidden md:inline text-slate-300">|</span>
                     <p>Business Registration : 889-22-02024</p><span class="hidden md:inline text-slate-300">|</span>
@@ -676,8 +669,10 @@
                 </div>
             </div>
             <div class="flex flex-col md:flex-row justify-between items-center text-xs text-slate-400 border-t border-slate-200 pt-6">
-                <p class="notranslate">&copy; 2026 Certified Public Translation & Administrative Attorneys Office ON:ON. All rights reserved.</p>
+                <p class="notranslate">&copy; 2026 Certified Public Translation &amp; Administrative Attorneys Office ON:ON. All rights reserved.</p>
                 <div class="flex gap-4 mt-4 md:mt-0">
+                    <a href="/en/cases.html" class="hover:text-slate-600">Case Studies</a>
+                    <a href="/en/faq.html" class="hover:text-slate-600">FAQ</a>
                     <a href="/privacy.html" class="hover:text-slate-600">Privacy Policy</a>
                     <a href="/terms.html" class="hover:text-slate-600">Terms of Service</a>
                 </div>
@@ -712,37 +707,21 @@
     <script>
       (function() {
         var w = window;
-        if (w.ChannelIO) {
-          return w.console.error("ChannelIO script included twice.");
-        }
-        var ch = function() {
-          ch.c(arguments);
-        };
-        ch.q = [];
-        ch.c = function(args) {
-          ch.q.push(args);
-        };
+        if (w.ChannelIO) return;
+        var ch = function() { ch.c(arguments); };
+        ch.q = []; ch.c = function(args) { ch.q.push(args); };
         w.ChannelIO = ch;
         function l() {
-          if (w.ChannelIOInitialized) {
-            return;
-          }
+          if (w.ChannelIOInitialized) return;
           w.ChannelIOInitialized = true;
           var s = document.createElement("script");
-          s.type = "text/javascript";
-          s.async = true;
+          s.type = "text/javascript"; s.async = true;
           s.src = "https://cdn.channel.io/plugin/ch-plugin-web.js";
           var x = document.getElementsByTagName("script")[0];
-          if (x.parentNode) {
-            x.parentNode.insertBefore(s, x);
-          }
+          if (x.parentNode) x.parentNode.insertBefore(s, x);
         }
-        if (document.readyState === "complete") {
-          l();
-        } else {
-          w.addEventListener("DOMContentLoaded", l);
-          w.addEventListener("load", l);
-        }
+        if (document.readyState === "complete") l();
+        else { w.addEventListener("DOMContentLoaded", l); w.addEventListener("load", l); }
       })();
 
       ChannelIO('boot', {

@@ -20,10 +20,17 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="robots" content="index, follow">
-    <title>Certified Public Translation & Administrative Attorneys Office ON:ON | Korea FDI, Visa & Permits</title>
-    <meta name="description" content="Immigration & corporate administrative agency in Seoul. FDI corporate setup, D-8/E-7/F-1-D visas, factory & HACCP permits, official translation & Hague Apostille services.">
+    <title>Certified Public Translation &amp; Administrative Attorneys Office ON:ON | Korea FDI, Visa &amp; Permits</title>
+    <meta name="description" content="Immigration &amp; corporate administrative agency in Seoul. FDI corporate setup, D-8/E-7/F-1-D visas, factory &amp; HACCP permits, official translation &amp; Hague Apostille services.">
+    <link rel="canonical" href="https://on-admin.com/en/index.html">
+    <link rel="alternate" hreflang="ko" href="https://on-admin.com/index.html">
+    <link rel="alternate" hreflang="en" href="https://on-admin.com/en/index.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://on-admin.com/cn/index.html">
+    <link rel="alternate" hreflang="ja" href="https://on-admin.com/jp/index.html">
+    <link rel="alternate" hreflang="x-default" href="https://on-admin.com/en/index.html">
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Office ON:ON | Certified Public Translation & Administrative Attorneys Office">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Office ON:ON | Certified Public Translation &amp; Administrative Attorneys Office">
     <meta property="og:description" content="Giving our 'ON' (all) for your successful global business. One-stop statutory administrative solutions in Korea: FDI company incorporation, investor visas, regulatory licensing, and certified translation.">
     <meta property="og:image" content="https://on-admin.com/og-image.png">
     <meta property="og:url" content="https://on-admin.com/en/index.html">
@@ -75,41 +82,26 @@
             const mainTitleElement = document.getElementById('dynamic-main-title');
             if (mainTitleElement) {
                 if (langCode === 'ko') {
-                    mainTitleElement.innerHTML = '공인번역&일반 행정사사무소 온:ON';
+                    mainTitleElement.innerHTML = '공인번역&amp;일반 행정사사무소 온:ON';
                 } else if (langCode === 'zh-CN') {
                     mainTitleElement.innerHTML = '公认翻译及行政律师事务所 ON:ON';
                 } else if (langCode === 'ja') {
                     mainTitleElement.innerHTML = '公認翻訳および行政書士事務所 ON:ON';
                 } else {
-                    mainTitleElement.innerHTML = 'Certified Public Translation &<br>Administrative Attorneys Office ON:ON';
+                    mainTitleElement.innerHTML = 'Certified Public Translation &amp;<br>Administrative Attorneys Office ON:ON';
                 }
             }
         }
 
         function changeLanguage(langCode) {
-            const baseLang = document.documentElement.getAttribute('lang') || 'en';
-
-            if (langCode === baseLang) {
-                document.cookie = "googtrans=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;";
-                document.cookie = "googtrans=; expires=Thu, 01 Jan 1970 00:00:00 UTC; domain=" + location.hostname + "; path=/;";
-                location.reload();
-            } else {
-                const select = document.querySelector('.goog-te-combo');
-                if (select) { 
-                    select.value = langCode; 
-                    select.dispatchEvent(new Event('change')); 
-                }
-                updateLanguageState(langCode);
-            }
+            if (langCode === 'ko') { window.location.href = '/index.html'; return; }
+            if (langCode === 'en') { window.location.href = '/en/index.html'; return; }
+            if (langCode === 'zh-CN') { window.location.href = '/cn/index.html'; return; }
+            if (langCode === 'ja') { window.location.href = '/jp/index.html'; return; }
         }
 
         document.addEventListener("DOMContentLoaded", function() {
-            let currentLang = 'en';
-            const match = document.cookie.match(/googtrans=\/[^\/]+\/([a-zA-Z-]+)/);
-            if (match) {
-                currentLang = match[1];
-            }
-            updateLanguageState(currentLang);
+            updateLanguageState('en');
         });
     </script>
     <script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
@@ -180,17 +172,17 @@
             <a href="/en/index.html" class="flex items-center gap-3.5 w-full md:w-auto hover:opacity-80 transition cursor-pointer">
                 <img src="/logo.png" alt="Office ON:ON Logo" class="h-10 w-auto rounded shadow-sm object-contain border border-slate-100">
                 <div class="flex flex-col">
-                    <span id="dynamic-main-title" class="notranslate text-xs sm:text-sm md:text-base font-bold text-slate-900 leading-tight">Certified Public Translation &<br>Administrative Attorneys Office ON:ON</span>
-                    <span class="notranslate text-[10px] sm:text-[11px] text-slate-500 font-medium tracking-tight mt-1 leading-none block">Certified Public Translation & Administrative Attorneys Office ON:ON</span>
+                    <span id="dynamic-main-title" class="notranslate text-xs sm:text-sm md:text-base font-bold text-slate-900 leading-tight">Certified Public Translation &amp;<br>Administrative Attorneys Office ON:ON</span>
+                    <span class="notranslate text-[10px] sm:text-[11px] text-slate-500 font-medium tracking-tight mt-1 leading-none block">Certified Public Translation &amp; Administrative Attorneys Office ON:ON</span>
                 </div>
             </a>
 
             <div class="flex items-center gap-4 w-full md:w-auto justify-between md:justify-end">
-                <nav class="hidden lg:flex gap-8 text-sm font-medium text-slate-600 mr-2" id="main-nav">
-                    <a href="/en/about.html" class="nav-link hover:text-brand transition py-1">About Us</a>
-                    <a href="#services" id="link-services" class="nav-link hover:text-brand transition py-1">Services</a>
-                    <a href="#cases" id="link-cases" class="nav-link hover:text-brand transition py-1">Case Studies</a>
-                    <a href="/en/inquiry.html" id="link-inquiry" class="nav-link hover:text-brand transition py-1">Inquiry</a>
+                <nav class="hidden lg:flex gap-6 text-sm font-medium text-slate-600 mr-2" id="main-nav">
+                    <a href="/en/about.html" class="nav-link hover:text-brand transition py-1 whitespace-nowrap">About Us</a>
+                    <a href="#services" id="link-services" class="nav-link hover:text-brand transition py-1 whitespace-nowrap">Services</a>
+                    <a href="/en/cases.html" id="link-cases" class="nav-link hover:text-brand transition py-1 whitespace-nowrap">Case Studies</a>
+                    <a href="/en/faq.html" id="link-faq" class="nav-link hover:text-brand transition py-1 whitespace-nowrap">FAQ</a>
                 </nav>
 
                 <div class="flex items-center gap-2.5">
@@ -220,7 +212,7 @@
             <span class="inline-block bg-brand/10 border border-brand/20 text-brand text-xs md:text-sm font-bold px-4 py-1.5 rounded-full mb-6">Registered with Ministry of Justice · Office ON:ON</span>
             <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold tracking-tight text-slate-900 mb-6">Turn On Your Success in <span class="text-brand">Korea</span></h1>
             <p class="text-slate-600 text-base md:text-lg max-w-2xl mx-auto mb-10 leading-relaxed font-normal">
-                Comprehensive legal and administrative solutions for global enterprises, foreign investors, and international residents. Specializing in FDI company incorporation, immigration visas, corporate permits, and certified legal translation & Apostille.
+                Comprehensive legal and administrative solutions for global enterprises, foreign investors, and international residents. Specializing in FDI company incorporation, immigration visas, corporate permits, and certified legal translation &amp; Apostille.
             </p>
             <div class="flex flex-col sm:flex-row justify-center gap-4">
                 <a href="/en/inquiry.html" class="bg-brand hover:bg-brand-hover text-white font-bold px-7 py-3.5 rounded-lg shadow-md transition text-center">Book Consultation</a>
@@ -254,28 +246,28 @@
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
             <a href="/en/service1.html" class="block bg-white p-8 rounded-2xl border border-slate-200 hover:border-brand hover:shadow-xl transition duration-300 group cursor-pointer flex flex-col">
                 <div class="w-12 h-12 bg-brand-light text-brand rounded-xl flex items-center justify-center font-bold text-xl mb-6 group-hover:bg-brand group-hover:text-white transition">01</div>
-                <h3 class="text-lg font-bold text-slate-900 mb-3">FDI & Corporate Setup</h3>
+                <h3 class="text-lg font-bold text-slate-900 mb-3">FDI &amp; Corporate Setup</h3>
                 <p class="text-slate-600 text-sm leading-relaxed mb-6 flex-grow">Foreign Direct Investment (FDI) declaration, foreign-invested enterprise incorporation, branch office setup, and D-7/D-8/D-9 corporate investment visas.</p>
                 <span class="text-brand text-sm font-semibold flex items-center gap-1 group-hover:underline mt-auto">Learn More &rarr;</span>
             </a>
             
             <a href="/en/service2.html" class="block bg-white p-8 rounded-2xl border border-slate-200 hover:border-brand hover:shadow-xl transition duration-300 group cursor-pointer flex flex-col">
                 <div class="w-12 h-12 bg-brand-light text-brand rounded-xl flex items-center justify-center font-bold text-xl mb-6 group-hover:bg-brand group-hover:text-white transition">02</div>
-                <h3 class="text-lg font-bold text-slate-900 mb-3">Visa, Immigration & Nationality</h3>
+                <h3 class="text-lg font-bold text-slate-900 mb-3">Visa, Immigration &amp; Nationality</h3>
                 <p class="text-slate-600 text-sm leading-relaxed mb-6 flex-grow">E-7 professional employment visas, F-1-D digital nomad visas, F-5 permanent residency, dual nationality declaration, and restoration of Korean citizenship.</p>
                 <span class="text-brand text-sm font-semibold flex items-center gap-1 group-hover:underline mt-auto">Learn More &rarr;</span>
             </a>
             
             <a href="/en/service3.html" class="block bg-white p-8 rounded-2xl border border-slate-200 hover:border-brand hover:shadow-xl transition duration-300 group cursor-pointer flex flex-col">
                 <div class="w-12 h-12 bg-brand-light text-brand rounded-xl flex items-center justify-center font-bold text-xl mb-6 group-hover:bg-brand group-hover:text-white transition">03</div>
-                <h3 class="text-lg font-bold text-slate-900 mb-3">Corporate Permits & Licenses</h3>
-                <p class="text-slate-600 text-sm leading-relaxed mb-6 flex-grow">Factory registration, imported food & Kimchi HACCP certification, KC safety certification, medical device import & sales licenses (MFDS), and travel agency permits.</p>
+                <h3 class="text-lg font-bold text-slate-900 mb-3">Corporate Permits &amp; Licenses</h3>
+                <p class="text-slate-600 text-sm leading-relaxed mb-6 flex-grow">Factory registration, imported food &amp; Kimchi HACCP certification, KC safety certification, medical device import &amp; sales licenses (MFDS), and travel agency permits.</p>
                 <span class="text-brand text-sm font-semibold flex items-center gap-1 group-hover:underline mt-auto">Learn More &rarr;</span>
             </a>
             
             <a href="/en/service4.html" class="block bg-white p-8 rounded-2xl border border-slate-200 hover:border-brand hover:shadow-xl transition duration-300 group cursor-pointer flex flex-col">
                 <div class="w-12 h-12 bg-brand-light text-brand rounded-xl flex items-center justify-center font-bold text-xl mb-6 group-hover:bg-brand group-hover:text-white transition">04</div>
-                <h3 class="text-lg font-bold text-slate-900 mb-3">Certified Translation & Apostille</h3>
+                <h3 class="text-lg font-bold text-slate-900 mb-3">Certified Translation &amp; Apostille</h3>
                 <p class="text-slate-600 text-sm leading-relaxed mb-6 flex-grow">Issuance of statutory Certificates of Translation Confirmation, Ministry of Foreign Affairs (MOFA) Hague Apostille, and embassy consular legalization.</p>
                 <span class="text-brand text-sm font-semibold flex items-center gap-1 group-hover:underline mt-auto">Learn More &rarr;</span>
             </a>
@@ -298,7 +290,7 @@
             </div>
             <div class="bg-white p-6 md:p-8 rounded-2xl border border-slate-200 text-center shadow-sm hover:border-brand transition">
                 <span class="text-xs font-bold text-brand bg-brand-light px-3 py-1 rounded-full">STEP 02</span>
-                <h4 class="font-bold text-slate-900 text-lg mt-5 mb-2">Documentation & Notary</h4>
+                <h4 class="font-bold text-slate-900 text-lg mt-5 mb-2">Documentation &amp; Notary</h4>
                 <p class="text-xs text-slate-500 leading-relaxed">Certified legal translation, Apostille legalization, and statutory statement formulation.</p>
             </div>
             <div class="bg-white p-6 md:p-8 rounded-2xl border border-slate-200 text-center shadow-sm hover:border-brand transition">
@@ -308,14 +300,14 @@
             </div>
             <div class="bg-white p-6 md:p-8 rounded-2xl border border-slate-200 text-center shadow-sm hover:border-brand transition">
                 <span class="text-xs font-bold text-brand bg-brand-light px-3 py-1 rounded-full">STEP 04</span>
-                <h4 class="font-bold text-slate-900 text-lg mt-5 mb-2">Tracking & Issuance</h4>
+                <h4 class="font-bold text-slate-900 text-lg mt-5 mb-2">Tracking &amp; Issuance</h4>
                 <p class="text-xs text-slate-500 leading-relaxed">Active case monitoring, prompt supplement handling, and acquisition of final certificates.</p>
             </div>
         </div>
 
         <!-- Communication Channels -->
         <div class="bg-slate-50 p-8 md:p-12 rounded-2xl border border-slate-200 text-center shadow-sm">
-            <h3 class="text-xl md:text-2xl font-bold text-slate-900 mb-8">Fast & Convenient Communication Channels</h3>
+            <h3 class="text-xl md:text-2xl font-bold text-slate-900 mb-8">Fast &amp; Convenient Communication Channels</h3>
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 max-w-2xl mx-auto">
                 <a href="/en/inquiry.html" onclick="trackContactClick('Email Form Page')" class="channel-card flex flex-col items-center justify-center p-6 bg-white border border-slate-200 hover:border-brand rounded-2xl shadow-sm hover:shadow-md transition group text-center cursor-pointer">
                     <div class="w-12 h-12 bg-slate-100 text-brand rounded-full flex items-center justify-center mb-4 group-hover:bg-brand group-hover:text-white transition flex-shrink-0">
@@ -339,10 +331,10 @@
         <div class="max-w-5xl mx-auto">
             <div class="flex flex-col md:flex-row md:items-end justify-between mb-10">
                 <div>
-                    <span class="text-brand font-bold text-sm tracking-widest uppercase">Success Stories</span>
+                    <span class="text-brand font-bold text-sm tracking-widest uppercase">Success Stories &amp; Guides</span>
                     <h2 class="text-2xl md:text-3xl font-bold text-slate-900 mt-1">Recent Case Studies</h2>
                 </div>
-                <a href="https://on-admin.blogspot.com" target="_blank" class="text-brand font-semibold text-sm hover:underline mt-2 md:mt-0 flex items-center gap-1">View All Cases <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg></a>
+                <a href="/en/cases.html" class="text-brand font-semibold text-sm hover:underline mt-2 md:mt-0 flex items-center gap-1">View All 25 Guides &amp; Cases <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg></a>
             </div>
 
             <div id="blogger-cases-container" class="grid grid-cols-1 gap-6">
@@ -384,7 +376,7 @@
         <div class="max-w-7xl mx-auto">
             <div class="mb-8">
                 <a href="/en/index.html" class="inline-block hover:opacity-80 transition">
-                    <h2 class="text-xl font-bold text-slate-900 mb-4">Certified Public Translation & Administrative Attorneys Office ON:ON</h2>
+                    <h2 class="text-xl font-bold text-slate-900 mb-4">Certified Public Translation &amp; Administrative Attorneys Office ON:ON</h2>
                 </a>
                 <div class="flex flex-wrap items-center gap-x-6 gap-y-2 text-sm text-slate-600">
                     <p>Managing Attorney : Heo On</p>
@@ -403,8 +395,10 @@
             </div>
 
             <div class="flex flex-col md:flex-row justify-between items-center text-xs text-slate-400 border-t border-slate-200 pt-6">
-                <p class="notranslate">&copy; 2026 Certified Public Translation & Administrative Attorneys Office ON:ON. All rights reserved.</p>
+                <p class="notranslate">&copy; 2026 Certified Public Translation &amp; Administrative Attorneys Office ON:ON. All rights reserved.</p>
                 <div class="flex gap-4 mt-4 md:mt-0">
+                    <a href="/en/cases.html" class="hover:text-slate-600">Case Studies</a>
+                    <a href="/en/faq.html" class="hover:text-slate-600">FAQ</a>
                     <a href="/privacy.html" class="hover:text-slate-600">Privacy Policy</a>
                     <a href="/terms.html" class="hover:text-slate-600">Terms of Service</a>
                 </div>
@@ -418,7 +412,7 @@
         const container = document.getElementById("blogger-cases-container");
         if (!container) return;
         
-        const entries = data.feed.entry;
+        const entries = data && data.feed ? data.feed.entry : null;
         if (!entries || entries.length === 0) {
             container.innerHTML = `<div class="col-span-full text-center py-10 text-slate-500 font-medium">No recent case studies published.</div>`;
             return;
@@ -495,28 +489,19 @@
 
     document.addEventListener("DOMContentLoaded", function() {
         const navLinks = {
-            'services': document.getElementById('link-services'),
-            'cases': document.getElementById('link-cases')
+            'services': document.getElementById('link-services')
         };
 
         function setActiveNav() {
             const scrollPos = window.scrollY + 250;
             const servicesSec = document.getElementById('services');
-            const casesSec = document.getElementById('cases');
 
-            Object.values(navLinks).forEach(link => {
-                if (link) {
-                    link.classList.remove('text-brand', 'font-bold');
-                    link.classList.add('text-slate-600');
-                }
-            });
+            if (navLinks['services']) {
+                navLinks['services'].classList.remove('text-brand', 'font-bold');
+                navLinks['services'].classList.add('text-slate-600');
+            }
 
-            if (casesSec && scrollPos >= casesSec.offsetTop) {
-                if (navLinks['cases']) {
-                    navLinks['cases'].classList.add('text-brand', 'font-bold');
-                    navLinks['cases'].classList.remove('text-slate-600');
-                }
-            } else if (servicesSec && scrollPos >= servicesSec.offsetTop) {
+            if (servicesSec && scrollPos >= servicesSec.offsetTop && scrollPos < servicesSec.offsetTop + servicesSec.offsetHeight) {
                 if (navLinks['services']) {
                     navLinks['services'].classList.add('text-brand', 'font-bold');
                     navLinks['services'].classList.remove('text-slate-600');
@@ -528,7 +513,7 @@
         setActiveNav();
 
         const script = document.createElement('script');
-        script.src = 'https://on-admin.blogspot.com/feeds/posts/default?alt=json-in-script&callback=loadBloggerCases&max-results=20';
+        script.src = 'https://on-admin.blogspot.com/feeds/posts/default?alt=json-in-script&callback=loadBloggerCases&max-results=30';
         document.body.appendChild(script);
     });
     </script>
@@ -560,30 +545,18 @@
     <script>
       (function() {
         var w = window;
-        if (w.ChannelIO) {
-          return w.console.error("ChannelIO script included twice.");
-        }
-        var ch = function() {
-          ch.c(arguments);
-        };
-        ch.q = [];
-        ch.c = function(args) {
-          ch.q.push(args);
-        };
+        if (w.ChannelIO) return;
+        var ch = function() { ch.c(arguments); };
+        ch.q = []; ch.c = function(args) { ch.q.push(args); };
         w.ChannelIO = ch;
         function l() {
-          if (w.ChannelIOInitialized) {
-            return;
-          }
+          if (w.ChannelIOInitialized) return;
           w.ChannelIOInitialized = true;
           var s = document.createElement("script");
-          s.type = "text/javascript";
-          s.async = true;
+          s.type = "text/javascript"; s.async = true;
           s.src = "https://cdn.channel.io/plugin/ch-plugin-web.js";
           var x = document.getElementsByTagName("script")[0];
-          if (x.parentNode) {
-            x.parentNode.insertBefore(s, x);
-          }
+          if (x.parentNode) x.parentNode.insertBefore(s, x);
         }
         if (document.readyState === "complete") {
           l();

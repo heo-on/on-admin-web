@@ -1,5 +1,5 @@
 // =========================================================================
-// 행정사사무소 온:ON 다국어 전역 통합 검색 모달 (KO / EN / CN 자동 감지 + cases-data 연동)
+// 행정사사무소 온:ON 다국어 전역 통합 검색 모달 (KO / EN / CN / JP 자동 감지 + cases-data 연동)
 // =========================================================================
 (function () {
   function detectSiteLang() {
@@ -17,7 +17,7 @@
     { category: "전문분야 02", title: "의료기기 수입·제조업 허가 · 수입/국내 HACCP 인증", desc: "식약처 의료기기 수입·제조업 허가, 품목신고·인증, 수입식품·국내 HACCP 인증 대행", url: "/service2.html", keywords: "의료기기 식약처 해썹 HACCP 수입식품 제조업 비영리법인" },
     { category: "전문분야 03", title: "군인·공무원 징계항고 및 영업정지 행정심판 구제", desc: "육군 인사과장 출신 대표행정사의 군인 징계위원회 의견서, 항고·소청심사, 영업정지 집행정지·행정심판, 국가유공자 등록", url: "/service3.html", keywords: "군인징계 징계항고 소청심사 영업정지 행정심판 집행정지 국가유공자 보훈" },
     { category: "전문분야 04", title: "외국어번역행정사 공인번역 · 공증촉탁 · 아포스티유", desc: "번역확인증명서(Certificate of Translation) 발급, 공증촉탁 대행, 외교부 아포스티유 및 대사관 영사확인", url: "/service4.html", keywords: "공인번역 번역확인증명서 아포스티유 영사확인 공증 가족관계증명서 정관 계약서" },
-    { category: "사무소 안내", title: "사무소 소개 및 대표 행정사 허온 약력", desc: "육군 인사과장·생도대 인사장교 출신, 법무부 등록 출입국민원 대행기관, 외국어번역행정사", url: "/about.html", keywords: "허온 대표행정사 약력 소개 마곡 강서구" },
+    { category: "사무소 안내", title: "사무소 소개 및 대표 행정사 허온 약력", desc: "육군 인사과장·생도대 인사장교 출신, 법무부 등록 출입국민원 대행기관, 외국어번역행정사", url: "/about.html", keywords: "허온 허熅 대표행정사 약력 소개 마곡 강서구" },
     { category: "상담 · 위치", title: "1:1 상담 문의 및 오시는 길 (마곡역 6번 출구)", desc: "이메일 온라인 상담, 네이버 톡톡, 카카오 채널, 군인 전용 익명 상담, 서울 강서구 공항대로 168 마곡 747타워 813호", url: "/contact.html", keywords: "상담문의 연락처 전화번호 오시는길 주차 마곡역 747타워" },
 
     { category: "자주 묻는 질문", title: "Q. 외국인투자법인(외투법인) 설립 최소 자본금 요건은 얼마인가요?", desc: "외국인 1인당 1억 원 이상 투자 및 의결권 있는 주식 10% 이상 취득 필수", url: "/faq.html", keywords: "외투법인 자본금 1억원 최소투자금" },
@@ -59,6 +59,22 @@
     { category: "常见问题", title: "Q. 韩国公认翻译行政士出具的《翻译确认证明书》是否无需公证即可获IRCC与USCIS认可？", desc: "是的，依据韩国《行政士法》第20条签发的法定《翻译确认证明书》可直接获加拿大IRCC及美国USCIS认可。", url: "/cn/faq.html", keywords: "IRCC USCIS 翻译确认证明书 公证" }
   ];
 
+  // 일본어(日本語) 기본 검색 인덱스
+  const BASE_SEARCH_INDEX_JP = [
+    { category: "業務分野 01", title: "韓国外資法人設立(FDI) · D-7 / D-8 / D-9 企業投資ビザ代行", desc: "外国人直接投資(FDI)事前申告、韓国法人設立登記、外資企業登録証およびD-8投資ビザのワンストップ代理。", url: "/jp/service1.html", keywords: "韓国外資法人設立 FDI 法人登記 D-8 D-7 D-9 KOTRA 1億ウォン" },
+    { category: "業務分野 02", title: "ビザ・出入国・韓国国籍回復 · F-1-Dデジタルノマド、E-7、F-5永住権、複数国籍", desc: "F-1-Dデジタルノマドビザ、E-7専門就労ビザ、F-5永住権および満65歳以上同胞の韓国国籍回復・複数国籍手続き。", url: "/jp/service2.html", keywords: "ビザ 出入国 F-1-D デジタルノマド E-7 F-5 永住権 複数国籍 韓国国籍回復" },
+    { category: "業務分野 03", title: "企業許認可・営業ライセンス · 総合旅行業、工場登録、HACCP・医療機器輸入業許可", desc: "総合旅行業登録、500㎡未満工場登録証、輸入食品・キムチHACCP、食薬処医療機器輸入業許可およびKC安全認証。", url: "/jp/service3.html", keywords: "総合旅行業 工場登録 HACCP 医療機器 MFDS NIDS ベンチャー確認 KOITA KC認証" },
+    { category: "業務分野 04", title: "公認翻訳確認・アポスティーユ・領事認証 · IRCC、USCIS、韓国外交部/法務部アポスティーユ", desc: "韓国行政士法第20条法定『翻訳確認証明書』発行、公証嘱託、韓国アポスティーユおよび駐韓外国大使館領事認証。", url: "/jp/service4.html", keywords: "公認翻訳 翻訳確認証明書 アポスティーユ Apostille 領事認証 家族関係証明書 除籍謄本" },
+    { category: "事務所概要", title: "事務所概要および代表行政書士 許 熅 (ホ・オン) 紹介", desc: "大韓民国法務部正式登録の出入国民願代行機関、国家公認一般行政書士・外国語翻訳行政書士。ソウル麻谷駅6番出口徒歩1分。", url: "/jp/about.html", keywords: "許熅 ホ・オン 代表行政書士 事務所概要 麻谷 江西区" },
+    { category: "お問い合わせ・アクセス", title: "1対1 オンライン相談およびアクセス案内（ソウル地下鉄5号線麻谷駅6番出口）", desc: "オンライン相談フォーム、KakaoTalkリアルタイム相談、ソウル特別市江西区空港大路168 麻谷747タワー813号。", url: "/jp/inquiry.html", keywords: "お問い合わせ 電話番号 所在地 アクセス 麻谷駅 747タワー" },
+
+    { category: "よくある質問", title: "Q. 韓国外資法人を設立する際、法人登記と1億ウォンの資本金送金はどちらを先に行うべきですか？", desc: "どちらも最初ではありません。まず指定外国為替銀行またはKOTRAへ『外国人投資(FDI)事前申告』を行う必要があります。", url: "/jp/faq.html", keywords: "FDI手順 資本金送金 1億ウォン 法人設立登記" },
+    { category: "よくある質問", title: "Q. 1億ウォンの初期外資がなくても韓国でテックスタートアップを起業して創業ビザを取れますか？", desc: "D-10-2技術創業準備ビザでOASIS創業教育履修と特許出願を行い、60点以上獲得してD-8-4技術創業ビザへ転換できます。", url: "/jp/faq.html", keywords: "D-8-4 D-10-2 技術創業ビザ OASIS点数" },
+    { category: "よくある質問", title: "Q. 韓国デジタルノマドビザ(F-1-D)の年収要件はいくらですか？", desc: "ソウル首都圏では1人当たりGNIの1.5倍〜2.0倍、非首都圏・人口減少地域では1.0倍〜1.5倍GNIへ緩和されます。", url: "/jp/faq.html", keywords: "F-1-D デジタルノマド 所得基準 GNI" },
+    { category: "よくある質問", title: "Q. 満65歳以上の在外同胞が韓国国籍を回復する際、複数国籍（二重国籍）を保持できますか？", desc: "はい、F-4居所証取得後に韓国国籍回復許可を受け、1年以内に『外国国籍不行使誓約書』に署名することで複数国籍を保持できます。", url: "/jp/faq.html", keywords: "複数国籍 65歳以上 韓国国籍回復 外国国籍不行使誓約書" },
+    { category: "よくある質問", title: "Q. 韓国の公認翻訳行政書士が発行する『翻訳確認証明書』は公証役場の公証なしでもIRCCやUSCISに受理されますか？", desc: "はい、韓国行政書士法第20条に基づき発行された法定『翻訳確認証明書』はカナダIRCCおよび米国USCISでそのまま正式受理されます。", url: "/jp/faq.html", keywords: "IRCC USCIS 翻訳確認証明書 公証" }
+  ];
+
   function ensureCasesDataLoaded(lang, callback) {
     if (lang === "en") {
       if (window.ON_CASES_DATA_EN) {
@@ -77,6 +93,16 @@
       }
       const script = document.createElement("script");
       script.src = "/cn/cases-data.js";
+      script.onload = callback;
+      script.onerror = callback;
+      document.head.appendChild(script);
+    } else if (lang === "jp") {
+      if (window.ON_CASES_DATA_JP) {
+        callback();
+        return;
+      }
+      const script = document.createElement("script");
+      script.src = "/jp/cases-data.js";
       script.onload = callback;
       script.onerror = callback;
       document.head.appendChild(script);
@@ -116,6 +142,17 @@
       return [...dynamicCasesCn, ...BASE_SEARCH_INDEX_CN];
     }
 
+    if (lang === "jp") {
+      const dynamicCasesJp = (window.ON_CASES_DATA_JP || []).map(item => ({
+        category: "実務ガイド・事例",
+        title: item.title,
+        desc: item.summary,
+        url: item.url,
+        keywords: (item.categoryLabel || "") + " " + (item.keywords || "")
+      }));
+      return [...dynamicCasesJp, ...BASE_SEARCH_INDEX_JP];
+    }
+
     const dynamicCasesKo = (window.ON_CASES_DATA || []).map(item => ({
       category: "실무 칼럼 · 사례",
       title: item.title,
@@ -135,6 +172,8 @@
       placeholder = "Search guides & services (e.g. FDI, D-8 Visa, F-1-D, Apostille, HACCP, Factory...)";
     } else if (lang === "cn") {
       placeholder = "请输入搜索关键词（例如：外商投资、D-8签证、旅行社、海牙认证、HACCP、工厂登记...）";
+    } else if (lang === "jp") {
+      placeholder = "検索キーワードを入力（例：外資法人設立、D-8ビザ、アポスティーユ、除籍謄本、HACCP...）";
     }
 
     const modalHtml = `
@@ -190,6 +229,13 @@
             <a href="/cn/inquiry.html#inquiry-form" class="inline-block mt-3 text-brand font-bold hover:underline">通过 1对1 在线咨询直接向行政士提问 &rarr;</a>
           </div>
         `;
+      } else if (lang === "jp") {
+        container.innerHTML = `
+          <div class="py-10 text-center text-sm text-slate-500">
+            一致する検索結果が見つかりませんでした。<br>
+            <a href="/jp/inquiry.html#inquiry-form" class="inline-block mt-3 text-brand font-bold hover:underline">1対1 オンライン相談フォームから直接質問する &rarr;</a>
+          </div>
+        `;
       } else {
         container.innerHTML = `
           <div class="py-10 text-center text-sm text-slate-500">
@@ -204,6 +250,7 @@
     let goLabel = "이동 &rarr;";
     if (lang === "en") goLabel = "Open &rarr;";
     else if (lang === "cn") goLabel = "查看 &rarr;";
+    else if (lang === "jp") goLabel = "開く &rarr;";
 
     container.innerHTML = matches.map(item => `
       <a href="${item.url}" class="block p-3.5 rounded-xl hover:bg-slate-50 transition group">

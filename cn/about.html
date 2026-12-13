@@ -1,36 +1,36 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-lang="zh-CN" class="scroll-smooth scroll-pt-24 md:scroll-pt-28">
+<html lang="zh-CN" data-lang="zh-CN" class="scroll-smooth">
 <head>
-    <!-- Google Analytics (GA4) -->
+    <!-- Google Analytics -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-XSDTEEZRW3"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
       gtag('config', 'G-XSDTEEZRW3');
-
+ 
       function trackContactClick(channelName) {
         gtag('event', 'click_contact', { 'channel_type': channelName });
       }
     </script>
-
+ 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="robots" content="index, follow">
-    <title>韩国企业许可与营业执照审批代理 | 公认翻译及行政士事务所 ON:ON</title>
-    <meta name="description" content="韩国企业各类行政许可专业代理：综合旅行社营业执照、500㎡以下小规模工厂登记证、进口食品与泡菜HACCP认证、食药处(MFDS)医疗器械进口业许可及KC安全认证。">
-    <link rel="canonical" href="https://on-admin.com/cn/service3.html">
-    <link rel="alternate" hreflang="ko" href="https://on-admin.com/service3.html">
-    <link rel="alternate" hreflang="en" href="https://on-admin.com/en/service3.html">
-    <link rel="alternate" hreflang="zh-CN" href="https://on-admin.com/cn/service3.html">
-    <link rel="alternate" hreflang="ja" href="https://on-admin.com/jp/service3.html">
-    <link rel="alternate" hreflang="x-default" href="https://on-admin.com/en/service3.html">
+    <title>事务所介绍 | 代表行政士 许熅 · 公认翻译及行政士事务所 ON:ON</title>
+    <meta name="description" content="了解韩国法务部正式登记机构“公认翻译及行政士事务所 ON:ON”及代表行政士许熅。韩国陆军人事课长及连长出身，在首尔麻谷提供外商投资(FDI)公司设立、出入境签证及公认翻译海牙认证一站式法律行政代理。">
+    <link rel="canonical" href="https://on-admin.com/cn/about.html">
+    <link rel="alternate" hreflang="ko" href="https://on-admin.com/about.html">
+    <link rel="alternate" hreflang="en" href="https://on-admin.com/en/about.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://on-admin.com/cn/about.html">
+    <link rel="alternate" hreflang="ja" href="https://on-admin.com/jp/about.html">
+    <link rel="alternate" hreflang="x-default" href="https://on-admin.com/en/about.html">
     <meta property="og:type" content="website">
     <meta property="og:locale" content="zh_CN">
-    <meta property="og:title" content="韩国企业许可与营业执照审批代理 | 公认翻译及行政士事务所 ON:ON">
-    <meta property="og:description" content="倾注全部热情(ON)，开启您的成功事业。韩国综合旅行社、工厂登记、进口食品HACCP及医疗器械进口许可一站式行政代理。">
+    <meta property="og:title" content="公认翻译及行政士事务所 ON:ON | 代表行政士 许熅介绍">
+    <meta property="og:description" content="倾注全部热情(ON)，开启您的成功事业。韩国法务部正式登记出入境代办机构及国家公认外语翻译行政士事务所。">
     <meta property="og:image" content="https://on-admin.com/og-image.png">
-    <meta property="og:url" content="https://on-admin.com/cn/service3.html">
+    <meta property="og:url" content="https://on-admin.com/cn/about.html">
     
     <!-- 파비콘(로고) 설정 -->
     <link rel="icon" type="image/png" href="/logo.png">
@@ -41,20 +41,14 @@
             theme: {
                 extend: {
                     colors: {
-                        brand: {
-                            DEFAULT: '#0020A0',
-                            hover: '#001670',
-                            light: '#EEF2FF',
-                            dark: '#0A122A',
-                            footer: '#F8FAFC'
-                        }
+                        brand: { DEFAULT: '#0020A0', hover: '#001670', light: '#EEF2FF', dark: '#0A122A', footer: '#F8FAFC' }
                     }
                 }
             }
         }
     </script>
     
-    <!-- 언어 버튼 Active 동기화 스크립트 -->
+    <!-- 언어 스위칭 로직 -->
     <script type="text/javascript">
         function updateLanguageState(langCode) {
             document.documentElement.setAttribute('data-lang', langCode);
@@ -67,7 +61,7 @@
                     btn.className = 'lang-btn text-slate-500 hover:text-slate-900 px-2 py-1 transition font-medium';
                 }
             });
-
+ 
             const mainTitleElement = document.getElementById('dynamic-main-title');
             if (mainTitleElement) {
                 if (langCode === 'ko') {
@@ -81,42 +75,47 @@
                 }
             }
         }
-
+ 
         function changeLanguage(langCode) {
-            if (langCode === 'ko') { window.location.href = '/service3.html'; return; }
-            if (langCode === 'en') { window.location.href = '/en/service3.html'; return; }
-            if (langCode === 'zh-CN') { window.location.href = '/cn/service3.html'; return; }
-            if (langCode === 'ja') { window.location.href = '/jp/service3.html'; return; }
+            if (langCode === 'ko') { window.location.href = '/about.html'; return; }
+            if (langCode === 'en') { window.location.href = '/en/about.html'; return; }
+            if (langCode === 'zh-CN') { window.location.href = '/cn/about.html'; return; }
+            if (langCode === 'ja') { window.location.href = '/jp/about.html'; return; }
         }
-
+ 
         document.addEventListener("DOMContentLoaded", function() {
             updateLanguageState('zh-CN');
         });
     </script>
-
+    
     <style>
-        .channel-card font, .channel-card span { text-align: center !important; display: block !important; width: 100% !important; }
         [data-lang="zh-CN"] * {
             word-break: break-word !important;
             overflow-wrap: break-word !important;
         }
     </style>
 
-    <!-- GEO / SEO Service Structured Data -->
+    <!-- GEO / SEO AboutPage & Person Structured Data -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@graph": [
         {
-          "@type": "Service",
+          "@type": "AboutPage",
           "inLanguage": "zh-CN",
-          "name": "韩国企业营业执照、旅行社牌照、工厂登记及食药处(MFDS)医疗器械与HACCP许可代理",
-          "description": "韩国行政士事务所提供综合旅行社注册、吸引外国患者医疗旅游登记、工厂登记证、进口食品HACCP认证、食药处医疗器械进口许可及风险企业/KOITA研发中心认定代理。",
-          "provider": {
+          "name": "事务所介绍 | 代表行政士 许熅 · 公认翻译及行政士事务所 ON:ON",
+          "url": "https://on-admin.com/cn/about.html",
+          "mainEntity": {
             "@type": "LegalService",
             "name": "公认翻译及行政士事务所 ON:ON",
-            "founder": { "@type": "Person", "name": "许熅" },
+            "founder": {
+              "@type": "Person",
+              "name": "许熅",
+              "jobTitle": "代表行政士 · 国家公认外语翻译行政士"
+            },
             "telephone": "+82-10-9658-8864",
+            "faxNumber": "+82-50-4345-8864",
+            "email": "on@on-admin.com",
             "address": {
               "@type": "PostalAddress",
               "streetAddress": "首尔特别市江西区空港大路168 麻谷747大厦 813室",
@@ -125,23 +124,21 @@
               "postalCode": "07807",
               "addressCountry": "KR"
             }
-          },
-          "areaServed": ["KR", "CN", "HK", "TW", "SG"]
+          }
         },
         {
           "@type": "BreadcrumbList",
           "itemListElement": [
             { "@type": "ListItem", "position": 1, "name": "首页", "item": "https://on-admin.com/cn/index.html" },
-            { "@type": "ListItem", "position": 2, "name": "03. 企业许可与营业执照", "item": "https://on-admin.com/cn/service3.html" }
+            { "@type": "ListItem", "position": 2, "name": "事务所介绍", "item": "https://on-admin.com/cn/about.html" }
           ]
         }
       ]
     }
     </script>
 </head>
-   
 <body class="bg-slate-50 text-slate-800 font-sans antialiased">
-
+ 
     <!-- 1. 상단 헤더 & 네비게이션 -->
     <header class="bg-white/95 backdrop-blur-md border-b border-slate-200 sticky top-0 z-50">
         <div class="max-w-7xl mx-auto px-6 py-3.5 flex flex-col md:flex-row justify-between items-center gap-3 md:gap-0">
@@ -152,20 +149,21 @@
                     <span class="notranslate text-[10px] sm:text-[11px] text-slate-500 font-medium tracking-tight mt-1 leading-none block">Certified Public Translation &amp; Administrative Attorneys Office ON:ON</span>
                 </div>
             </a>
+ 
             <div class="flex items-center gap-4 w-full md:w-auto justify-between md:justify-end">
                 <nav class="hidden lg:flex gap-6 text-sm font-medium text-slate-600 mr-2">
-                    <a href="/cn/about.html" class="hover:text-brand transition py-1 whitespace-nowrap">事务所介绍</a>
-                    <a href="/cn/index.html#services" class="text-brand font-bold py-1 whitespace-nowrap">业务领域</a>
+                    <a href="/cn/about.html" class="hover:text-brand transition font-bold text-brand py-1 whitespace-nowrap">事务所介绍</a>
+                    <a href="/cn/index.html#services" class="hover:text-brand transition py-1 whitespace-nowrap">业务领域</a>
                     <a href="/cn/cases.html" class="hover:text-brand transition py-1 whitespace-nowrap">实务指南与案例</a>
                     <a href="/cn/faq.html" class="hover:text-brand transition py-1 whitespace-nowrap">常见问题</a>
                 </nav>
+ 
                 <div class="flex items-center gap-2.5">
                     <!-- Global Search Button (Ctrl+K) -->
                     <button onclick="openGlobalSearch()" type="button" title="站内搜索 (Ctrl+K)" class="bg-slate-50 hover:bg-slate-100 text-slate-500 px-3 py-1.5 rounded-lg border border-slate-200 hover:border-brand/50 transition cursor-pointer flex items-center gap-2 text-xs font-medium whitespace-nowrap flex-shrink-0">
                         <svg class="w-3.5 h-3.5 text-brand flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
                         <span class="hidden sm:inline pr-1 notranslate">搜索</span>
                     </button>
-
                     <div class="flex items-center gap-1 bg-slate-100 p-1 rounded-lg text-xs font-semibold flex-shrink-0">
                         <button onclick="changeLanguage('ko')" data-lang="ko" class="lang-btn text-slate-500 hover:text-slate-900 px-2 py-1 transition font-medium">KR</button>
                         <button onclick="changeLanguage('en')" data-lang="en" class="lang-btn text-slate-500 hover:text-slate-900 px-2 py-1 transition font-medium">EN</button>
@@ -184,199 +182,220 @@
             </div>
         </div>
     </header>
-
-    <!-- 2. 전문분야 상단 이동 탭 -->
-    <div class="bg-white border-b border-slate-200 sticky top-[65px] z-40 shadow-sm overflow-x-auto">
-        <div class="max-w-5xl mx-auto px-6 flex items-center gap-2 text-xs md:text-sm font-bold py-2.5">
-            <a href="/cn/index.html#services" class="py-2 px-3.5 rounded-lg bg-brand text-white hover:bg-brand-hover shadow-sm transition whitespace-nowrap flex items-center gap-1.5 flex-shrink-0">
-                <svg class="w-4 h-4 stroke-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path></svg> <span>全部业务领域</span>
-            </a>
-            <span class="text-slate-300">|</span>
-            <a href="/cn/service1.html" class="py-2 px-3 border-b-2 border-transparent text-slate-500 hover:text-brand whitespace-nowrap transition">01. 外商投资与公司设立</a>
-            <a href="/cn/service2.html" class="py-2 px-3 border-b-2 border-transparent text-slate-500 hover:text-brand whitespace-nowrap transition">02. 签证·出入境·国籍事务</a>
-            <a href="/cn/service3.html" class="py-2 px-3 border-b-2 border-brand text-brand whitespace-nowrap bg-brand-light/40 rounded">03. 企业许可与营业执照</a>
-            <a href="/cn/service4.html" class="py-2 px-3 border-b-2 border-transparent text-slate-500 hover:text-brand whitespace-nowrap transition">04. 公认翻译与海牙认证</a>
-        </div>
+ 
+    <!-- 2. 서브 타이틀 영역 -->
+    <div class="bg-brand text-white py-14 px-6 text-center">
+        <h1 class="text-3xl md:text-4xl font-bold mb-3">事务所介绍</h1>
+        <p class="text-brand-light text-sm md:text-base opacity-90">认识韩国法务部正式登记机构——公认翻译及行政士事务所 ON:ON。</p>
     </div>
-
-    <!-- 3. 서브페이지 타이틀 헤더 -->
-    <section class="bg-brand py-14 px-6 border-b border-slate-200" style="background-image: url('https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=2000&q=80'); background-size: cover; background-position: center; background-blend-mode: overlay; background-color: rgba(0, 32, 160, 0.85);">
-        <div class="max-w-5xl mx-auto text-center relative z-10">
-            <span class="inline-block bg-white/20 text-white text-xs font-bold px-3 py-1 rounded-full mb-3 tracking-widest">SERVICES 03</span>
-            <h1 class="text-3xl md:text-4xl font-extrabold text-white mb-3">企业许可与营业执照审批</h1>
-            <p class="text-blue-100 text-sm md:text-base font-light">涵盖韩国综合旅行社、工厂登记证、进口食品 HACCP、食药处(MFDS)医疗器械许可及 KC 安全认证。</p>
+ 
+    <!-- 3. 사무소 소개 (Representative) -->
+    <section class="py-16 px-6 max-w-5xl mx-auto bg-white mt-10 rounded-2xl shadow-sm border border-slate-100">
+        <div class="text-center mb-12">
+            <span class="text-brand font-bold text-xs tracking-widest uppercase bg-brand-light px-3 py-1 rounded-full">Representative</span>
+            <h2 class="text-2xl md:text-3xl font-bold text-slate-900 mt-3">代表行政士简介</h2>
         </div>
-    </section>
-
-    <!-- 4. 공인 대행기관 신뢰도 박스 -->
-    <section class="px-6 pt-12 max-w-5xl mx-auto">
-        <div class="bg-slate-100 p-8 md:p-10 rounded-2xl border border-slate-200 text-center shadow-sm">
-            <div class="w-12 h-12 bg-brand text-white rounded-full flex items-center justify-center mx-auto mb-5 shadow-md">
-                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
-            </div>
-            <h3 class="text-xl md:text-2xl font-bold text-brand mb-4">韩国政府各类行政许可法定代理机构</h3>
-            <p class="text-slate-600 text-sm md:text-base leading-relaxed max-w-3xl mx-auto">
-                在韩国开展进出口贸易、旅游观光、制造业生产或医疗器械经营，必须精准满足韩国各部委（食药处 MFDS、保健福祉部、区厅观光科及产业园区管理机构）的法定许可条件。我们从选址与章程设计阶段介入，协助企业一次性顺利获证，避免因建筑用途不符或材料疏漏导致的返工与延误。
-            </p>
-        </div>
-    </section>
-
-    <!-- 5. 상세 업무 내용 -->
-    <section class="py-12 px-6 max-w-5xl mx-auto bg-white mb-8 mt-4 rounded-2xl shadow-sm border border-slate-100">
-        <h2 class="text-2xl font-bold text-slate-900 text-center mb-10">核心企业许可代办项目</h2>
-        <div class="space-y-12">
-            <!-- Item 01 -->
-            <div class="flex flex-col md:flex-row gap-8 items-start">
-                <div class="md:w-1/3 flex-shrink-0">
-                    <div class="text-brand text-4xl font-extrabold opacity-20 mb-2">01</div>
-                    <h3 class="text-xl font-bold text-slate-900">综合旅行社营业执照与<br>吸引外国患者(医疗旅游)登记</h3>
+ 
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-10 items-center px-4 md:px-6 mb-12">
+            <div class="md:col-span-4 flex flex-col items-center">
+                <div class="w-full max-w-[260px] h-[320px] bg-slate-100 rounded-2xl border border-slate-200 overflow-hidden shadow-sm flex items-center justify-center mb-4">
+                    <img src="/profile.jpg" alt="代表行政士 许熅" class="w-full h-full object-cover" onerror="this.onerror=null; this.parentElement.innerHTML='<div class=\'text-center p-6 text-slate-400\'><span class=\'text-sm font-semibold block mb-2\'>[ 代表行政士照片 ]</span><span class=\'text-xs\'>profile.jpg</span></div>';">
                 </div>
-                <div class="md:w-2/3">
-                    <p class="text-slate-600 leading-relaxed mb-4 text-sm md:text-base">依据韩国《观光振兴法》及《医疗海外进出及吸引外国患者支援法》，一站式办理综合旅行社注册及保健福祉部医疗旅游资质登记。</p>
-                    <div class="bg-slate-50 p-5 rounded-xl border border-slate-200">
-                        <h4 class="font-bold text-xs mb-2 text-brand">核心服务内容</h4>
-                        <ul class="space-y-1.5 text-xs md:text-sm text-slate-600">
-                            <li class="flex items-center gap-2"><span class="text-brand">✔</span> 外国创业者综合旅行社设立（签证·资本金·商用办公室全套衔接）</li>
-                            <li class="flex items-center gap-2"><span class="text-brand">✔</span> 吸引外国患者医疗机构及招商机构注册与医疗责任保险对接</li>
-                            <li class="flex items-center gap-2"><span class="text-brand">✔</span> 入境旅游商业计划书撰写及本国无欠格事由公认翻译</li>
-                        </ul>
-                    </div>
+                <div class="w-full text-center">
+                    <h3 class="text-2xl font-bold text-slate-900 mb-1">许熅</h3>
+                    <p class="text-brand font-semibold text-sm mb-4">代表行政士 · 国家公认外语翻译行政士</p>
                 </div>
             </div>
-            <hr class="border-slate-100">
-            <!-- Item 02 -->
-            <div class="flex flex-col md:flex-row gap-8 items-start">
-                <div class="md:w-1/3 flex-shrink-0">
-                    <div class="text-brand text-4xl font-extrabold opacity-20 mb-2">02</div>
-                    <h3 class="text-xl font-bold text-slate-900">小规模工厂登记证与<br>风险企业 / KOITA 研发中心认定</h3>
-                </div>
-                <div class="md:w-2/3">
-                    <p class="text-slate-600 leading-relaxed mb-4 text-sm md:text-base">协助制造及科创企业办理《工厂登记证明书》、风险企业认证(Venture)及企业附属研究所认定，获取税收减免与政策扶持。</p>
-                    <div class="bg-slate-50 p-5 rounded-xl border border-slate-200">
-                        <h4 class="font-bold text-xs mb-2 text-brand">核心服务内容</h4>
-                        <ul class="space-y-1.5 text-xs md:text-sm text-slate-600">
-                            <li class="flex items-center gap-2"><span class="text-brand">✔</span> 500㎡ 以下工厂登记证办理、建筑用途及环保排放事前预审</li>
-                            <li class="flex items-center gap-2"><span class="text-brand">✔</span> 创业 3 年内风险企业认证（法人税减免 50%）与事业计划书辅导</li>
-                            <li class="flex items-center gap-2"><span class="text-brand">✔</span> KOITA 企业附属研究所与研发专责部门申报认定</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-            <hr class="border-slate-100">
-            <!-- Item 03 -->
-            <div class="flex flex-col md:flex-row gap-8 items-start">
-                <div class="md:w-1/3 flex-shrink-0">
-                    <div class="text-brand text-4xl font-extrabold opacity-20 mb-2">03</div>
-                    <h3 class="text-xl font-bold text-slate-900">食药处(MFDS)医疗器械许可与<br>进口食品 HACCP / KC 安全认证</h3>
-                </div>
-                <div class="md:w-2/3">
-                    <p class="text-slate-600 leading-relaxed mb-4 text-sm md:text-base">针对向韩国出口销售医疗器械、加工食品及消费电子产品的企业，全程代理韩国食药处(MFDS)、NIDS 及 KC 认证审批。</p>
-                    <div class="bg-slate-50 p-5 rounded-xl border border-slate-200">
-                        <h4 class="font-bold text-xs mb-2 text-brand">核心服务内容</h4>
-                        <ul class="space-y-1.5 text-xs md:text-sm text-slate-600">
-                            <li class="flex items-center gap-2"><span class="text-brand">✔</span> 食药处(MFDS)医疗器械进口业许可与 NIDS I~IV 类产品备案注册</li>
-                            <li class="flex items-center gap-2"><span class="text-brand">✔</span> 进口食品/泡菜海外工厂事前注册、HACCP 现场评审与销售业登记</li>
-                            <li class="flex items-center gap-2"><span class="text-brand">✔</span> 电子电器与儿童用品 KC 安全认证及豁免申报协调</li>
-                        </ul>
-                    </div>
+ 
+            <div class="md:col-span-8">
+                <h3 class="text-xl md:text-2xl font-bold text-slate-900 mb-6 leading-snug">
+                    “以<span class="text-brand">严谨精准的法律与行政专业力</span>，护航您的韩国事业成功”
+                </h3>
+                <div class="text-slate-600 leading-relaxed space-y-4 text-sm md:text-base">
+                    <p>您好！欢迎访问公认翻译及行政士事务所 ON:ON，我是代表行政士<strong>许熅</strong>。</p>
+                    <p>全球商业拓展与跨境居留的成功，始于毫厘不差的法律文书准备以及对韩国行政法规的严格遵循。作为韩国法务部正式登记的出入境民愿代办机构，我们为您提供外商直接投资(FDI)申报、韩国公司设立、企业投资与专业工作签证、同胞国籍恢复与双重国籍、医疗旅游与KC/食药处许可、法定公认翻译确认及驻韩使领馆认证的一站式高效代理。</p>
+                    <p>凭借曾任大韩民国陆军人事课长与连长的严明纪律意识与组织行政履历，我将以严谨审慎的法理研判与高度责任感，全力维护海内外委托人的合法权益并交付最优结果。</p>
                 </div>
             </div>
         </div>
+ 
+        <div class="grid grid-cols-1 md:grid-cols-11 gap-6 px-4 md:px-6 border-t border-slate-100 pt-10">
+            <div class="md:col-span-5 bg-slate-50 p-6 rounded-xl border border-slate-200 shadow-sm">
+                <h4 class="font-bold text-slate-900 mb-4 border-b border-slate-200 pb-3 text-base text-brand">执业资质与履历</h4>
+                <ul class="space-y-3 text-sm lg:text-base text-slate-600">
+                    <li class="flex items-start gap-2"><span class="text-brand font-bold mt-0.5">▪</span> <strong>大韩行政士会(KAAA)正式注册会员</strong></li>
+                    <li class="flex items-start gap-2"><span class="text-brand font-bold mt-0.5">▪</span> <strong>韩国法务部正式登记出入境民愿代办机构</strong></li>
+                    <li class="flex items-start gap-2"><span class="text-slate-400 mt-0.5">▪</span> 韩国陆军人事课长及连长退役军官</li>
+                    <li class="flex items-start gap-2 pt-2 border-t border-slate-200/60 mt-3"><span class="text-slate-400 mt-0.5">🎓</span> <span>庆南大学体育教育学学士</span></li>
+                </ul>
+            </div>
+ 
+            <div class="md:col-span-6 bg-slate-50 p-6 rounded-xl border border-slate-200 shadow-sm">
+                <h4 class="font-bold text-slate-900 mb-4 border-b border-slate-200 pb-3 text-base text-brand">四大核心业务领域</h4>
+                <ul class="space-y-4 text-sm lg:text-base text-slate-600">
+                    <li class="grid grid-cols-[auto_1fr] gap-3 items-start">
+                        <div class="flex items-center gap-1.5 text-slate-900 font-bold whitespace-nowrap"><span class="text-brand">✔</span> 外商投资与公司设立:</div>
+                        <div class="leading-relaxed mt-[1px]">FDI 事前申报、韩国法人设立登记、D-7/D-8/D-9 投资签证</div>
+                    </li>
+                    <li class="grid grid-cols-[auto_1fr] gap-3 items-start">
+                        <div class="flex items-center gap-1.5 text-slate-900 font-bold whitespace-nowrap"><span class="text-brand">✔</span> 签证与韩国国籍事务:</div>
+                        <div class="leading-relaxed mt-[1px]">E-7 就业签证、65岁以上国籍恢复、双重国籍、F-5 永驻权</div>
+                    </li>
+                    <li class="grid grid-cols-[auto_1fr] gap-3 items-start">
+                        <div class="flex items-center gap-1.5 text-slate-900 font-bold whitespace-nowrap"><span class="text-brand">✔</span> 企业许可与营业执照:</div>
+                        <div class="leading-relaxed mt-[1px]">综合旅行社、工厂登记、HACCP、食药处医疗器械许可、KC认证</div>
+                    </li>
+                    <li class="grid grid-cols-[auto_1fr] gap-3 items-start">
+                        <div class="flex items-center gap-1.5 text-slate-900 font-bold whitespace-nowrap"><span class="text-brand">✔</span> 公认翻译与海牙认证:</div>
+                        <div class="leading-relaxed mt-[1px]">法定《翻译确认证明书》、海牙认证(Apostille)、大使馆双认证</div>
+                    </li>
+                </ul>
+            </div>
+        </div>
     </section>
-
-    <!-- 6. 소통 채널 2종 -->
-    <section id="guide" class="py-16 px-6 max-w-7xl mx-auto border-t border-slate-200 scroll-mt-32">
-        <div class="bg-slate-50 p-6 md:p-10 rounded-2xl border border-slate-200 shadow-inner mb-8">
-            <h3 class="text-lg font-bold text-slate-900 mb-8 text-center">快捷便利的 1对1 咨询渠道</h3>
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 max-w-2xl mx-auto">
-                <a href="/cn/inquiry.html" onclick="trackContactClick('Email Form Page')" class="channel-card flex flex-col items-center justify-center p-4 min-h-[130px] bg-white border border-slate-200 hover:border-brand rounded-xl shadow-sm hover:shadow-md transition group text-center cursor-pointer">
-                    <div class="w-11 h-11 bg-slate-100 text-brand rounded-full flex items-center justify-center mb-3 group-hover:bg-brand group-hover:text-white transition flex-shrink-0">
-                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+ 
+    <!-- 4. 오시는 길 -->
+    <section class="py-16 px-6 max-w-5xl mx-auto bg-white mb-10 rounded-2xl shadow-sm border border-slate-100">
+        <div class="text-center mb-10">
+            <span class="text-brand font-bold text-xs tracking-widest uppercase bg-brand-light px-3 py-1 rounded-full">Location &amp; Parking</span>
+            <h2 class="text-2xl md:text-3xl font-bold text-slate-900 mt-3">事务所位置与交通路线</h2>
+        </div>
+ 
+        <div class="space-y-8 px-2 md:px-6">
+            <div class="w-full h-80 bg-slate-100 rounded-2xl border border-slate-200 overflow-hidden relative shadow-inner">
+                <iframe src="https://maps.google.com/maps?q=37.5592736391913,126.826136981493&hl=zh-CN&z=17&output=embed" class="w-full h-full border-0" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+ 
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="bg-slate-50 p-6 rounded-xl border border-slate-200">
+                    <div class="w-9 h-9 bg-brand-light text-brand rounded-lg flex items-center justify-center font-bold mb-3">📍</div>
+                    <h4 class="font-bold text-slate-900 mb-1 text-base">事务所地址</h4>
+                    <p class="text-slate-600 text-xs md:text-sm leading-relaxed">
+                        大韩民国首尔特别市江西区空港大路168 麻谷747大厦 813室 [邮编 07807]
+                    </p>
+                </div>
+                <div class="bg-slate-50 p-6 rounded-xl border border-slate-200">
+                    <div class="w-9 h-9 bg-brand-light text-brand rounded-lg flex items-center justify-center font-bold mb-3">🚇</div>
+                    <h4 class="font-bold text-slate-900 mb-1 text-base">地铁交通</h4>
+                    <p class="text-slate-600 text-xs md:text-sm leading-relaxed">
+                        <strong>首尔地铁 5 号线 麻谷站 (마곡역) 6 号出口</strong><br>
+                        （出站即达，步行 1 分钟）
+                    </p>
+                </div>
+                <div class="bg-slate-50 p-6 rounded-xl border border-slate-200">
+                    <div class="w-9 h-9 bg-brand-light text-brand rounded-lg flex items-center justify-center font-bold mb-3">🅿️</div>
+                    <h4 class="font-bold text-slate-900 mb-1 text-base">停车指南</h4>
+                    <p class="text-slate-600 text-xs md:text-sm leading-relaxed">
+                        麻谷747大厦 (Magok 747 Tower) 地下停车场<br>
+                        （预约到访客户享免费停车登记优惠）
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+ 
+    <!-- 5. 업무 프로세스 & 상담 채널 -->
+    <section class="py-16 px-6 max-w-7xl mx-auto border-t border-slate-200">
+        <div class="text-center mb-12">
+            <span class="text-brand font-bold text-sm tracking-widest uppercase">Process</span>
+            <h2 class="text-2xl md:text-3xl font-bold text-slate-900 mt-2">标准化委托办理流程</h2>
+            <p class="text-slate-600 mt-2 text-sm md:text-base">透明、高效、值得信赖的法定行政代理程序。</p>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-6 mb-16">
+            <div class="bg-white p-6 rounded-xl border border-slate-200 text-center shadow-sm">
+                <span class="text-xs font-bold text-brand bg-brand-light px-3 py-1 rounded-full">STEP 01</span>
+                <h4 class="font-bold text-slate-900 mt-4 mb-2">资格与法规预审</h4>
+                <p class="text-xs text-slate-500 leading-relaxed">全面评估投资条件、收入积分及行业许可准入标准。</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl border border-slate-200 text-center shadow-sm">
+                <span class="text-xs font-bold text-brand bg-brand-light px-3 py-1 rounded-full">STEP 02</span>
+                <h4 class="font-bold text-slate-900 mt-4 mb-2">文书翻译与认证</h4>
+                <p class="text-xs text-slate-500 leading-relaxed">公认韩文翻译、海牙认证及专业法定理由书撰写。</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl border border-slate-200 text-center shadow-sm">
+                <span class="text-xs font-bold text-brand bg-brand-light px-3 py-1 rounded-full">STEP 03</span>
+                <h4 class="font-bold text-slate-900 mt-4 mb-2">法定代理递交</h4>
+                <p class="text-xs text-slate-500 leading-relaxed">由法务部登记行政士正式向出入境及主管部门申报。</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl border border-slate-200 text-center shadow-sm">
+                <span class="text-xs font-bold text-brand bg-brand-light px-3 py-1 rounded-full">STEP 04</span>
+                <h4 class="font-bold text-slate-900 mt-4 mb-2">审核跟进与获批</h4>
+                <p class="text-xs text-slate-500 leading-relaxed">专业应对补正问询并确保最终签证与许可证顺利签发。</p>
+            </div>
+        </div>
+ 
+        <div class="bg-slate-50 p-8 md:p-12 rounded-2xl border border-slate-200 text-center shadow-sm max-w-5xl mx-auto">
+            <h3 class="text-xl md:text-2xl font-bold text-slate-900 mb-8">快捷便利的 1对1 沟通渠道</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 max-w-2xl mx-auto">
+                <a href="/cn/inquiry.html" onclick="trackContactClick('Email Form Page')" class="flex flex-col items-center justify-center p-6 bg-white border border-slate-200 hover:border-brand rounded-2xl shadow-sm hover:shadow-md transition group text-center cursor-pointer">
+                    <div class="w-12 h-12 bg-slate-100 text-brand rounded-full flex items-center justify-center mb-4 group-hover:bg-brand group-hover:text-white transition flex-shrink-0">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
                     </div>
-                    <span class="text-xs sm:text-sm font-bold text-slate-700 leading-tight text-center block w-full">在线邮件咨询表单</span>
+                    <span class="text-sm font-bold text-slate-800 leading-tight">在线邮件咨询表单</span>
                 </a>
-                <a href="https://pf.kakao.com/_bcHxln?ref=website" target="_blank" onclick="trackContactClick('KakaoTalk')" class="channel-card flex flex-col items-center justify-center p-4 min-h-[130px] bg-white border border-slate-200 hover:border-[#FEE500] rounded-xl shadow-sm hover:shadow-md transition group text-center">
-                    <div class="w-11 h-11 bg-[#FEE500] text-[#371d1e] rounded-full flex items-center justify-center mb-3 group-hover:opacity-90 transition flex-shrink-0">
-                        <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12 3c-5.52 0-10 3.58-10 8 0 2.86 1.86 5.37 4.71 6.83l-1.2 4.33c-.09.33.27.59.56.44l5.05-3.32c.29.04.58.06.88.06 5.52 0 10-3.58 10-8s-4.48-8-10-8z"/></svg>
+                
+                <a href="https://pf.kakao.com/_bcHxln" target="_blank" onclick="trackContactClick('KakaoTalk')" class="flex flex-col items-center justify-center p-6 bg-white border border-slate-200 hover:border-[#FEE500] rounded-2xl shadow-sm hover:shadow-md transition group text-center">
+                    <div class="w-12 h-12 bg-[#FEE500] text-[#371d1e] rounded-full flex items-center justify-center mb-4 group-hover:opacity-90 transition flex-shrink-0">
+                        <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24"><path d="M12 3c-5.52 0-10 3.58-10 8 0 2.86 1.86 5.37 4.71 6.83l-1.2 4.33c-.09.33.27.59.56.44l5.05-3.32c.29.04.58.06.88.06 5.52 0 10-3.58 10-8s-4.48-8-10-8z"/></svg>
                     </div>
-                    <span class="text-xs sm:text-sm font-bold text-slate-700 leading-tight text-center block w-full">KakaoTalk 实时咨询</span>
+                    <span class="text-sm font-bold text-slate-800 leading-tight">KakaoTalk 实时咨询</span>
                 </a>
             </div>
         </div>
     </section>
-
-    <!-- 7. 사례 요약 (성공 사례) -->
-    <section id="cases" class="py-12 px-6 max-w-5xl mx-auto border-t border-slate-200">
-        <div class="flex justify-between items-end mb-8">
-            <div>
-                <span class="text-brand font-bold text-xs uppercase tracking-widest">Success Stories</span>
-                <h3 class="text-xl md:text-2xl font-bold text-slate-900 mt-1">企业许可与营业执照实务指南</h3>
-            </div>
-            <a href="/cn/cases.html" class="text-brand text-xs md:text-sm font-bold hover:underline">查看全部 25 篇实务指南 &rarr;</a>
-        </div>
-        <div id="service-cases-container" class="grid grid-cols-1 gap-6">
-            <a href="/cn/cases/case-14.html" class="block bg-white rounded-2xl p-6 border border-slate-200 hover:border-brand shadow-sm hover:shadow-md transition">
-                <span class="bg-brand-light text-brand text-xs font-bold px-3 py-1 rounded-md inline-block mb-3">观光许可 · 综合旅行社</span>
-                <h4 class="text-base md:text-lg font-bold text-slate-900 mb-2">[韩国旅行社营业执照] 外国创业者设立韩国综合旅行社3步办理流程（签证·资本金·办公室）</h4>
-                <p class="text-slate-600 text-xs md:text-sm leading-relaxed">严格遵循“签证 &rarr; 资本金(5,000万或1亿韩元) &rarr; 独立商用办公室”3步顺序注册韩国综合旅行社。</p>
-            </a>
-            <a href="/cn/cases/case-15.html" class="block bg-white rounded-2xl p-6 border border-slate-200 hover:border-brand shadow-sm hover:shadow-md transition">
-                <span class="bg-brand-light text-brand text-xs font-bold px-3 py-1 rounded-md inline-block mb-3">医疗器械 · MFDS / NIDS</span>
-                <h4 class="text-base md:text-lg font-bold text-slate-900 mb-2">[医疗器械许可实务案例] 韩国食药处(MFDS)医疗器械进口业许可与I类产品备案(NIDS)全流程</h4>
-                <p class="text-slate-600 text-xs md:text-sm leading-relaxed">中国产视力矫正老花眼镜进口韩国真实办结案例：双证获批时间线及备案后 6 大法定义务。</p>
-            </a>
-            <a href="/cn/cases/case-17.html" class="block bg-white rounded-2xl p-6 border border-slate-200 hover:border-brand shadow-sm hover:shadow-md transition">
-                <span class="bg-brand-light text-brand text-xs font-bold px-3 py-1 rounded-md inline-block mb-3">工厂登记 · 制造业许可</span>
-                <h4 class="text-base md:text-lg font-bold text-slate-900 mb-2">[韩国工厂登记证] 500㎡以下小规模工厂自愿登记、建筑用途、环保许可与4步办理指南</h4>
-                <p class="text-slate-600 text-xs md:text-sm leading-relaxed">500㎡ 以下生产车间办理《工厂登记证明书》获取韩国政府采购(KONEPS)竞标与政策资金资格。</p>
-            </a>
-        </div>
-    </section>
-
-    <!-- 8. 미디어 채널 3종 -->
-    <section class="py-12 px-6 max-w-5xl mx-auto border-t border-slate-200">
+ 
+    <!-- 6. 미디어 채널 -->
+    <section class="py-16 px-6 max-w-7xl mx-auto mb-10 border-t border-slate-200">
         <div class="bg-slate-50 p-6 md:p-10 rounded-2xl border border-slate-200 shadow-inner">
-            <h3 class="text-lg font-bold text-slate-900 mb-2 text-center">ON:ON 官方媒体频道</h3>
+            <h3 class="text-lg md:text-xl font-bold text-slate-900 mb-2 text-center">ON:ON 官方媒体频道</h3>
             <p class="text-xs md:text-sm text-slate-500 text-center mb-8">关注我们的最新韩国政策动态与事务所实务分享。</p>
             <div class="grid grid-cols-1 md:grid-cols-3 gap-4 max-w-3xl mx-auto">
-                <a href="https://www.youtube.com/@heo.on2506/shorts" target="_blank" class="channel-card flex flex-col items-center justify-center p-4 min-h-[130px] bg-white border border-slate-200 hover:border-[#FF0000] rounded-xl shadow-sm hover:shadow-md transition group text-center">
+                <a href="https://www.youtube.com/@heo.on2506/shorts" target="_blank" class="flex flex-col items-center justify-center p-4 min-h-[130px] bg-white border border-slate-200 hover:border-[#FF0000] rounded-xl shadow-sm hover:shadow-md transition group text-center">
                     <div class="w-11 h-11 bg-slate-100 text-[#FF0000] rounded-full flex items-center justify-center mb-3 group-hover:bg-[#FF0000] group-hover:text-white transition flex-shrink-0">
                         <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.5 12 3.5 12 3.5s-7.505 0-9.377.55a3.016 3.016 0 0 0-2.122 2.136C0 8.07 0 12 0 12s0 3.93.501 5.814a3.016 3.016 0 0 0 2.122 2.136c1.872.55 9.377.55 9.377.55s7.505 0 9.377-.55a3.016 3.016 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
                     </div>
-                    <span class="text-xs sm:text-sm font-bold text-slate-700 leading-tight text-center block w-full">YouTube Shorts</span>
+                    <span class="text-xs sm:text-sm font-bold text-slate-700 leading-tight block w-full">YouTube Shorts</span>
                 </a>
-                <a href="https://www.instagram.com/heo.on2506/" target="_blank" class="channel-card flex flex-col items-center justify-center p-4 min-h-[130px] bg-white border border-slate-200 hover:border-[#E1306C] rounded-xl shadow-sm hover:shadow-md transition group text-center">
+                <a href="https://www.instagram.com/heo.on2506/" target="_blank" class="flex flex-col items-center justify-center p-4 min-h-[130px] bg-white border border-slate-200 hover:border-[#E1306C] rounded-xl shadow-sm hover:shadow-md transition group text-center">
                     <div class="w-11 h-11 bg-slate-100 text-[#E1306C] rounded-full flex items-center justify-center mb-3 group-hover:bg-gradient-to-tr group-hover:from-[#F58529] group-hover:via-[#DD2A7B] group-hover:to-[#8134AF] group-hover:text-white transition flex-shrink-0">
                         <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
                     </div>
-                    <span class="text-xs sm:text-sm font-bold text-slate-700 leading-tight text-center block w-full">Instagram</span>
+                    <span class="text-xs sm:text-sm font-bold text-slate-700 leading-tight block w-full">Instagram</span>
                 </a>
-                <a href="https://www.tiktok.com/@heoon2506?lang" target="_blank" class="channel-card flex flex-col items-center justify-center p-4 min-h-[130px] bg-white border border-slate-200 hover:border-[#000000] rounded-xl shadow-sm hover:shadow-md transition group text-center">
+                <a href="https://www.tiktok.com/@heoon2506?lang" target="_blank" class="flex flex-col items-center justify-center p-4 min-h-[130px] bg-white border border-slate-200 hover:border-[#000000] rounded-xl shadow-sm hover:shadow-md transition group text-center">
                     <div class="w-11 h-11 bg-slate-100 text-[#000000] rounded-full flex items-center justify-center mb-3 group-hover:bg-[#000000] group-hover:text-white transition flex-shrink-0">
                         <svg class="w-5 h-5 fill-current" viewBox="0 0 448 512"><path d="M448 209.91a210.06 210.06 0 0 1-122.77-39.25v178.72A162.55 162.55 0 1 1 162.6 161.73v77.52a85 85 0 1 0 85.05 84.97V0h76.45a142.3 142.3 0 0 0 123.9 123.42z"/></svg>
                     </div>
-                    <span class="text-xs sm:text-sm font-bold text-slate-700 leading-tight text-center block w-full">TikTok</span>
+                    <span class="text-xs sm:text-sm font-bold text-slate-700 leading-tight block w-full">TikTok</span>
                 </a>
             </div>
         </div>
     </section>
-
-    <!-- 푸터 -->
+ 
+    <!-- 7. 푸터 -->
     <footer id="contact" class="bg-brand-footer text-slate-600 py-12 px-6 border-t border-slate-200">
         <div class="max-w-7xl mx-auto">
             <div class="mb-8">
-                <a href="/cn/index.html" class="inline-block hover:opacity-80 transition"><h2 class="text-xl font-bold text-slate-900 mb-4">公认翻译及行政士事务所 ON:ON</h2></a>
+                <a href="/cn/index.html" class="inline-block hover:opacity-80 transition">
+                    <h2 class="text-xl font-bold text-slate-900 mb-4">公认翻译及行政士事务所 ON:ON</h2>
+                </a>
                 <div class="flex flex-wrap items-center gap-x-6 gap-y-2 text-sm text-slate-600">
-                    <p>代表行政士 : 许熅</p><span class="hidden md:inline text-slate-300">|</span>
-                    <p>营业执照号 : 889-22-02024</p><span class="hidden md:inline text-slate-300">|</span>
+                    <p>代表行政士 : 许熅</p>
+                    <span class="hidden md:inline text-slate-300">|</span>
+                    <p>营业执照号 : 889-22-02024</p>
+                    <span class="hidden md:inline text-slate-300">|</span>
                     <p>地址 : 大韩民国首尔特别市江西区空港大路168 麻谷747大厦 813室 [邮编 07807]</p>
                 </div>
                 <div class="flex flex-wrap items-center gap-x-6 gap-y-2 text-sm text-slate-600 mt-2">
-                    <p>电子邮箱 : on@on-admin.com</p><span class="hidden md:inline text-slate-300">|</span>
-                    <p>联系电话 : +82-10-9658-8864</p><span class="hidden md:inline text-slate-300">|</span>
+                    <p>电子邮箱 : on@on-admin.com</p>
+                    <span class="hidden md:inline text-slate-300">|</span>
+                    <p>联系电话 : +82-10-9658-8864</p>
+                    <span class="hidden md:inline text-slate-300">|</span>
                     <p>传真号码 : +82-50-4345-8864</p>
                 </div>
             </div>
+ 
             <div class="flex flex-col md:flex-row justify-between items-center text-xs text-slate-400 border-t border-slate-200 pt-6">
                 <p class="notranslate">&copy; 2026 Certified Public Translation &amp; Administrative Attorneys Office ON:ON. All rights reserved.</p>
                 <div class="flex gap-4 mt-4 md:mt-0">

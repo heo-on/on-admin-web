@@ -122,7 +122,6 @@
                     <a href="/jp/faq.html" class="hover:text-brand transition py-1 whitespace-nowrap">よくある質問</a>
                 </nav>
                 <div class="flex items-center gap-2.5">
-                    <!-- Global Search Button (Ctrl+K) -->
                     <button onclick="openGlobalSearch()" type="button" title="サイト内検索 (Ctrl+K)" class="bg-slate-50 hover:bg-slate-100 text-slate-500 px-3 py-1.5 rounded-lg border border-slate-200 hover:border-brand/50 transition cursor-pointer flex items-center gap-2 text-xs font-medium whitespace-nowrap flex-shrink-0">
                         <svg class="w-3.5 h-3.5 text-brand flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
                         <span class="hidden sm:inline pr-1 notranslate">検索</span>
@@ -306,28 +305,17 @@
         </div>
     </section>
 
-    <!-- 8. Practice Guides Summary -->
+    <!-- 8. Success Stories (Google Blog 3 Latest Posts) -->
     <section id="cases" class="py-12 px-6 max-w-5xl mx-auto border-t border-slate-200">
         <div class="flex justify-between items-end mb-8">
             <div>
-                <span class="text-brand font-bold text-xs uppercase tracking-widest">Practice Guides</span>
-                <h3 class="text-xl md:text-2xl font-bold text-slate-900 mt-1">ビザ・出入国・国籍 実務ガイド</h3>
+                <span class="text-brand font-bold text-xs uppercase tracking-widest">Success Stories</span>
+                <h3 class="text-xl md:text-2xl font-bold text-slate-900 mt-1">ビザ・出入国・国籍成功事例</h3>
             </div>
             <a href="/jp/cases.html" class="text-brand text-xs md:text-sm font-bold hover:underline">全25件の実務ガイド一覧 &rarr;</a>
         </div>
         <div id="service-cases-container" class="grid grid-cols-1 gap-6">
-            <article class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm hover:shadow-md transition">
-                <span class="bg-brand-light text-brand text-xs font-bold px-3 py-1 rounded-md mb-2 inline-block">02. ビザ・出入国・国籍</span>
-                <h4 class="text-base md:text-lg font-bold text-slate-900 mb-2">[韓国デジタルノマドビザ] F-1-D ワーケーションビザ取得要件・GNI所得基準・非首都圏優遇ガイド</h4>
-                <p class="text-slate-600 text-xs md:text-sm leading-relaxed mb-3">海外リモートワーカー・事業主向けF-1-Dビザの年齢・地域別GNI所得基準および人口減少地域緩和制度。</p>
-                <a href="/jp/cases/case-07.html" class="text-xs md:text-sm font-bold text-brand hover:underline">ガイドを読む &rarr;</a>
-            </article>
-            <article class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm hover:shadow-md transition">
-                <span class="bg-brand-light text-brand text-xs font-bold px-3 py-1 rounded-md mb-2 inline-block">02. ビザ・出入国・国籍</span>
-                <h4 class="text-base md:text-lg font-bold text-slate-900 mb-2">[韓国国籍回復・複数国籍] 満65歳以上在外同胞の韓国国籍回復および複数国籍保持 7ステップガイド</h4>
-                <p class="text-slate-600 text-xs md:text-sm leading-relaxed mb-3">国籍喪失申告からF-4居所証取得、国籍回復許可、外国国籍不行使誓約書締結までの7段階完全解説。</p>
-                <a href="/jp/cases/case-08.html" class="text-xs md:text-sm font-bold text-brand hover:underline">ガイドを読む &rarr;</a>
-            </article>
+            <div class="col-span-full text-center py-10 text-slate-400 font-medium">公式ブログから最新事例を3件読み込んでいます...</div>
         </div>
     </section>
 
@@ -358,6 +346,91 @@
             </div>
         </div>
     </section>
+
+    <!-- 日本語ブログ連動 JS (Service 2: 最新3件取得) -->
+    <script>
+    function loadServiceCases(data) {
+        const container = document.getElementById("service-cases-container");
+        if (!container) return;
+        try {
+            if (!data || !data.feed || !data.feed.entry || data.feed.entry.length === 0) {
+                container.innerHTML = `<div class="col-span-full text-center py-10 text-slate-500 font-medium">現在登録されている事例はありません。</div>`;
+                return;
+            }
+            const entries = data.feed.entry;
+            const keywords = ['service 2', 'visa', 'immigration', 'nationality', 'k-eta', 'eta', 'f-4', 'f4', 'f-5', 'f5', 'f-1-d', 'e-7', 'e7', 'citizenship', 'alien registration', 'ビザ', '出入国', '国籍', '永住権', 'ノマド'];
+            const matched = [];
+
+            entries.forEach(entry => {
+                if (matched.length >= 3) return;
+                const entryLabels = entry.category ? entry.category.map(c => c.term ? c.term.toLowerCase() : "") : [];
+                const titleText = entry.title ? entry.title.$t.toLowerCase() : "";
+                const isExcluded = entryLabels.some(l =>
+                    l.includes('service 1') ||
+                    l.includes('service 3') ||
+                    l.includes('service 4') ||
+                    l.includes('medical device') ||
+                    l.includes('haccp')
+                );
+                const isMatch = !isExcluded && (
+                    entryLabels.some(label => keywords.some(kw => label.includes(kw))) ||
+                    keywords.some(kw => titleText.includes(kw))
+                );
+                if (isMatch) matched.push(entry);
+            });
+
+            if (matched.length > 0) {
+                container.innerHTML = "";
+                matched.forEach(entry => {
+                    const title = entry.title ? entry.title.$t : "無題";
+                    let link = "";
+                    if (entry.link) {
+                        for (let i = 0; i < entry.link.length; i++) {
+                            if (entry.link[i].rel === "alternate") { link = entry.link[i].href; break; }
+                        }
+                    }
+                    let content = entry.summary ? entry.summary.$t : (entry.content ? entry.content.$t : "");
+                    let snippet = content.replace(/(<([^>]+)>)/ig, "");
+                    let labelsHTML = "";
+                    if (entry.category) {
+                        entry.category.slice(0, 2).forEach(c => {
+                            if (c.term) labelsHTML += `<span class="bg-brand-light text-brand text-xs font-bold px-3 py-1 rounded-md mr-1">${c.term}</span>`;
+                        });
+                    }
+                    container.insertAdjacentHTML('beforeend', `
+                    <article class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm hover:shadow-md transition flex flex-col justify-between h-full">
+                        <div>
+                            <div class="flex flex-wrap items-center gap-1 mb-3">${labelsHTML}</div>
+                            <h4 class="text-base md:text-lg font-bold text-slate-900 mb-3 leading-snug">${title}</h4>
+                            <div class="bg-slate-50/80 p-4 rounded-xl border border-slate-100 mb-4">
+                                <p class="text-slate-600 text-xs md:text-sm leading-relaxed font-normal line-clamp-5">${snippet}</p>
+                            </div>
+                        </div>
+                        <div class="flex justify-end mt-auto pt-2 border-t border-slate-100">
+                            <a href="${link}" target="_blank" class="inline-flex items-center gap-1.5 text-xs md:text-sm font-bold text-brand hover:underline">
+                                <span>事例の全文を読む</span>
+                                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                            </a>
+                        </div>
+                    </article>`);
+                });
+            } else {
+                container.innerHTML = `<div class="col-span-full text-center py-10 text-slate-500 font-medium">現在登録されている事例はありません。</div>`;
+            }
+        } catch (error) {
+            container.innerHTML = `<div class="col-span-full text-center py-10 text-slate-500 font-medium">事例を読み込めませんでした。</div>`;
+        }
+    }
+    document.addEventListener("DOMContentLoaded", function() {
+        const script = document.createElement('script');
+        script.src = 'https://on-admin-jp.blogspot.com/feeds/posts/default?alt=json-in-script&callback=loadServiceCases&max-results=50';
+        script.onerror = function() {
+            const container = document.getElementById("service-cases-container");
+            if (container) container.innerHTML = `<div class="col-span-full text-center py-10 text-slate-500 font-medium">事例を読み込めませんでした。</div>`;
+        };
+        document.body.appendChild(script);
+    });
+    </script>
 
     <!-- Footer -->
     <footer id="contact" class="bg-brand-footer text-slate-600 py-12 px-6 border-t border-slate-200">

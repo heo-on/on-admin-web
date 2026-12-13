@@ -1,142 +1,464 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <!-- 메인 및 공통 페이지 -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+
+  <!-- 1. 한국어 (Korean - Root) -->
   <url>
     <loc>https://on-admin.com/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://on-admin.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://on-admin.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://on-admin.com/cn/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://on-admin.com/jp/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://on-admin.com/en/"/>
   </url>
   <url>
-    <loc>https://on-admin.com/about.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <loc>https://on-admin.com/about</loc>
+    <lastmod>2026-12-13</lastmod>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://on-admin.com/about"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://on-admin.com/en/about"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://on-admin.com/cn/about"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://on-admin.com/jp/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://on-admin.com/en/about"/>
   </url>
   <url>
-    <loc>https://on-admin.com/cases.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <loc>https://on-admin.com/service1</loc>
+    <lastmod>2026-12-13</lastmod>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://on-admin.com/service1"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://on-admin.com/en/service1"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://on-admin.com/cn/service1"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://on-admin.com/jp/service1"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://on-admin.com/en/service1"/>
   </url>
   <url>
-    <loc>https://on-admin.com/contact.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <loc>https://on-admin.com/service2</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://on-admin.com/service2"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://on-admin.com/en/service3"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://on-admin.com/cn/service3"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://on-admin.com/jp/service3"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://on-admin.com/en/service3"/>
+  </url>
+  <url>
+    <loc>https://on-admin.com/service3</loc>
+    <lastmod>2026-12-13</lastmod>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://on-admin.com/service4</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://on-admin.com/service4"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://on-admin.com/en/service4"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://on-admin.com/cn/service4"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://on-admin.com/jp/service4"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://on-admin.com/en/service4"/>
+  </url>
+  <url>
+    <loc>https://on-admin.com/contact</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://on-admin.com/contact"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://on-admin.com/en/inquiry"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://on-admin.com/cn/inquiry"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://on-admin.com/jp/inquiry"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://on-admin.com/en/inquiry"/>
+  </url>
+  <url>
+    <loc>https://on-admin.com/faq</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://on-admin.com/faq"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://on-admin.com/en/faq"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://on-admin.com/cn/faq"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://on-admin.com/jp/faq"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://on-admin.com/en/faq"/>
+  </url>
+  <url>
+    <loc>https://on-admin.com/cases</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://on-admin.com/cases"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://on-admin.com/en/cases"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://on-admin.com/cn/cases"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://on-admin.com/jp/cases"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://on-admin.com/en/cases"/>
+  </url>
+  <url><loc>https://on-admin.com/cases/case-01</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/cases/case-02</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/cases/case-03</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/cases/case-04</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/cases/case-05</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/cases/case-06</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/cases/case-07</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/cases/case-08</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/cases/case-09</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/cases/case-10</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/cases/case-11</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/cases/case-12</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/cases/case-13</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/cases/case-14</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/cases/case-15</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/cases/case-16</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/cases/case-17</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/cases/case-18</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/cases/case-19</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/cases/case-20</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/cases/case-21</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/cases/case-22</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/cases/case-23</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/cases/case-24</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/cases/case-25</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
 
-  <!-- 한국어 서비스 페이지 -->
+  <!-- 2. 영어 (English - /en/) -->
   <url>
-    <loc>https://on-admin.com/service1.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <loc>https://on-admin.com/en/</loc>
+    <lastmod>2026-12-13</lastmod>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://on-admin.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://on-admin.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://on-admin.com/cn/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://on-admin.com/jp/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://on-admin.com/en/"/>
   </url>
   <url>
-    <loc>https://on-admin.com/service2.html</loc>
-    <lastmod>2026-12-08</lastmod>
-    <priority>0.9</priority>
+    <loc>https://on-admin.com/en/about</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://on-admin.com/about"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://on-admin.com/en/about"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://on-admin.com/cn/about"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://on-admin.com/jp/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://on-admin.com/en/about"/>
   </url>
   <url>
-    <loc>https://on-admin.com/service3.html</loc>
-    <lastmod>2026-12-08</lastmod>
-    <priority>0.9</priority>
+    <loc>https://on-admin.com/en/service1</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://on-admin.com/service1"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://on-admin.com/en/service1"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://on-admin.com/cn/service1"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://on-admin.com/jp/service1"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://on-admin.com/en/service1"/>
   </url>
   <url>
-    <loc>https://on-admin.com/service4.html</loc>
-    <lastmod>2026-12-08</lastmod>
-    <priority>0.9</priority>
+    <loc>https://on-admin.com/en/service2</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://on-admin.com/en/service2"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://on-admin.com/cn/service2"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://on-admin.com/jp/service2"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://on-admin.com/en/service2"/>
   </url>
+  <url>
+    <loc>https://on-admin.com/en/service3</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://on-admin.com/service2"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://on-admin.com/en/service3"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://on-admin.com/cn/service3"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://on-admin.com/jp/service3"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://on-admin.com/en/service3"/>
+  </url>
+  <url>
+    <loc>https://on-admin.com/en/service4</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://on-admin.com/service4"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://on-admin.com/en/service4"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://on-admin.com/cn/service4"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://on-admin.com/jp/service4"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://on-admin.com/en/service4"/>
+  </url>
+  <url>
+    <loc>https://on-admin.com/en/inquiry</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://on-admin.com/contact"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://on-admin.com/en/inquiry"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://on-admin.com/cn/inquiry"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://on-admin.com/jp/inquiry"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://on-admin.com/en/inquiry"/>
+  </url>
+  <url>
+    <loc>https://on-admin.com/en/faq</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://on-admin.com/faq"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://on-admin.com/en/faq"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://on-admin.com/cn/faq"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://on-admin.com/jp/faq"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://on-admin.com/en/faq"/>
+  </url>
+  <url>
+    <loc>https://on-admin.com/en/cases</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://on-admin.com/cases"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://on-admin.com/en/cases"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://on-admin.com/cn/cases"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://on-admin.com/jp/cases"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://on-admin.com/en/cases"/>
+  </url>
+  <url><loc>https://on-admin.com/en/cases/case-01</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/en/cases/case-02</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/en/cases/case-03</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/en/cases/case-04</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/en/cases/case-05</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/en/cases/case-06</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/en/cases/case-07</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/en/cases/case-08</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/en/cases/case-09</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/en/cases/case-10</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/en/cases/case-11</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/en/cases/case-12</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/en/cases/case-13</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/en/cases/case-14</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/en/cases/case-15</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/en/cases/case-16</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/en/cases/case-17</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/en/cases/case-18</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/en/cases/case-19</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/en/cases/case-20</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/en/cases/case-21</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/en/cases/case-22</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/en/cases/case-23</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/en/cases/case-24</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/en/cases/case-25</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
 
-  <!-- 영문 페이지 -->
+  <!-- 3. 중국어 (Chinese - /cn/) -->
   <url>
-    <loc>https://on-admin.com/en/index.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <loc>https://on-admin.com/cn/</loc>
+    <lastmod>2026-12-13</lastmod>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://on-admin.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://on-admin.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://on-admin.com/cn/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://on-admin.com/jp/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://on-admin.com/en/"/>
   </url>
   <url>
-    <loc>https://on-admin.com/en/about.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <loc>https://on-admin.com/cn/about</loc>
+    <lastmod>2026-12-13</lastmod>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://on-admin.com/about"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://on-admin.com/en/about"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://on-admin.com/cn/about"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://on-admin.com/jp/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://on-admin.com/en/about"/>
   </url>
   <url>
-    <loc>https://on-admin.com/en/service1.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <loc>https://on-admin.com/cn/service1</loc>
+    <lastmod>2026-12-13</lastmod>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://on-admin.com/service1"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://on-admin.com/en/service1"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://on-admin.com/cn/service1"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://on-admin.com/jp/service1"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://on-admin.com/en/service1"/>
   </url>
   <url>
-    <loc>https://on-admin.com/en/service2.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <loc>https://on-admin.com/cn/service2</loc>
+    <lastmod>2026-12-13</lastmod>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://on-admin.com/en/service2"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://on-admin.com/cn/service2"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://on-admin.com/jp/service2"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://on-admin.com/en/service2"/>
   </url>
   <url>
-    <loc>https://on-admin.com/en/service3.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <loc>https://on-admin.com/cn/service3</loc>
+    <lastmod>2026-12-13</lastmod>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://on-admin.com/service2"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://on-admin.com/en/service3"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://on-admin.com/cn/service3"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://on-admin.com/jp/service3"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://on-admin.com/en/service3"/>
   </url>
   <url>
-    <loc>https://on-admin.com/en/service4.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <loc>https://on-admin.com/cn/service4</loc>
+    <lastmod>2026-12-13</lastmod>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://on-admin.com/service4"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://on-admin.com/en/service4"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://on-admin.com/cn/service4"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://on-admin.com/jp/service4"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://on-admin.com/en/service4"/>
   </url>
+  <url>
+    <loc>https://on-admin.com/cn/inquiry</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://on-admin.com/contact"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://on-admin.com/en/inquiry"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://on-admin.com/cn/inquiry"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://on-admin.com/jp/inquiry"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://on-admin.com/en/inquiry"/>
+  </url>
+  <url>
+    <loc>https://on-admin.com/cn/faq</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://on-admin.com/faq"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://on-admin.com/en/faq"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://on-admin.com/cn/faq"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://on-admin.com/jp/faq"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://on-admin.com/en/faq"/>
+  </url>
+  <url>
+    <loc>https://on-admin.com/cn/cases</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://on-admin.com/cases"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://on-admin.com/en/cases"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://on-admin.com/cn/cases"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://on-admin.com/jp/cases"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://on-admin.com/en/cases"/>
+  </url>
+  <url><loc>https://on-admin.com/cn/cases/case-01</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/cn/cases/case-02</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/cn/cases/case-03</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/cn/cases/case-04</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/cn/cases/case-05</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/cn/cases/case-06</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/cn/cases/case-07</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/cn/cases/case-08</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/cn/cases/case-09</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/cn/cases/case-10</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/cn/cases/case-11</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/cn/cases/case-12</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/cn/cases/case-13</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/cn/cases/case-14</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/cn/cases/case-15</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/cn/cases/case-16</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/cn/cases/case-17</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/cn/cases/case-18</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/cn/cases/case-19</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/cn/cases/case-20</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/cn/cases/case-21</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/cn/cases/case-22</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/cn/cases/case-23</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/cn/cases/case-24</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/cn/cases/case-25</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
 
-  <!-- 중문 페이지 -->
+  <!-- 4. 일본어 (Japanese - /jp/) -->
   <url>
-    <loc>https://on-admin.com/cn/index.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <loc>https://on-admin.com/jp/</loc>
+    <lastmod>2026-12-13</lastmod>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://on-admin.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://on-admin.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://on-admin.com/cn/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://on-admin.com/jp/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://on-admin.com/en/"/>
   </url>
   <url>
-    <loc>https://on-admin.com/cn/about.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <loc>https://on-admin.com/jp/about</loc>
+    <lastmod>2026-12-13</lastmod>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://on-admin.com/about"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://on-admin.com/en/about"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://on-admin.com/cn/about"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://on-admin.com/jp/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://on-admin.com/en/about"/>
   </url>
   <url>
-    <loc>https://on-admin.com/cn/service1.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <loc>https://on-admin.com/jp/service1</loc>
+    <lastmod>2026-12-13</lastmod>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://on-admin.com/service1"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://on-admin.com/en/service1"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://on-admin.com/cn/service1"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://on-admin.com/jp/service1"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://on-admin.com/en/service1"/>
   </url>
   <url>
-    <loc>https://on-admin.com/cn/service2.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <loc>https://on-admin.com/jp/service2</loc>
+    <lastmod>2026-12-13</lastmod>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://on-admin.com/en/service2"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://on-admin.com/cn/service2"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://on-admin.com/jp/service2"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://on-admin.com/en/service2"/>
   </url>
   <url>
-    <loc>https://on-admin.com/cn/service3.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <loc>https://on-admin.com/jp/service3</loc>
+    <lastmod>2026-12-13</lastmod>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://on-admin.com/service2"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://on-admin.com/en/service3"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://on-admin.com/cn/service3"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://on-admin.com/jp/service3"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://on-admin.com/en/service3"/>
   </url>
   <url>
-    <loc>https://on-admin.com/cn/service4.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <loc>https://on-admin.com/jp/service4</loc>
+    <lastmod>2026-12-13</lastmod>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://on-admin.com/service4"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://on-admin.com/en/service4"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://on-admin.com/cn/service4"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://on-admin.com/jp/service4"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://on-admin.com/en/service4"/>
   </url>
-
-  <!-- 일문 페이지 -->
   <url>
-    <loc>https://on-admin.com/jp/index.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <loc>https://on-admin.com/jp/inquiry</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://on-admin.com/contact"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://on-admin.com/en/inquiry"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://on-admin.com/cn/inquiry"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://on-admin.com/jp/inquiry"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://on-admin.com/en/inquiry"/>
+  </url>
+  <url>
+    <loc>https://on-admin.com/jp/faq</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://on-admin.com/faq"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://on-admin.com/en/faq"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://on-admin.com/cn/faq"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://on-admin.com/jp/faq"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://on-admin.com/en/faq"/>
+  </url>
+  <url>
+    <loc>https://on-admin.com/jp/cases</loc>
+    <lastmod>2026-12-13</lastmod>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://on-admin.com/cases"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://on-admin.com/en/cases"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://on-admin.com/cn/cases"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://on-admin.com/jp/cases"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://on-admin.com/en/cases"/>
   </url>
-  <url>
-    <loc>https://on-admin.com/jp/about.html</loc>
-    <lastmod>2026-12-08</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://on-admin.com/jp/service1.html</loc>
-    <lastmod>2026-12-08</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://on-admin.com/jp/service2.html</loc>
-    <lastmod>2026-12-08</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://on-admin.com/jp/service3.html</loc>
-    <lastmod>2026-12-08</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://on-admin.com/jp/service4.html</loc>
-    <lastmod>2026-12-08</lastmod>
-    <priority>0.8</priority>
-  </url>
+  <url><loc>https://on-admin.com/jp/cases/case-01</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/jp/cases/case-02</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/jp/cases/case-03</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/jp/cases/case-04</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/jp/cases/case-05</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/jp/cases/case-06</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/jp/cases/case-07</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/jp/cases/case-08</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/jp/cases/case-09</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/jp/cases/case-10</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/jp/cases/case-11</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/jp/cases/case-12</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/jp/cases/case-13</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/jp/cases/case-14</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/jp/cases/case-15</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/jp/cases/case-16</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/jp/cases/case-17</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/jp/cases/case-18</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/jp/cases/case-19</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/jp/cases/case-20</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/jp/cases/case-21</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/jp/cases/case-22</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/jp/cases/case-23</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/jp/cases/case-24</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://on-admin.com/jp/cases/case-25</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
 </urlset>

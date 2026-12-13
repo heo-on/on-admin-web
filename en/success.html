@@ -1,135 +1,117 @@
 <!DOCTYPE html>
-<html lang="en" data-lang="en">
+<html lang="en" data-lang="en" class="scroll-smooth">
 <head>
+    <!-- Google Analytics (GA4) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XSDTEEZRW3"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-XSDTEEZRW3');
+      gtag('event', 'conversion_inquiry_complete', { 'language': 'en' });
+    </script>
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="robots" content="noindex, nofollow">
-    <title>Inquiry Submitted | Certified Public Translation & Administrative Attorneys Office ON:ON</title>
-    <meta property="og:type" content="website">
-    <meta property="og:title" content="Office ON:ON | Inquiry Submitted">
-    <meta property="og:description" content="Giving our 'ON' (all) for your successful global business. Your consultation inquiry has been safely received.">
-    <meta property="og:image" content="https://on-admin.com/og-image.png">
-    <meta property="og:url" content="https://on-admin.com/en/success.html">
+    <title>Inquiry Received | Certified Public Translation &amp; Administrative Attorneys Office ON:ON</title>
+    <link rel="canonical" href="https://on-admin.com/en/success.html">
     <link rel="icon" type="image/png" href="/logo.png">
+
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
             theme: {
                 extend: {
                     colors: {
-                        brand: {
-                            DEFAULT: '#0020A0',
-                            hover: '#001670',
-                            light: '#EEF2FF',
-                            dark: '#0A122A',
-                            footer: '#F8FAFC'
-                        }
+                        brand: { DEFAULT: '#0020A0', hover: '#001670', light: '#EEF2FF', dark: '#0A122A', footer: '#F8FAFC' }
                     }
                 }
             }
         }
     </script>
 </head>
-<body class="bg-slate-50 text-slate-800 font-sans antialiased flex flex-col min-h-screen">
+<body class="bg-slate-50 text-slate-800 font-sans antialiased flex flex-col min-h-screen break-keep">
 
+    <!-- 1. Header -->
     <header class="bg-white/95 backdrop-blur-md border-b border-slate-200 sticky top-0 z-50">
         <div class="max-w-7xl mx-auto px-6 py-3.5 flex justify-between items-center">
-            <a href="index.html" class="flex items-center gap-3.5 hover:opacity-80 transition cursor-pointer">
+            <a href="/en/index.html" class="flex items-center gap-3.5 hover:opacity-80 transition">
                 <img src="/logo.png" alt="Office ON:ON Logo" class="h-10 w-auto rounded shadow-sm object-contain border border-slate-100">
-                <div>
-                    <span class="notranslate text-xs sm:text-sm md:text-base font-bold text-slate-900 block leading-tight">Certified Public Translation & Administrative Attorneys Office ON:ON</span>
-                    <span class="notranslate text-[10px] sm:text-[11px] text-slate-500 font-medium tracking-tight mt-1 block">Certified Public Translation & Administrative Attorneys Office ON:ON</span>
+                <div class="flex flex-col">
+                    <span class="text-xs sm:text-sm md:text-base font-bold text-slate-900 leading-tight">Certified Public Translation &amp;<br>Administrative Attorneys Office ON:ON</span>
+                    <span class="text-[10px] sm:text-[11px] text-slate-500 font-medium tracking-tight mt-1 leading-none block">Registered with Ministry of Justice · Seoul, Korea</span>
                 </div>
             </a>
-            <div class="flex items-center gap-3">
-                <a href="index.html" class="text-xs md:text-sm font-semibold text-slate-600 hover:text-brand transition">Home</a>
-                <button onclick="copyPageLink(this)" type="button" class="bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs md:text-sm font-bold px-2.5 py-1.5 md:px-3.5 rounded-lg border border-slate-200 transition flex items-center gap-1 whitespace-nowrap cursor-pointer">
-                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.684 13.342C8.886 12.938 9 12.482 9 12c0-.482-.114-.938-.316-1.342m0 2.684a3 3 0 110-2.684m0 2.684l6.632 3.316m-6.632-6l6.632-3.316m0 0a3 3 0 105.367-2.684 3 3 0 00-5.367 2.684zm0 9.316a3 3 0 105.368 2.684 3 3 0 00-5.368-2.684z"></path></svg>
-                    <span class="share-label notranslate">Share</span>
+            <div class="flex items-center gap-2">
+                <button onclick="openGlobalSearch()" type="button" title="Search Site (Ctrl+K)" class="bg-slate-50 hover:bg-slate-100 text-slate-500 px-3 py-1.5 rounded-lg border border-slate-200 hover:border-brand/50 transition cursor-pointer flex items-center gap-2 text-xs font-medium">
+                    <svg class="w-3.5 h-3.5 text-brand" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
+                    <span class="hidden sm:inline">Search</span>
                 </button>
+                <a href="/en/index.html" class="bg-brand text-white text-xs md:text-sm font-bold px-4 py-1.5 rounded-lg hover:bg-brand-hover transition">Back to Home</a>
             </div>
         </div>
     </header>
 
-    <main class="flex-grow flex items-center justify-center py-20 px-6">
-        <div class="bg-white max-w-2xl w-full p-10 md:p-14 rounded-2xl shadow-sm border border-slate-200 text-center">
-            <div class="w-20 h-20 bg-brand-light text-brand rounded-full flex items-center justify-center mx-auto mb-6 shadow-sm">
-                <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"></path>
-                </svg>
+    <!-- 2. Main Confirmation Card -->
+    <main class="flex-grow flex items-center justify-center px-6 py-16">
+        <div class="max-w-xl w-full bg-white rounded-3xl border border-slate-200 shadow-lg p-8 md:p-12 text-center">
+            <div class="w-16 h-16 bg-emerald-50 text-emerald-600 rounded-full flex items-center justify-center mx-auto mb-6 border border-emerald-200">
+                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"></path></svg>
             </div>
-            
-            <h1 class="text-2xl md:text-3xl font-extrabold text-slate-900 mb-4">
-                Thank You! Your Inquiry Has Been Submitted.
-            </h1>
-            
-            <p class="text-slate-600 text-sm md:text-base leading-relaxed mb-10">
-                Your message has been safely received.<br class="hidden sm:inline">
-                Our certified administrative attorney will review your inquiry and get back to you shortly via email or phone.
+            <span class="inline-block bg-brand-light text-brand text-xs font-bold px-3 py-1 rounded-full mb-3">INQUIRY RECEIVED</span>
+            <h1 class="text-2xl md:text-3xl font-extrabold text-slate-900 mb-3">Your Inquiry Has Been Submitted</h1>
+            <p class="text-sm md:text-base text-slate-600 leading-relaxed mb-6">
+                Thank you for contacting Certified Public Translation &amp; Administrative Attorneys Office ON:ON.<br>
+                Managing Attorney <strong>Heo On</strong> will personally review your details and reply to your email within <strong>1 business day (KST)</strong>.
             </p>
-            
-            <div class="flex justify-center">
-                <a href="index.html" class="bg-brand text-white font-bold px-8 py-3.5 rounded-lg shadow-md hover:bg-brand-hover transition">
-                    Return to Homepage
-                </a>
+
+            <div class="bg-slate-50 rounded-2xl p-5 border border-slate-200 text-left text-xs md:text-sm text-slate-600 space-y-2 mb-8">
+                <p class="font-bold text-slate-900">Direct Contact &amp; Additional Document Submission:</p>
+                <p>• Email : <a href="mailto:on@on-admin.com" class="text-brand font-bold hover:underline">on@on-admin.com</a></p>
+                <p>• Tel : +82-10-9658-8864 / Fax : +82-50-4345-8864</p>
+                <p>• KakaoTalk Channel : <a href="https://pf.kakao.com/_bcHxln" target="_blank" class="text-brand font-bold hover:underline">Start 1:1 Live Chat &rarr;</a></p>
+            </div>
+
+            <div class="flex flex-col sm:flex-row justify-center gap-3">
+                <a href="/en/index.html" class="bg-brand hover:bg-brand-hover text-white font-bold text-sm px-6 py-3 rounded-xl shadow transition">Return to Homepage</a>
+                <a href="/en/cases.html" class="bg-white hover:bg-slate-100 text-slate-700 border border-slate-300 font-bold text-sm px-6 py-3 rounded-xl transition">Browse Practice Guides</a>
             </div>
         </div>
     </main>
 
-    <footer class="bg-brand-footer text-slate-600 py-10 px-6 border-t border-slate-200 mt-auto text-center text-xs">
-        <div class="max-w-7xl mx-auto space-y-2">
-            <p class="text-slate-700 font-semibold text-sm">Certified Public Translation & Administrative Attorneys Office ON:ON</p>
-            <p class="text-slate-500">Managing Attorney: Heo On | Magok 747 Tower #813, 168 Gonghang-daero, Gangseo-gu, Seoul</p>
-            <p class="text-slate-500">Email: on@on-admin.com | Tel: +82-10-7905-2506</p>
-            <p class="notranslate text-slate-400 pt-2">&copy; 2026 Certified Public Translation & Administrative Attorneys Office ON:ON. All rights reserved.</p>
+    <!-- 3. Footer -->
+    <footer class="bg-brand-footer text-slate-600 py-10 px-6 border-t border-slate-200">
+        <div class="max-w-7xl mx-auto">
+            <div class="mb-6">
+                <h2 class="text-lg font-bold text-slate-900 mb-3">Certified Public Translation &amp; Administrative Attorneys Office ON:ON</h2>
+                <div class="flex flex-wrap items-center gap-x-6 gap-y-2 text-xs md:text-sm text-slate-600">
+                    <p>Managing Attorney : Heo On</p>
+                    <span class="hidden md:inline text-slate-300">|</span>
+                    <p>Business Registration : 889-22-02024</p>
+                    <span class="hidden md:inline text-slate-300">|</span>
+                    <p>Address : #813, Magok 747 Tower, 168 Gonghang-daero, Gangseo-gu, Seoul, Korea [07807]</p>
+                </div>
+                <div class="flex flex-wrap items-center gap-x-6 gap-y-2 text-xs md:text-sm text-slate-600 mt-2">
+                    <p>Email : on@on-admin.com</p>
+                    <span class="hidden md:inline text-slate-300">|</span>
+                    <p>Tel : +82-10-9658-8864</p>
+                    <span class="hidden md:inline text-slate-300">|</span>
+                    <p>Fax : +82-50-4345-8864</p>
+                </div>
+            </div>
+            <div class="flex flex-col md:flex-row justify-between items-center text-xs text-slate-400 border-t border-slate-200 pt-5">
+                <p>&copy; 2026 Certified Public Translation &amp; Administrative Attorneys Office ON:ON. All rights reserved.</p>
+                <div class="flex gap-4 mt-3 md:mt-0">
+                    <a href="/en/cases.html" class="hover:text-slate-600">Case Studies</a>
+                    <a href="/en/faq.html" class="hover:text-slate-600">FAQ</a>
+                    <a href="/privacy.html" class="hover:text-slate-600">Privacy Policy</a>
+                    <a href="/terms.html" class="hover:text-slate-600">Terms of Use</a>
+                </div>
+            </div>
         </div>
     </footer>
 
-    <!-- 페이지 공유 링크 복사 스크립트 -->
-    <script>
-      function copyPageLink(btn) {
-        const url = window.location.href;
-        const label = btn.querySelector('.share-label');
-        const onCopied = () => {
-          if (label) label.textContent = 'Copied!';
-          setTimeout(() => { if (label) label.textContent = 'Share'; }, 2000);
-        };
-        if (navigator.clipboard && window.isSecureContext) {
-          navigator.clipboard.writeText(url).then(onCopied);
-        } else {
-          const input = document.createElement('input');
-          input.value = url;
-          document.body.appendChild(input);
-          input.select();
-          document.execCommand('copy');
-          document.body.removeChild(input);
-          onCopied();
-        }
-      }
-    </script>
-
-    <script>
-      (function() {
-        var w = window;
-        if (w.ChannelIO) return w.console.error("ChannelIO script included twice.");
-        var ch = function() { ch.c(arguments); };
-        ch.q = [];
-        ch.c = function(args) { ch.q.push(args); };
-        w.ChannelIO = ch;
-        function l() {
-          if (w.ChannelIOInitialized) return;
-          w.ChannelIOInitialized = true;
-          var s = document.createElement("script");
-          s.type = "text/javascript";
-          s.async = true;
-          s.src = "https://cdn.channel.io/plugin/ch-plugin-web.js";
-          var x = document.getElementsByTagName("script")[0];
-          if (x.parentNode) x.parentNode.insertBefore(s, x);
-        }
-        if (document.readyState === "complete") { l(); }
-        else { w.addEventListener("DOMContentLoaded", l); w.addEventListener("load", l); }
-      })();
-      ChannelIO('boot', { "pluginKey": "f436e58a-598d-460b-860c-8c4f997b8b6e" });
-    </script>
+    <script src="/search-modal.js"></script>
 </body>
 </html>

@@ -16,20 +16,25 @@
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="robots" content="noindex, nofollow">
-    <title>在线咨询与来访指南 | 公认翻译及行政律师事务所 ON:ON</title>
+    <meta name="robots" content="index, follow">
+    <title>在线咨询与交通路线 | 公认翻译及行政士事务所 ON:ON</title>
+    <meta name="description" content="首尔麻谷公认翻译及行政士事务所 ON:ON 1对1在线咨询预约及交通路线指南（地铁5号线麻谷站6号出口步行1分钟）。受理韩国FDI公司设立、D-8/E-7/F-1-D签证、企业许可及海牙认证咨询。">
+    <link rel="canonical" href="https://on-admin.com/cn/inquiry.html">
+    <link rel="alternate" hreflang="ko" href="https://on-admin.com/contact.html">
+    <link rel="alternate" hreflang="en" href="https://on-admin.com/en/inquiry.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://on-admin.com/cn/inquiry.html">
+    <link rel="alternate" hreflang="ja" href="https://on-admin.com/jp/inquiry.html">
+    <link rel="alternate" hreflang="x-default" href="https://on-admin.com/en/inquiry.html">
     
-    <!-- 浏览器标签页图标 -->
+    <!-- 파비콘(로고) 설정 -->
     <link rel="icon" type="image/png" href="/logo.png">
 
-    <!-- 中文咨询页面专用 SNS 分享卡片 (OG Meta Tag) -->
     <meta property="og:type" content="website">
-    <meta property="og:title" content="公认翻译及行政律师事务所 ON:ON | 在线咨询与来访指南">
-    <meta property="og:description" content="为您的成功全心全意开启“ON”。1:1 在线法律行政咨询与来访路线指南（首尔地铁5号线麻谷站6号出口）。">
+    <meta property="og:locale" content="zh_CN">
+    <meta property="og:title" content="公认翻译及行政士事务所 ON:ON | 在线咨询与交通路线">
+    <meta property="og:description" content="倾注全部热情(ON)，开启您的成功事业。1对1在线法律行政咨询与首尔麻谷事务所到访路线。">
     <meta property="og:image" content="https://on-admin.com/og-image.png">
     <meta property="og:url" content="https://on-admin.com/cn/inquiry.html">
-
-    <meta name="description" content="公认翻译及行政律师事务所 ON:ON 在线咨询与来访路线指南。提供韩国外商直接投资(FDI)、签证移民、国籍恢复、企业行政许可认证及公认翻译海牙认证 1:1 官方专业法定代理咨询。">
 
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
@@ -44,12 +49,7 @@
         }
     </script>
     
-    <!-- 谷歌网站翻译及语言切换逻辑 -->
     <script type="text/javascript">
-        function googleTranslateElementInit() {
-            new google.translate.TranslateElement({ pageLanguage: 'zh-CN', includedLanguages: 'en,zh-CN,ja,ko', autoDisplay: false }, 'google_translate_element');
-        }
-
         function updateLanguageState(langCode) {
             document.documentElement.setAttribute('data-lang', langCode);
             
@@ -65,86 +65,107 @@
             const mainTitleElement = document.getElementById('dynamic-main-title');
             if (mainTitleElement) {
                 if (langCode === 'ko') {
-                    mainTitleElement.innerHTML = '공인번역&일반 행정사사무소 온:ON';
+                    mainTitleElement.innerHTML = '공인번역&amp;일반 행정사사무소 온:ON';
                 } else if (langCode === 'zh-CN') {
-                    mainTitleElement.innerHTML = '公认翻译及行政律师事务所 ON:ON';
+                    mainTitleElement.innerHTML = '公认翻译及行政士事务所 ON:ON';
                 } else if (langCode === 'ja') {
                     mainTitleElement.innerHTML = '公認翻訳および行政書士事務所 ON:ON';
                 } else {
-                    mainTitleElement.innerHTML = 'Certified Public Translation &<br>Administrative Attorneys Office ON:ON';
+                    mainTitleElement.innerHTML = 'Certified Public Translation &amp;<br>Administrative Attorneys Office ON:ON';
                 }
             }
         }
 
         function changeLanguage(langCode) {
-            const baseLang = document.documentElement.getAttribute('lang') || 'zh-CN';
-
-            if (langCode === baseLang) {
-                document.cookie = "googtrans=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;";
-                document.cookie = "googtrans=; expires=Thu, 01 Jan 1970 00:00:00 UTC; domain=" + location.hostname + "; path=/;";
-                location.reload();
-            } else {
-                const select = document.querySelector('.goog-te-combo');
-                if (select) { 
-                    select.value = langCode; 
-                    select.dispatchEvent(new Event('change')); 
-                }
-                updateLanguageState(langCode);
-            }
+            if (langCode === 'ko') { window.location.href = '/contact.html'; return; }
+            if (langCode === 'en') { window.location.href = '/en/inquiry.html'; return; }
+            if (langCode === 'zh-CN') { window.location.href = '/cn/inquiry.html'; return; }
+            if (langCode === 'ja') { window.location.href = '/jp/inquiry.html'; return; }
         }
 
         document.addEventListener("DOMContentLoaded", function() {
-            let currentLang = 'zh-CN';
-            const match = document.cookie.match(/googtrans=\/[^\/]+\/([a-zA-Z-]+)/);
-            if (match) {
-                currentLang = match[1];
-            }
-            updateLanguageState(currentLang);
+            updateLanguageState('zh-CN');
         });
     </script>
-    <script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
     
     <style>
-        .goog-te-banner-frame, iframe.goog-te-banner-frame, .VIpgJd-Z31SFb-M3B12d-sm2Cdf, iframe.skiptranslate { display: none !important; visibility: hidden !important; }
-        body { top: 0px !important; position: static !important; }
-        #google_translate_element { display: none !important; }
-        
         .channel-card font, .channel-card span {
             text-align: center !important;
             display: block !important;
             width: 100% !important;
         }
-
-        [data-lang="ja"] *, [data-lang="zh-CN"] * {
-            word-break: break-all !important;
+        [data-lang="zh-CN"] * {
+            word-break: break-word !important;
             overflow-wrap: break-word !important;
         }
     </style>
+
+    <!-- GEO / SEO ContactPage Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "ContactPage",
+          "inLanguage": "zh-CN",
+          "name": "在线咨询与交通路线 | 公认翻译及行政士事务所 ON:ON",
+          "url": "https://on-admin.com/cn/inquiry.html",
+          "mainEntity": {
+            "@type": "LegalService",
+            "name": "公认翻译及行政士事务所 ON:ON",
+            "founder": { "@type": "Person", "name": "许熅" },
+            "telephone": "+82-10-9658-8864",
+            "faxNumber": "+82-50-4345-8864",
+            "email": "on@on-admin.com",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "首尔特别市江西区空港大路168 麻谷747大厦 813室",
+              "addressLocality": "江西区",
+              "addressRegion": "首尔特别市",
+              "postalCode": "07807",
+              "addressCountry": "KR"
+            }
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            { "@type": "ListItem", "position": 1, "name": "首页", "item": "https://on-admin.com/cn/index.html" },
+            { "@type": "ListItem", "position": 2, "name": "在线咨询与交通路线", "item": "https://on-admin.com/cn/inquiry.html" }
+          ]
+        }
+      ]
+    }
+    </script>
 </head>
-<body class="bg-slate-50 text-slate-800 font-sans antialiased break-keep">
+<body class="bg-slate-50 text-slate-800 font-sans antialiased">
 
-    <div id="google_translate_element"></div>
-
-    <!-- 1. 顶部导航栏 -->
+    <!-- 1. Header Navigation -->
     <header class="bg-white/95 backdrop-blur-md border-b border-slate-200 sticky top-0 z-50">
         <div class="max-w-7xl mx-auto px-6 py-3.5 flex flex-col md:flex-row justify-between items-center gap-3 md:gap-0">
-            <a href="index.html" class="flex items-center gap-3.5 w-full md:w-auto hover:opacity-80 transition cursor-pointer">
-                <img src="/logo.png" alt="ON:ON 事务所标志" class="h-10 w-auto rounded shadow-sm object-contain border border-slate-100">
+            <a href="/cn/index.html" class="flex items-center gap-3.5 w-full md:w-auto hover:opacity-80 transition cursor-pointer">
+                <img src="/logo.png" alt="Office ON:ON Logo" class="h-10 w-auto rounded shadow-sm object-contain border border-slate-100">
                 <div class="flex flex-col">
-                    <span id="dynamic-main-title" class="notranslate text-xs sm:text-sm md:text-base font-bold text-slate-900 leading-tight">公认翻译及行政律师事务所 ON:ON</span>
-                    <span class="notranslate text-[10px] sm:text-[11px] text-slate-500 font-medium tracking-tight mt-1 leading-none block">Certified Public Translation & Administrative Attorneys Office ON:ON</span>
+                    <span id="dynamic-main-title" class="notranslate text-xs sm:text-sm md:text-base font-bold text-slate-900 leading-tight">公认翻译及行政士事务所 ON:ON</span>
+                    <span class="notranslate text-[10px] sm:text-[11px] text-slate-500 font-medium tracking-tight mt-1 leading-none block">Certified Public Translation &amp; Administrative Attorneys Office ON:ON</span>
                 </div>
             </a>
 
             <div class="flex items-center gap-4 w-full md:w-auto justify-between md:justify-end">
-                <nav class="hidden lg:flex gap-8 text-sm font-medium text-slate-600 mr-2">
-                    <a href="about.html" class="hover:text-brand transition py-1">关于我们</a>
-                    <a href="index.html#services" class="hover:text-brand transition py-1">业务领域</a>
-                    <a href="index.html#cases" class="hover:text-brand transition py-1">成功案例</a>
-                    <a href="/cn/inquiry.html" class="font-bold text-brand py-1">在线咨询</a>
+                <nav class="hidden lg:flex gap-6 text-sm font-medium text-slate-600 mr-2">
+                    <a href="/cn/about.html" class="hover:text-brand transition py-1 whitespace-nowrap">事务所介绍</a>
+                    <a href="/cn/index.html#services" class="hover:text-brand transition py-1 whitespace-nowrap">业务领域</a>
+                    <a href="/cn/cases.html" class="hover:text-brand transition py-1 whitespace-nowrap">实务指南与案例</a>
+                    <a href="/cn/faq.html" class="hover:text-brand transition py-1 whitespace-nowrap">常见问题</a>
                 </nav>
 
                 <div class="flex items-center gap-2.5">
+                    <!-- Global Search Button (Ctrl+K) -->
+                    <button onclick="openGlobalSearch()" type="button" title="站内搜索 (Ctrl+K)" class="bg-slate-50 hover:bg-slate-100 text-slate-500 px-3 py-1.5 rounded-lg border border-slate-200 hover:border-brand/50 transition cursor-pointer flex items-center gap-2 text-xs font-medium whitespace-nowrap flex-shrink-0">
+                        <svg class="w-3.5 h-3.5 text-brand flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
+                        <span class="hidden sm:inline pr-1 notranslate">搜索</span>
+                    </button>
+
                     <div class="flex items-center gap-1 bg-slate-100 p-1 rounded-lg text-xs font-semibold flex-shrink-0">
                         <button onclick="changeLanguage('ko')" data-lang="ko" class="lang-btn text-slate-500 hover:text-slate-900 px-2 py-1 transition font-medium">KR</button>
                         <button onclick="changeLanguage('en')" data-lang="en" class="lang-btn text-slate-500 hover:text-slate-900 px-2 py-1 transition font-medium">EN</button>
@@ -153,7 +174,7 @@
                     </div>
                     <a href="#inquiry-form" class="bg-brand text-white text-xs md:text-sm font-bold px-3.5 py-1.5 md:px-4 md:py-1.5 rounded-lg shadow-sm hover:bg-brand-hover transition flex items-center gap-1.5 whitespace-nowrap">
                         <svg class="w-3.5 h-3.5 hidden sm:block" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
-                        <span class="notranslate">立即咨询</span>
+                        <span class="notranslate">在线咨询</span>
                     </a>
                     <button onclick="copyPageLink(this)" type="button" class="bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs md:text-sm font-bold px-2.5 py-1.5 md:px-3.5 rounded-lg border border-slate-200 transition flex items-center gap-1 whitespace-nowrap cursor-pointer">
                         <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.684 13.342C8.886 12.938 9 12.482 9 12c0-.482-.114-.938-.316-1.342m0 2.684a3 3 0 110-2.684m0 2.684l6.632 3.316m-6.632-6l6.632-3.316m0 0a3 3 0 105.367-2.684 3 3 0 00-5.367 2.684zm0 9.316a3 3 0 105.368 2.684 3 3 0 00-5.368-2.684z"></path></svg>
@@ -164,33 +185,32 @@
         </div>
     </header>
 
-    <!-- 2. 页面标题横幅 -->
+    <!-- 2. Subpage Title Banner -->
     <section class="bg-brand py-14 px-6 border-b border-slate-200">
         <div class="max-w-5xl mx-auto text-center">
             <span class="inline-block bg-white/20 text-white text-xs font-bold px-3 py-1 rounded-full mb-3 tracking-widest">CONTACT US</span>
-            <h1 class="text-3xl md:text-4xl font-extrabold text-white mb-3">在线咨询与来访路线</h1>
+            <h1 class="text-3xl md:text-4xl font-extrabold text-white mb-3">在线咨询与交通路线</h1>
             <p class="text-blue-100 text-sm md:text-base font-light">
-                我们提供迅速、严谨的专业沟通渠道，全力保障客户在韩的各项合法权益。
+                我们运营高效、严谨的 1对1 沟通渠道，全力维护委托人的合法权益。
             </p>
         </div>
     </section>
 
-    <!-- 3. 联系方式与办公时间 -->
+    <!-- 3. Contact Info & Business Hours -->
     <section class="pt-16 pb-8 px-6 max-w-5xl mx-auto">
         <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-            <!-- 代表联系方式 -->
             <div class="bg-white p-8 rounded-2xl border border-slate-200 shadow-sm flex flex-col justify-center">
                 <h3 class="text-xl font-bold text-slate-900 mb-6 flex items-center gap-2">
-                    <span class="text-brand">📞</span> 官方联络方式
+                    <span class="text-brand">📞</span> 联系方式
                 </h3>
                 <div class="space-y-4 text-sm md:text-base text-slate-600">
                     <div class="flex items-start gap-3">
-                        <strong class="text-slate-900 w-20">代表电话</strong>
-                        <p class="font-medium text-brand">+82-10-7905-2506</p>
+                        <strong class="text-slate-900 w-20">联系电话</strong>
+                        <p class="font-medium text-brand">+82-10-9658-8864</p>
                     </div>
                     <div class="flex items-start gap-3">
                         <strong class="text-slate-900 w-20">传真号码</strong>
-                        <p>+82-50-4414-2506</p>
+                        <p>+82-50-4345-8864</p>
                     </div>
                     <div class="flex items-start gap-3">
                         <strong class="text-slate-900 w-20">电子邮箱</strong>
@@ -199,10 +219,9 @@
                 </div>
             </div>
 
-            <!-- 咨询及办公时间 -->
             <div class="bg-slate-50 p-8 rounded-2xl border border-slate-200 shadow-inner flex flex-col justify-center">
                 <h3 class="text-xl font-bold text-slate-900 mb-6 flex items-center gap-2">
-                    <span class="text-brand">⏰</span> 咨询及营业时间
+                    <span class="text-brand">⏰</span> 咨询受理时间
                 </h3>
                 <div class="space-y-4 text-sm md:text-base text-slate-600">
                     <div class="flex items-start gap-3">
@@ -210,73 +229,73 @@
                         <p>09:00 - 18:00 <span class="text-xs text-slate-400 ml-1">(午休 12:00 - 13:00)</span></p>
                     </div>
                     <div class="flex items-start gap-3">
-                        <strong class="text-slate-900 w-24">周末及公休</strong>
-                        <p class="text-red-500 font-medium">休息 <span class="text-xs text-slate-400 ml-1">(可提前预约咨询)</span></p>
+                        <strong class="text-slate-900 w-24">周末及公休日</strong>
+                        <p class="text-red-500 font-medium">休息 <span class="text-xs text-slate-400 ml-1">(提前预约可安排面谈)</span></p>
                     </div>
                     <p class="text-xs text-slate-500 mt-4 bg-white p-3 rounded-lg border border-slate-200">
-                        ※ 所有营业时间均以<strong>韩国标准时间 (KST)</strong> 为准。营业时间外如遇紧急涉外法律行政事务，请通过电子邮件或 KakaoTalk 留言，我们将尽快给予处理与回复。
+                        ※ 以上时间均以<strong>韩国标准时间 (KST)</strong> 为准。非工作时间或身处海外时，欢迎随时发送在线咨询邮件或 KakaoTalk 留言，我们将在工作日第一时间回复。
                     </p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- 4. 便捷高效的 1:1 沟通渠道 -->
+    <!-- 4. Direct Communication Channels -->
     <section class="py-6 px-6 max-w-5xl mx-auto">
         <div class="bg-white p-6 md:p-10 rounded-2xl border border-slate-200 shadow-sm">
-            <h3 class="text-xl font-bold text-slate-900 mb-8 text-center border-b border-slate-100 pb-6">便捷高效的 1:1 沟通渠道</h3>
+            <h3 class="text-xl font-bold text-slate-900 mb-8 text-center border-b border-slate-100 pb-6">快捷便利的 1对1 沟通渠道</h3>
             
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 max-w-2xl mx-auto">
                 <a href="#inquiry-form" class="channel-card flex flex-col items-center justify-center p-4 min-h-[130px] bg-slate-50 border border-slate-200 hover:border-brand rounded-xl shadow-sm hover:shadow-md transition group text-center cursor-pointer">
                     <div class="w-11 h-11 bg-white text-brand rounded-full flex items-center justify-center mb-3 group-hover:bg-brand group-hover:text-white transition shadow-sm flex-shrink-0">
                         <svg class="w-5 h-5 fill-none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
                     </div>
-                    <span class="text-xs sm:text-sm font-bold text-slate-700 leading-tight text-center block w-full">在线咨询表单</span>
+                    <span class="text-xs sm:text-sm font-bold text-slate-700 leading-tight text-center block w-full">在线邮件咨询表单</span>
                 </a>
                 
                 <a href="https://pf.kakao.com/_bcHxln?ref=website" target="_blank" onclick="trackContactClick('KakaoTalk')" class="channel-card flex flex-col items-center justify-center p-4 min-h-[130px] bg-slate-50 border border-slate-200 hover:border-[#FEE500] rounded-xl shadow-sm hover:shadow-md transition group text-center">
                     <div class="w-11 h-11 bg-[#FEE500] text-[#371d1e] rounded-full flex items-center justify-center mb-3 group-hover:opacity-90 transition shadow-sm flex-shrink-0">
                         <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12 3c-5.52 0-10 3.58-10 8 0 2.86 1.86 5.37 4.71 6.83l-1.2 4.33c-.09.33.27.59.56.44l5.05-3.32c.29.04.58.06.88.06 5.52 0 10-3.58 10-8s-4.48-8-10-8z"/></svg>
                     </div>
-                    <span class="text-xs sm:text-sm font-bold text-slate-700 leading-tight text-center block w-full">KakaoTalk 在线交流</span>
+                    <span class="text-xs sm:text-sm font-bold text-slate-700 leading-tight text-center block w-full">KakaoTalk 实时咨询</span>
                 </a>
             </div>
         </div>
     </section>
 
-    <!-- 5. 1:1 在线邮件法律咨询表单 -->
+    <!-- 5. 1:1 Email Online Consultation Form -->
     <section class="py-6 px-6 max-w-5xl mx-auto">
         <div id="inquiry-form" class="bg-white p-6 md:p-10 rounded-2xl border border-slate-200 shadow-xl relative overflow-hidden scroll-mt-28">
             <div class="absolute top-0 left-0 w-full h-1.5 bg-brand"></div>
-            <h3 class="text-xl md:text-2xl font-bold text-slate-900 mb-2">1:1 在线邮件法律行政咨询</h3>
-            <p class="text-sm text-slate-500 mb-8">请详细填写您的案情信息与咨询需求，专业行政律师将尽快审查并给予答复。</p>
+            <h3 class="text-xl md:text-2xl font-bold text-slate-900 mb-2">1对1 在线邮件咨询</h3>
+            <p class="text-sm text-slate-500 mb-8">请详细填写您的需求背景，代表行政士将亲自审阅并尽快通过邮件回复。</p>
 
             <form action="https://formsubmit.co/on@on-admin.com" method="POST" class="space-y-5" onsubmit="trackContactClick('Email Form Submit')">
-                <input type="hidden" name="_subject" value="[ON:ON 中文咨询] 收到新的在线法律行政咨询申请">
+                <input type="hidden" name="_subject" value="[ON:ON CN] 新的中文在线咨询申请">
                 <input type="hidden" name="_captcha" value="false">
-                <input type="hidden" name="_next" value="https://on-admin.com/cn/success.html">
+                <input type="hidden" name="_next" value="https://on-admin.com/en/success.html">
                 <input type="hidden" name="_template" value="table">
 
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
                     <div>
                         <label for="name" class="block text-sm font-bold text-slate-700 mb-1.5">姓名或公司名称 <span class="text-red-500">*</span></label>
-                        <input type="text" id="name" name="Name" required class="w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:border-brand focus:ring-1 focus:ring-brand transition text-sm text-slate-800" placeholder="张三 / 某某商事株式会社">
+                        <input type="text" id="name" name="Name" required class="w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:border-brand focus:ring-1 focus:ring-brand transition text-sm text-slate-800" placeholder="张伟 / 韩国某贸易有限公司">
                     </div>
                     
                     <div>
-                        <label for="nationality" class="block text-sm font-bold text-slate-700 mb-1.5">国籍 <span class="text-red-500">*</span></label>
-                        <input type="text" id="nationality" name="Nationality" required class="w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:border-brand focus:ring-1 focus:ring-brand transition text-sm text-slate-800" placeholder="中国 / 美国 / 日本 / 加拿大 等">
+                        <label for="nationality" class="block text-sm font-bold text-slate-700 mb-1.5">国籍 / 所在地区 <span class="text-red-500">*</span></label>
+                        <input type="text" id="nationality" name="Nationality" required class="w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:border-brand focus:ring-1 focus:ring-brand transition text-sm text-slate-800" placeholder="中国 / 中国香港 / 新加坡 / 韩国等">
                     </div>
                 </div>
 
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
                     <div>
-                        <label for="phone" class="block text-sm font-bold text-slate-700 mb-1.5">联系电话 (手机) <span class="text-red-500">*</span></label>
-                        <input type="tel" id="phone" name="Phone" required class="w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:border-brand focus:ring-1 focus:ring-brand transition text-sm text-slate-800" placeholder="+82 10-0000-0000 / +86 ...">
+                        <label for="phone" class="block text-sm font-bold text-slate-700 mb-1.5">联系电话（手机/微信号） <span class="text-red-500">*</span></label>
+                        <input type="tel" id="phone" name="Phone" required class="w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:border-brand focus:ring-1 focus:ring-brand transition text-sm text-slate-800" placeholder="+86 138-0000-0000 或 +82 10-0000-0000">
                     </div>
                     
                     <div>
-                        <label for="email" class="block text-sm font-bold text-slate-700 mb-1.5">回复接收邮箱 <span class="text-red-500">*</span></label>
+                        <label for="email" class="block text-sm font-bold text-slate-700 mb-1.5">接收回复的电子邮箱 <span class="text-red-500">*</span></label>
                         <input type="email" id="email" name="Email" required class="w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:border-brand focus:ring-1 focus:ring-brand transition text-sm text-slate-800" placeholder="example@email.com">
                     </div>
                 </div>
@@ -285,36 +304,36 @@
                     <label for="category" class="block text-sm font-bold text-slate-700 mb-1.5">咨询业务领域 <span class="text-red-500">*</span></label>
                     <select id="category" name="Counseling Field" required class="w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:border-brand focus:ring-1 focus:ring-brand transition text-sm text-slate-800 cursor-pointer">
                         <option value="" disabled selected>请选择您需要咨询的业务领域</option>
-                        <option value="外商投资与法人设立">01. 外商投资与法人设立 (Business Setup & FDI)</option>
-                        <option value="签证、移民与国籍业务">02. 签证、移民与国籍业务 (Visa & Nationality)</option>
-                        <option value="企业行政许可与认证">03. 企业行政许可与认证 (Corporate Permits & Licenses)</option>
-                        <option value="公认翻译与海牙认证">04. 公认翻译与海牙认证 (Translation & Apostille)</option>
-                        <option value="其他综合行政法律咨询">05. 其他综合行政法律咨询 (Other General Administrative Consultation)</option>
+                        <option value="Business Setup & FDI">01. 外商投资(FDI)与韩国公司设立</option>
+                        <option value="Visa & Nationality">02. 签证·出入境·韩国国籍事务</option>
+                        <option value="Corporate Permits & Licenses">03. 企业许可与营业执照审批</option>
+                        <option value="Translation & Apostille">04. 公认翻译确认与海牙认证/领事双认证</option>
+                        <option value="Other">05. 其他一般行政法律咨询</option>
                     </select>
                 </div>
 
                 <div>
                     <label for="title_user" class="block text-sm font-bold text-slate-700 mb-1.5">咨询主题 <span class="text-red-500">*</span></label>
-                    <input type="text" id="title_user" name="Title" required class="w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:border-brand focus:ring-1 focus:ring-brand transition text-sm text-slate-800" placeholder="请简要概括您需要咨询的核心事由">
+                    <input type="text" id="title_user" name="Title" required class="w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:border-brand focus:ring-1 focus:ring-brand transition text-sm text-slate-800" placeholder="请简述您要咨询的核心问题（例如：韩国设立综合旅行社及D-8签证）">
                 </div>
 
                 <div>
-                    <label for="message" class="block text-sm font-bold text-slate-700 mb-1.5">咨询详细内容 <span class="text-red-500">*</span></label>
-                    <textarea id="message" name="Details" rows="6" required class="w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:border-brand focus:ring-1 focus:ring-brand transition text-sm text-slate-800 resize-none" placeholder="为提供更精准高效的法律评估与建议，请尽可能详述您的具体背景、当前签证状态或在韩投资计划等关键信息。"></textarea>
+                    <label for="message" class="block text-sm font-bold text-slate-700 mb-1.5">详细咨询内容 <span class="text-red-500">*</span></label>
+                    <textarea id="message" name="Details" rows="6" required class="w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:border-brand focus:ring-1 focus:ring-brand transition text-sm text-slate-800 resize-none" placeholder="为了给您提供更精准的法律解答，请尽可能详细地描述您的当前签证状态、投资预算、目标时间或文件提交目的国。"></textarea>
                 </div>
 
                 <div class="bg-slate-50 p-4 rounded-lg border border-slate-200">
                     <label class="flex items-start gap-3 cursor-pointer">
                         <input type="checkbox" required class="mt-1 w-4 h-4 text-brand bg-white border-slate-300 rounded focus:ring-brand focus:ring-2">
                         <span class="text-xs text-slate-600 leading-relaxed">
-                            <strong>[必选] 同意个人信息收集与使用</strong><br>
-                            上述填写的各项信息仅用于案件评估与咨询回复，受大韩民国《个人信息保护法》严格保护，绝不对外泄露或作其他用途。
+                            <strong>[必填] 同意收集及使用个人信息</strong><br>
+                            上述填写的信息仅用于提供 1对1 行政法律咨询回复，并将依据韩国《个人信息保护法》及《行政士法》严格保密处理。
                         </span>
                     </label>
                 </div>
 
                 <div class="pt-2 text-center md:text-right">
-                    <button type="submit" onclick="alert('您的咨询邮件已成功发送给负责行政律师。我们将尽快通过邮箱给您答复。');" class="w-full md:w-auto bg-brand text-white font-bold text-base px-10 py-3.5 rounded-lg shadow-md hover:bg-brand-hover hover:shadow-lg transition">
+                    <button type="submit" onclick="alert('您的咨询已成功发送，代表行政士将尽快审阅并通过邮件回复您。');" class="w-full md:w-auto bg-brand text-white font-bold text-base px-10 py-3.5 rounded-lg shadow-md hover:bg-brand-hover hover:shadow-lg transition cursor-pointer">
                         发送咨询邮件
                     </button>
                 </div>
@@ -322,56 +341,52 @@
         </div>
     </section>
 
-    <!-- 7. 地理位置与来访指南 -->
+    <!-- 7. Location & Directions -->
     <section class="py-16 px-6 max-w-5xl mx-auto border-t border-slate-200">
         <div class="text-center mb-10">
-            <span class="text-brand font-bold text-xs tracking-widest uppercase bg-brand-light px-3 py-1 rounded-full">Location & Parking</span>
-            <h2 class="text-2xl md:text-3xl font-bold text-slate-900 mt-3">地理位置与路线指引</h2>
+            <span class="text-brand font-bold text-xs tracking-widest uppercase bg-brand-light px-3 py-1 rounded-full">Location &amp; Parking</span>
+            <h2 class="text-2xl md:text-3xl font-bold text-slate-900 mt-3">事务所位置与交通指南</h2>
         </div>
 
         <div class="space-y-8">
-            <!-- 谷歌地图 -->
             <div class="w-full h-96 bg-slate-100 rounded-2xl border border-slate-200 overflow-hidden relative shadow-inner">
                 <iframe src="https://maps.google.com/maps?q=37.5592736391913,126.826136981493&hl=zh-CN&z=17&output=embed" class="w-full h-full border-0" allowfullscreen="" loading="lazy"></iframe>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-                <!-- 事务所地址 -->
                 <div class="bg-white p-6 rounded-xl border border-slate-200 shadow-sm text-center md:text-left">
                     <div class="w-10 h-10 bg-brand-light text-brand rounded-full flex items-center justify-center font-bold mb-4 mx-auto md:mx-0 text-lg">📍</div>
                     <h4 class="font-bold text-slate-900 mb-2 text-base">事务所地址</h4>
                     <p class="text-slate-600 text-sm leading-relaxed">
-                        韩国首尔特别市江西区空港大路168，麻谷747大厦813室<br>
-                        <span class="text-xs text-slate-400">邮编: 07807</span>
+                        大韩民国首尔特别市江西区空港大路168 麻谷747大厦 813室<br>
+                        <span class="text-xs text-slate-400">邮编: 07807 (서울 강서구 공항대로 168 마곡747타워 813호)</span>
                     </p>
                 </div>
-                <!-- 地铁路线 -->
                 <div class="bg-white p-6 rounded-xl border border-slate-200 shadow-sm text-center md:text-left">
                     <div class="w-10 h-10 bg-brand-light text-brand rounded-full flex items-center justify-center font-bold mb-4 mx-auto md:mx-0 text-lg">🚇</div>
-                    <h4 class="font-bold text-slate-900 mb-2 text-base">地铁线路</h4>
+                    <h4 class="font-bold text-slate-900 mb-2 text-base">地铁交通</h4>
                     <p class="text-slate-600 text-sm leading-relaxed">
-                        <strong>首尔地铁5号线 麻谷站 6号出口</strong><br>
-                        <span class="text-xs text-slate-400">6号出口正前方步行1分钟即达</span>
+                        <strong>首尔地铁 5 号线 麻谷站 (마곡역) 6 号出口</strong><br>
+                        <span class="text-xs text-slate-400">出站即达，步行 1 分钟（紧邻金浦国际机场）</span>
                     </p>
                 </div>
-                <!-- 停车指引 -->
                 <div class="bg-white p-6 rounded-xl border border-slate-200 shadow-sm text-center md:text-left">
                     <div class="w-10 h-10 bg-brand-light text-brand rounded-full flex items-center justify-center font-bold mb-4 mx-auto md:mx-0 text-lg">🅿️</div>
-                    <h4 class="font-bold text-slate-900 mb-2 text-base">停车指引</h4>
+                    <h4 class="font-bold text-slate-900 mb-2 text-base">停车指南</h4>
                     <p class="text-slate-600 text-sm leading-relaxed">
-                        <strong>麻谷747大厦</strong> 地下停车场配有充足车位。<br>
-                        <span class="text-xs text-slate-400">为来访客户提供免费停车登记支持</span>
+                        <strong>麻谷747大厦 (Magok 747 Tower)</strong> 地下停车场<br>
+                        <span class="text-xs text-slate-400">预约到访客户享免费停车登记优惠</span>
                     </p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- 8. ON:ON 官方自媒体频道 3种 -->
+    <!-- 8. Media Channels -->
     <section class="py-12 px-6 max-w-5xl mx-auto">
         <div class="bg-slate-50 p-6 md:p-10 rounded-2xl border border-slate-200 shadow-inner">
-            <h3 class="text-lg md:text-xl font-bold text-slate-900 mb-2 text-center">ON:ON 官方自媒体频道</h3>
-            <p class="text-xs md:text-sm text-slate-500 text-center mb-8">随时掌握最新在韩行政政策、签证动态与事务所纪实。</p>
+            <h3 class="text-lg md:text-xl font-bold text-slate-900 mb-2 text-center">ON:ON 官方媒体频道</h3>
+            <p class="text-xs md:text-sm text-slate-500 text-center mb-8">关注我们的最新韩国政策动态与事务所实务分享。</p>
 
             <div class="grid grid-cols-1 md:grid-cols-3 gap-4 max-w-3xl mx-auto">
                 <a href="https://www.youtube.com/@heo.on2506/shorts" target="_blank" class="channel-card flex flex-col items-center justify-center p-4 min-h-[130px] bg-white border border-slate-200 hover:border-[#FF0000] rounded-xl shadow-sm hover:shadow-md transition group text-center">
@@ -398,40 +413,42 @@
         </div>
     </section>
 
-    <!-- 9. 页脚 (Footer) -->
+    <!-- 9. Footer -->
     <footer id="contact-footer" class="bg-brand-footer text-slate-600 py-12 px-6 border-t border-slate-200">
         <div class="max-w-7xl mx-auto">
             <div class="mb-8">
-                <a href="index.html" class="inline-block hover:opacity-80 transition">
-                    <h2 class="text-xl font-bold text-slate-900 mb-4">公认翻译及行政律师事务所 ON:ON</h2>
+                <a href="/cn/index.html" class="inline-block hover:opacity-80 transition">
+                    <h2 class="text-xl font-bold text-slate-900 mb-4">公认翻译及行政士事务所 ON:ON</h2>
                 </a>
                 <div class="flex flex-wrap items-center gap-x-6 gap-y-2 text-sm text-slate-600">
-                    <p>代表行政律师 : 许温 (Heo On)</p>
+                    <p>代表行政士 : 许熅</p>
                     <span class="hidden md:inline text-slate-300">|</span>
                     <p>营业执照号 : 889-22-02024</p>
                     <span class="hidden md:inline text-slate-300">|</span>
-                    <p>事务所地址 : 韩国首尔特别市江西区空港大路168，麻谷747大厦813室</p>
+                    <p>地址 : 大韩民国首尔特别市江西区空港大路168 麻谷747大厦 813室 [邮编 07807]</p>
                 </div>
                 <div class="flex flex-wrap items-center gap-x-6 gap-y-2 text-sm text-slate-600 mt-2">
                     <p>电子邮箱 : on@on-admin.com</p>
                     <span class="hidden md:inline text-slate-300">|</span>
-                    <p>代表电话 : +82-10-7905-2506</p>
+                    <p>联系电话 : +82-10-9658-8864</p>
                     <span class="hidden md:inline text-slate-300">|</span>
-                    <p>传真号码 : +82-50-4414-2506</p>
+                    <p>传真号码 : +82-50-4345-8864</p>
                 </div>
             </div>
 
             <div class="flex flex-col md:flex-row justify-between items-center text-xs text-slate-400 border-t border-slate-200 pt-6">
-                <p class="notranslate">&copy; 2026 公认翻译及行政律师事务所 ON:ON. 版权所有.</p>
+                <p class="notranslate">&copy; 2026 Certified Public Translation &amp; Administrative Attorneys Office ON:ON. All rights reserved.</p>
                 <div class="flex gap-4 mt-4 md:mt-0">
-                    <a href="/privacy.html" class="hover:text-slate-600">个人信息处理方针</a>
+                    <a href="/cn/cases.html" class="hover:text-slate-600">实务指南与案例</a>
+                    <a href="/cn/faq.html" class="hover:text-slate-600">常见问题</a>
+                    <a href="/privacy.html" class="hover:text-slate-600">隐私政策</a>
                     <a href="/terms.html" class="hover:text-slate-600">使用条款</a>
                 </div>
             </div>
         </div>
     </footer>
 
-    <!-- 页面分享链接复制脚本 -->
+    <!-- Share Script -->
     <script>
       function copyPageLink(btn) {
         const url = window.location.href;
@@ -454,46 +471,31 @@
       }
     </script>
 
-    <!-- ChannelIO (채널톡) 연동 스크립트 -->
+    <!-- ChannelIO Script -->
     <script>
       (function() {
         var w = window;
-        if (w.ChannelIO) {
-          return w.console.error("ChannelIO script included twice.");
-        }
-        var ch = function() {
-          ch.c(arguments);
-        };
-        ch.q = [];
-        ch.c = function(args) {
-          ch.q.push(args);
-        };
+        if (w.ChannelIO) return;
+        var ch = function() { ch.c(arguments); };
+        ch.q = []; ch.c = function(args) { ch.q.push(args); };
         w.ChannelIO = ch;
         function l() {
-          if (w.ChannelIOInitialized) {
-            return;
-          }
+          if (w.ChannelIOInitialized) return;
           w.ChannelIOInitialized = true;
           var s = document.createElement("script");
-          s.type = "text/javascript";
-          s.async = true;
+          s.type = "text/javascript"; s.async = true;
           s.src = "https://cdn.channel.io/plugin/ch-plugin-web.js";
           var x = document.getElementsByTagName("script")[0];
-          if (x.parentNode) {
-            x.parentNode.insertBefore(s, x);
-          }
+          if (x.parentNode) x.parentNode.insertBefore(s, x);
         }
-        if (document.readyState === "complete") {
-          l();
-        } else {
-          w.addEventListener("DOMContentLoaded", l);
-          w.addEventListener("load", l);
-        }
+        if (document.readyState === "complete") l();
+        else { w.addEventListener("DOMContentLoaded", l); w.addEventListener("load", l); }
       })();
 
       ChannelIO('boot', {
         "pluginKey": "f436e58a-598d-460b-860c-8c4f997b8b6e"
       });
     </script>
+    <script src="/search-modal.js"></script>
 </body>
 </html>

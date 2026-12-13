@@ -693,5 +693,83 @@
       });
     </script>
     <script src="/search-modal.js"></script>
+    <!-- 中文博客联动 JS (Service 4: 最新3篇 · 5行摘要框) -->
+    <script>
+    function loadServiceCases(data) {
+        const container = document.getElementById("service-cases-container");
+        if (!container) return;
+        try {
+            if (!data || !data.feed || !data.feed.entry || data.feed.entry.length === 0) {
+                container.innerHTML = `<div class="col-span-full text-center py-10 text-slate-500 font-medium">暂无相关案例文章。</div>`;
+                return;
+            }
+            const entries = data.feed.entry;
+            const keywords = ['service 4', 'certified translation', 'apostille', 'translation', 'notary', 'consular', 'certificate', 'death', '公认翻译', '翻译确认', '海牙认证', '领事认证', '双认证', '除籍'];
+            const matched = [];
+
+            entries.forEach(entry => {
+                if (matched.length >= 3) return;
+                const entryLabels = entry.category ? entry.category.map(c => c.term ? c.term.toLowerCase() : "") : [];
+                const titleText = entry.title ? entry.title.$t.toLowerCase() : "";
+                const isExcluded = entryLabels.some(l => l.includes('service 1') || l.includes('service 2') || l.includes('service 3'));
+                const isMatch = !isExcluded && (
+                    entryLabels.some(label => keywords.some(kw => label.includes(kw))) ||
+                    keywords.some(kw => titleText.includes(kw))
+                );
+                if (isMatch) matched.push(entry);
+            });
+
+            if (matched.length > 0) {
+                container.innerHTML = "";
+                matched.forEach(entry => {
+                    const title = entry.title ? entry.title.$t : "无标题";
+                    let link = "";
+                    if (entry.link) {
+                        for (let i = 0; i < entry.link.length; i++) {
+                            if (entry.link[i].rel === "alternate") { link = entry.link[i].href; break; }
+                        }
+                    }
+                    let content = entry.summary ? entry.summary.$t : (entry.content ? entry.content.$t : "");
+                    let snippet = content.replace(/(<([^>]+)>)/ig, "");
+                    let labelsHTML = "";
+                    if (entry.category) {
+                        entry.category.slice(0, 2).forEach(c => {
+                            if (c.term) labelsHTML += `<span class="bg-brand-light text-brand text-xs font-bold px-3 py-1 rounded-md mr-1">${c.term}</span>`;
+                        });
+                    }
+                    container.insertAdjacentHTML('beforeend', `
+                    <article class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm hover:shadow-md transition flex flex-col justify-between h-full">
+                        <div>
+                            <div class="flex flex-wrap items-center gap-1 mb-3">${labelsHTML}</div>
+                            <h4 class="text-base md:text-lg font-bold text-slate-900 mb-3 leading-snug">${title}</h4>
+                            <div class="bg-slate-50/80 p-4 rounded-xl border border-slate-100 mb-4">
+                                <p class="text-slate-600 text-xs md:text-sm leading-relaxed font-normal line-clamp-5">${snippet}</p>
+                            </div>
+                        </div>
+                        <div class="flex justify-end mt-auto pt-2 border-t border-slate-100">
+                            <a href="${link}" target="_blank" class="inline-flex items-center gap-1.5 text-xs md:text-sm font-bold text-brand hover:underline">
+                                <span>阅读全文</span>
+                                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                            </a>
+                        </div>
+                    </article>`);
+                });
+            } else {
+                container.innerHTML = `<div class="col-span-full text-center py-10 text-slate-500 font-medium">暂无相关案例文章。</div>`;
+            }
+        } catch (error) {
+            container.innerHTML = `<div class="col-span-full text-center py-10 text-slate-500 font-medium">无法加载案例文章。</div>`;
+        }
+    }
+    document.addEventListener("DOMContentLoaded", function() {
+        const script = document.createElement('script');
+        script.src = 'https://on-admin-cn.blogspot.com/feeds/posts/default?alt=json-in-script&callback=loadServiceCases&max-results=50';
+        script.onerror = function() {
+            const container = document.getElementById("service-cases-container");
+            if (container) container.innerHTML = `<div class="col-span-full text-center py-10 text-slate-500 font-medium">无法加载案例文章。</div>`;
+        };
+        document.body.appendChild(script);
+    });
+    </script>
 </body>
 </html>

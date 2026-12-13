@@ -1,5 +1,5 @@
 // =========================================================================
-// 행정사사무소 온:ON 다국어 전역 통합 검색 모달 (KO / EN 자동 감지 + cases-data 연동)
+// 행정사사무소 온:ON 다국어 전역 통합 검색 모달 (KO / EN / CN 자동 감지 + cases-data 연동)
 // =========================================================================
 (function () {
   function detectSiteLang() {
@@ -43,6 +43,22 @@
     { category: "FAQ", title: "Q. Is a Certificate of Translation accepted by IRCC and USCIS without lawyer notarization?", desc: "Yes, statutory Certificates of Translation issued under Article 20 of Korea's Licensed Administrative Agent Act are directly accepted.", url: "/en/faq.html", keywords: "IRCC USCIS certificate of translation notarization" }
   ];
 
+  // 중국어(简体中文) 기본 검색 인덱스
+  const BASE_SEARCH_INDEX_CN = [
+    { category: "业务领域 01", title: "韩国公司设立与外商投资(FDI) · D-7 / D-8 / D-9 投资签证", desc: "外商直接投资(FDI)事前申报、韩国法人设立登记、外资企业登记证及D-8企业投资签证一站式代理。", url: "/cn/service1.html", keywords: "外商投资 FDI 韩国公司设立 法人登记 D-8 D-7 D-9 KOTRA 1亿韩元" },
+    { category: "业务领域 02", title: "签证·出入境·国籍事务 · F-1-D数字游民、E-7、F-5永驻、双重国籍", desc: "F-1-D数字游民签证、E-7专业工作签证、F-5韩国永久居留权及65岁以上海外同胞国籍恢复与双重国籍。", url: "/cn/service2.html", keywords: "签证 出入境 F-1-D 数字游民 E-7 F-5 永驻权 双重国籍 国籍恢复" },
+    { category: "业务领域 03", title: "企业许可与营业执照 · 综合旅行社、工厂登记、HACCP与医疗器械许可", desc: "韩国综合旅行社营业执照、500㎡以下小规模工厂登记证、进口食品泡菜HACCP、食药处医疗器械进口许可及KC认证。", url: "/cn/service3.html", keywords: "旅行社营业执照 工厂登记 HACCP 医疗器械 MFDS NIDS 风险企业 KOITA KC认证" },
+    { category: "业务领域 04", title: "公认翻译确认与海牙认证 · IRCC、USCIS、韩国外交部/法务部海牙认证及使领馆双认证", desc: "韩国《行政士法》第20条法定《翻译确认证明书》、公证嘱托、韩国海牙认证(Apostille)及驻韩使领馆领事双认证。", url: "/cn/service4.html", keywords: "公认翻译 翻译确认证明书 海牙认证 Apostille 领事双认证 家族关系证明书 除籍誊本" },
+    { category: "事务所介绍", title: "事务所介绍与代表行政士许熅资质", desc: "韩国法务部正式登记出入境民愿代办机构，国家公认一般行政士及外语翻译行政士，位于首尔麻谷核心商务区。", url: "/cn/about.html", keywords: "许熅 代表行政士 事务所介绍 麻谷 江西区" },
+    { category: "在线咨询 · 交通", title: "1对1在线咨询与事务所交通路线（地铁5号线麻谷站6号出口）", desc: "在线邮件咨询表单、KakaoTalk实时咨询、首尔特别市江西区空港大路168 麻谷747大厦 813室。", url: "/cn/inquiry.html", keywords: "在线咨询 联系电话 地址 交通路线 麻谷站 747大厦" },
+
+    { category: "常见问题", title: "Q. 设立韩国外商投资公司，应该先注册法人还是先向韩国汇入1亿韩元资本金？", desc: "两者都不是第一步——先向指定外汇银行或KOTRA提交外商投资(FDI)事前申报才是法定第一步。", url: "/cn/faq.html", keywords: "FDI顺序 股本金汇款 1亿韩元 法人设立" },
+    { category: "常见问题", title: "Q. 没有1亿韩元初始外资，也可以在韩国创办科技公司并申请创业签证吗？", desc: "可先申请D-10-2技术创业准备签证参与OASIS教育并申请专利，累计60分以上转换为D-8-4技术创业签证。", url: "/cn/faq.html", keywords: "D-8-4 D-10-2 技术创业签证 OASIS积分" },
+    { category: "常见问题", title: "Q. 韩国数字游民签证 (F-1-D) 的年收入要求是多少？", desc: "首都圈要求人均GNI的1.5倍~2.0倍，非首都圈及人口减少地区放宽至1.0倍~1.5倍GNI。", url: "/cn/faq.html", keywords: "F-1-D 数字游民 收入标准 GNI" },
+    { category: "常见问题", title: "Q. 年满65周岁以上的海外同胞恢复韩国国籍时，可以保留双重国籍吗？", desc: "可以。取得F-4居所证并获批国籍恢复后1年内签署《不行使外国国籍誓约书》即可合法保留双重国籍。", url: "/cn/faq.html", keywords: "双重国籍 65岁以上 国籍恢复 不行使外国国籍誓约书" },
+    { category: "常见问题", title: "Q. 韩国公认翻译行政士出具的《翻译确认证明书》是否无需公证即可获IRCC与USCIS认可？", desc: "是的，依据韩国《行政士法》第20条签发的法定《翻译确认证明书》可直接获加拿大IRCC及美国USCIS认可。", url: "/cn/faq.html", keywords: "IRCC USCIS 翻译确认证明书 公证" }
+  ];
+
   function ensureCasesDataLoaded(lang, callback) {
     if (lang === "en") {
       if (window.ON_CASES_DATA_EN) {
@@ -51,6 +67,16 @@
       }
       const script = document.createElement("script");
       script.src = "/en/cases-data.js";
+      script.onload = callback;
+      script.onerror = callback;
+      document.head.appendChild(script);
+    } else if (lang === "cn") {
+      if (window.ON_CASES_DATA_CN) {
+        callback();
+        return;
+      }
+      const script = document.createElement("script");
+      script.src = "/cn/cases-data.js";
       script.onload = callback;
       script.onerror = callback;
       document.head.appendChild(script);
@@ -79,6 +105,17 @@
       return [...dynamicCasesEn, ...BASE_SEARCH_INDEX_EN];
     }
 
+    if (lang === "cn") {
+      const dynamicCasesCn = (window.ON_CASES_DATA_CN || []).map(item => ({
+        category: "实务指南 · 案例",
+        title: item.title,
+        desc: item.summary,
+        url: item.url,
+        keywords: (item.categoryLabel || "") + " " + (item.keywords || "")
+      }));
+      return [...dynamicCasesCn, ...BASE_SEARCH_INDEX_CN];
+    }
+
     const dynamicCasesKo = (window.ON_CASES_DATA || []).map(item => ({
       category: "실무 칼럼 · 사례",
       title: item.title,
@@ -93,9 +130,12 @@
     const existing = document.getElementById("global-search-modal");
     if (existing) existing.remove();
 
-    const placeholder = lang === "en"
-      ? "Search guides & services (e.g. FDI, D-8 Visa, F-1-D, Apostille, HACCP, Factory...)"
-      : "검색어를 입력하세요 (예: 외투법인, D-8 비자, 군인징계, 아포스티유, 의료기기...)";
+    let placeholder = "검색어를 입력하세요 (예: 외투법인, D-8 비자, 군인징계, 아포스티유, 의료기기...)";
+    if (lang === "en") {
+      placeholder = "Search guides & services (e.g. FDI, D-8 Visa, F-1-D, Apostille, HACCP, Factory...)";
+    } else if (lang === "cn") {
+      placeholder = "请输入搜索关键词（例如：外商投资、D-8签证、旅行社、海牙认证、HACCP、工厂登记...）";
+    }
 
     const modalHtml = `
       <div id="global-search-modal" class="fixed inset-0 z-[9999] hidden bg-slate-900/60 backdrop-blur-sm flex items-start justify-center pt-16 sm:pt-24 px-4" onclick="if(event.target===this) closeGlobalSearch()">
@@ -136,23 +176,35 @@
         );
 
     if (matches.length === 0) {
-      container.innerHTML = lang === "en"
-        ? `
+      if (lang === "en") {
+        container.innerHTML = `
           <div class="py-10 text-center text-sm text-slate-500">
             No matching results found.<br>
             <a href="/en/inquiry.html#inquiry-form" class="inline-block mt-3 text-brand font-bold hover:underline">Ask our attorneys directly via 1:1 Online Inquiry &rarr;</a>
           </div>
-        `
-        : `
+        `;
+      } else if (lang === "cn") {
+        container.innerHTML = `
+          <div class="py-10 text-center text-sm text-slate-500">
+            未找到匹配的搜索结果。<br>
+            <a href="/cn/inquiry.html#inquiry-form" class="inline-block mt-3 text-brand font-bold hover:underline">通过 1对1 在线咨询直接向行政士提问 &rarr;</a>
+          </div>
+        `;
+      } else {
+        container.innerHTML = `
           <div class="py-10 text-center text-sm text-slate-500">
             일치하는 검색 결과가 없습니다.<br>
             <a href="/contact.html#inquiry-form" class="inline-block mt-3 text-brand font-bold hover:underline">1:1 상담 문의로 직접 질문하기 &rarr;</a>
           </div>
         `;
+      }
       return;
     }
 
-    const goLabel = lang === "en" ? "Open &rarr;" : "이동 &rarr;";
+    let goLabel = "이동 &rarr;";
+    if (lang === "en") goLabel = "Open &rarr;";
+    else if (lang === "cn") goLabel = "查看 &rarr;";
+
     container.innerHTML = matches.map(item => `
       <a href="${item.url}" class="block p-3.5 rounded-xl hover:bg-slate-50 transition group">
         <div class="flex items-center justify-between gap-2 mb-1">

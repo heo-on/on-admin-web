@@ -1,16 +1,43 @@
 <!DOCTYPE html>
-<html lang="en" data-lang="en">
+<html lang="ja" data-lang="ja" class="scroll-smooth scroll-pt-24 md:scroll-pt-28">
 <head>
+    <!-- Google Analytics (GA4) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XSDTEEZRW3"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-XSDTEEZRW3');
+
+      function trackContactClick(channelName) {
+        gtag('event', 'click_contact', {
+          'channel_type': channelName
+        });
+      }
+    </script>
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="robots" content="noindex, nofollow">
-    <title>Inquiry Submitted | Certified Public Translation & Administrative Attorneys Office ON:ON</title>
+    <meta name="robots" content="index, follow">
+    <title>公認翻訳および行政書士事務所 ON:ON | 韓国外資法人設立(FDI)・ビザ・許認可・公認翻訳とアポスティーユ</title>
+    <meta name="description" content="ソウル麻谷の韓国法務部正式登録行政書士事務所。韓国外国人直接投資(FDI)法人設立、D-8/E-7/F-1-D/F-5ビザ、65歳以上韓国国籍回復、工場・HACCP・医療機器許認可、法定公認翻訳確認およびアポスティーユをワンストップで代行。">
+    <link rel="canonical" href="https://on-admin.com/jp/index.html">
+    <link rel="alternate" hreflang="ko" href="https://on-admin.com/index.html">
+    <link rel="alternate" hreflang="en" href="https://on-admin.com/en/index.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://on-admin.com/cn/index.html">
+    <link rel="alternate" hreflang="ja" href="https://on-admin.com/jp/index.html">
+    <link rel="alternate" hreflang="x-default" href="https://on-admin.com/en/index.html">
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Office ON:ON | Inquiry Submitted">
-    <meta property="og:description" content="Giving our 'ON' (all) for your successful global business. Your consultation inquiry has been safely received.">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="og:title" content="公認翻訳および行政書士事務所 ON:ON | 韓国外資設立・ビザ・許認可・公認翻訳">
+    <meta property="og:description" content="お客様の成功のために「ON（すべて）」を尽くします。韓国外資法人設立、D-8投資ビザ、企業許認可および公認翻訳確認・アポスティーユのワンストップ法定代理。">
     <meta property="og:image" content="https://on-admin.com/og-image.png">
-    <meta property="og:url" content="https://on-admin.com/en/success.html">
+    <meta property="og:url" content="https://on-admin.com/jp/index.html">
+    
+    <!-- Favicon -->
     <link rel="icon" type="image/png" href="/logo.png">
+
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
@@ -29,70 +56,485 @@
             }
         }
     </script>
-</head>
-<body class="bg-slate-50 text-slate-800 font-sans antialiased flex flex-col min-h-screen">
+    
+    <!-- Language Synchronization Script -->
+    <script type="text/javascript">
+        function updateLanguageState(langCode) {
+            document.documentElement.setAttribute('data-lang', langCode);
+            
+            const buttons = document.querySelectorAll('.lang-btn');
+            buttons.forEach(btn => {
+                if (btn.getAttribute('data-lang') === langCode) {
+                    btn.className = 'lang-btn bg-white text-slate-900 px-2.5 py-1 rounded shadow-sm transition font-bold';
+                } else {
+                    btn.className = 'lang-btn text-slate-500 hover:text-slate-900 px-2 py-1 transition font-medium';
+                }
+            });
 
+            const mainTitleElement = document.getElementById('dynamic-main-title');
+            if (mainTitleElement) {
+                if (langCode === 'ko') {
+                    mainTitleElement.innerHTML = '공인번역&amp;일반 행정사사무소 온:ON';
+                } else if (langCode === 'zh-CN') {
+                    mainTitleElement.innerHTML = '公认翻译及行政士事务所 ON:ON';
+                } else if (langCode === 'ja') {
+                    mainTitleElement.innerHTML = '公認翻訳および行政書士事務所 ON:ON';
+                } else {
+                    mainTitleElement.innerHTML = 'Certified Public Translation &amp;<br>Administrative Attorneys Office ON:ON';
+                }
+            }
+        }
+
+        function changeLanguage(langCode) {
+            if (langCode === 'ko') { window.location.href = '/index.html'; return; }
+            if (langCode === 'en') { window.location.href = '/en/index.html'; return; }
+            if (langCode === 'zh-CN') { window.location.href = '/cn/index.html'; return; }
+            if (langCode === 'ja') { window.location.href = '/jp/index.html'; return; }
+        }
+
+        document.addEventListener("DOMContentLoaded", function() {
+            updateLanguageState('ja');
+        });
+    </script>
+    
+    <style>
+        .channel-card font, .channel-card span {
+            text-align: center !important;
+            display: block !important;
+            width: 100% !important;
+        }
+
+        [data-lang="ja"] * {
+            word-break: break-word !important;
+            overflow-wrap: break-word !important;
+        }
+    </style>
+
+    <!-- AEO / GEO Structured Data (Japanese) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LegalService",
+      "inLanguage": "ja",
+      "name": "公認翻訳および行政書士事務所 ON:ON",
+      "alternateName": "Office ON:ON",
+      "url": "https://on-admin.com/jp/index.html",
+      "logo": "https://on-admin.com/logo.png",
+      "image": "https://on-admin.com/og-image.png",
+      "description": "ソウル麻谷の韓国法務部正式登録行政書士事務所。韓国外資法人設立(FDI)、D-8/E-7/F-1-Dビザ、永住権・韓国国籍回復、工場・HACCP・医療機器許認可、法定公認翻訳確認および韓国外交部アポスティーユを専門としています。",
+      "telephone": "+82-10-9658-8864",
+      "faxNumber": "+82-50-4345-8864",
+      "email": "on@on-admin.com",
+      "founder": {
+        "@type": "Person",
+        "name": "許 熅",
+        "alternateName": "Heo On",
+        "jobTitle": "代表行政書士・国家公認外国語翻訳行政書士"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "ソウル特別市江西区空港大路168 麻谷747タワー 813号",
+        "addressLocality": "江西区",
+        "addressRegion": "ソウル特別市",
+        "postalCode": "07807",
+        "addressCountry": "KR"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 37.5592736,
+        "longitude": 126.8261370
+      },
+      "areaServed": ["KR", "JP", "US", "CA", "GB", "AU", "SG", "CN"],
+      "availableLanguage": ["Japanese", "Korean", "English", "Chinese"]
+    }
+    </script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased">
+
+    <!-- 1. Header Navigation -->
     <header class="bg-white/95 backdrop-blur-md border-b border-slate-200 sticky top-0 z-50">
-        <div class="max-w-7xl mx-auto px-6 py-3.5 flex justify-between items-center">
-            <a href="index.html" class="flex items-center gap-3.5 hover:opacity-80 transition cursor-pointer">
+        <div class="max-w-7xl mx-auto px-6 py-3.5 flex flex-col md:flex-row justify-between items-center gap-3 md:gap-0">
+            <a href="/jp/index.html" class="flex items-center gap-3.5 w-full md:w-auto hover:opacity-80 transition cursor-pointer">
                 <img src="/logo.png" alt="Office ON:ON Logo" class="h-10 w-auto rounded shadow-sm object-contain border border-slate-100">
-                <div>
-                    <span class="notranslate text-xs sm:text-sm md:text-base font-bold text-slate-900 block leading-tight">Certified Public Translation & Administrative Attorneys Office ON:ON</span>
-                    <span class="notranslate text-[10px] sm:text-[11px] text-slate-500 font-medium tracking-tight mt-1 block">Certified Public Translation & Administrative Attorneys Office ON:ON</span>
+                <div class="flex flex-col">
+                    <span id="dynamic-main-title" class="notranslate text-xs sm:text-sm md:text-base font-bold text-slate-900 leading-tight">公認翻訳および行政書士事務所 ON:ON</span>
+                    <span class="notranslate text-[10px] sm:text-[11px] text-slate-500 font-medium tracking-tight mt-1 leading-none block">Certified Public Translation &amp; Administrative Attorneys Office ON:ON</span>
                 </div>
             </a>
-            <div class="flex items-center gap-3">
-                <a href="index.html" class="text-xs md:text-sm font-semibold text-slate-600 hover:text-brand transition">Home</a>
-                <button onclick="copyPageLink(this)" type="button" class="bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs md:text-sm font-bold px-2.5 py-1.5 md:px-3.5 rounded-lg border border-slate-200 transition flex items-center gap-1 whitespace-nowrap cursor-pointer">
-                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.684 13.342C8.886 12.938 9 12.482 9 12c0-.482-.114-.938-.316-1.342m0 2.684a3 3 0 110-2.684m0 2.684l6.632 3.316m-6.632-6l6.632-3.316m0 0a3 3 0 105.367-2.684 3 3 0 00-5.367 2.684zm0 9.316a3 3 0 105.368 2.684 3 3 0 00-5.368-2.684z"></path></svg>
-                    <span class="share-label notranslate">Share</span>
-                </button>
+
+            <div class="flex items-center gap-4 w-full md:w-auto justify-between md:justify-end">
+                <nav class="hidden lg:flex gap-6 text-sm font-medium text-slate-600 mr-2" id="main-nav">
+                    <a href="/jp/about.html" class="nav-link hover:text-brand transition py-1 whitespace-nowrap">事務所概要</a>
+                    <a href="#services" id="link-services" class="nav-link hover:text-brand transition py-1 whitespace-nowrap">業務分野</a>
+                    <a href="/jp/cases.html" id="link-cases" class="nav-link hover:text-brand transition py-1 whitespace-nowrap">実務ガイド・事例</a>
+                    <a href="/jp/faq.html" id="link-faq" class="nav-link hover:text-brand transition py-1 whitespace-nowrap">よくある質問</a>
+                </nav>
+
+                <div class="flex items-center gap-2.5">
+                    <!-- Global Search Button (Ctrl+K) -->
+                    <button onclick="openGlobalSearch()" type="button" title="サイト内検索 (Ctrl+K)" class="bg-slate-50 hover:bg-slate-100 text-slate-500 px-3 py-1.5 rounded-lg border border-slate-200 hover:border-brand/50 transition cursor-pointer flex items-center gap-2 text-xs font-medium whitespace-nowrap flex-shrink-0">
+                        <svg class="w-3.5 h-3.5 text-brand flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
+                        <span class="hidden sm:inline pr-1 notranslate">検索</span>
+                    </button>
+
+                    <div class="flex items-center gap-1 bg-slate-100 p-1 rounded-lg text-xs font-semibold flex-shrink-0">
+                        <button onclick="changeLanguage('ko')" data-lang="ko" class="lang-btn text-slate-500 hover:text-slate-900 px-2 py-1 transition font-medium">KR</button>
+                        <button onclick="changeLanguage('en')" data-lang="en" class="lang-btn text-slate-500 hover:text-slate-900 px-2 py-1 transition font-medium">EN</button>
+                        <button onclick="changeLanguage('zh-CN')" data-lang="zh-CN" class="lang-btn text-slate-500 hover:text-slate-900 px-2 py-1 transition font-medium">CN</button>
+                        <button onclick="changeLanguage('ja')" data-lang="ja" class="lang-btn bg-white text-slate-900 px-2.5 py-1 rounded shadow-sm transition font-bold">JP</button>
+                    </div>
+                    <a href="/jp/inquiry.html" class="bg-brand text-white text-xs md:text-sm font-bold px-3.5 py-1.5 md:px-4 md:py-1.5 rounded-lg shadow-sm hover:bg-brand-hover transition flex items-center gap-1.5 whitespace-nowrap">
+                        <svg class="w-3.5 h-3.5 hidden sm:block" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                        <span class="notranslate">お問い合わせ</span>
+                    </a>
+                    <button onclick="copyPageLink(this)" type="button" class="bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs md:text-sm font-bold px-2.5 py-1.5 md:px-3.5 rounded-lg border border-slate-200 transition flex items-center gap-1 whitespace-nowrap cursor-pointer">
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.684 13.342C8.886 12.938 9 12.482 9 12c0-.482-.114-.938-.316-1.342m0 2.684a3 3 0 110-2.684m0 2.684l6.632 3.316m-6.632-6l6.632-3.316m0 0a3 3 0 105.367-2.684 3 3 0 00-5.367 2.684zm0 9.316a3 3 0 105.368 2.684 3 3 0 00-5.368-2.684z"></path></svg>
+                        <span class="share-label notranslate">共有</span>
+                    </button>
+                </div>
             </div>
         </div>
     </header>
 
-    <main class="flex-grow flex items-center justify-center py-20 px-6">
-        <div class="bg-white max-w-2xl w-full p-10 md:p-14 rounded-2xl shadow-sm border border-slate-200 text-center">
-            <div class="w-20 h-20 bg-brand-light text-brand rounded-full flex items-center justify-center mx-auto mb-6 shadow-sm">
-                <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"></path>
-                </svg>
-            </div>
-            
-            <h1 class="text-2xl md:text-3xl font-extrabold text-slate-900 mb-4">
-                Thank You! Your Inquiry Has Been Submitted.
-            </h1>
-            
-            <p class="text-slate-600 text-sm md:text-base leading-relaxed mb-10">
-                Your message has been safely received.<br class="hidden sm:inline">
-                Our certified administrative attorney will review your inquiry and get back to you shortly via email or phone.
+    <!-- 2. Hero Section -->
+    <section class="relative py-28 md:py-36 px-6 overflow-hidden bg-cover bg-center border-b border-slate-200" style="background-image: url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=2000&q=80');">
+        <div class="absolute inset-0 bg-slate-50/90 backdrop-blur-[1px]"></div>
+        <div class="relative max-w-5xl mx-auto text-center">
+            <span class="inline-block bg-brand/10 border border-brand/20 text-brand text-xs md:text-sm font-bold px-4 py-1.5 rounded-full mb-6">韓国法務部正式登録機関 · 公認翻訳および行政書士事務所 ON:ON</span>
+            <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold tracking-tight text-slate-900 mb-6">韓国ビジネスの成功を力強くサポート<br>Turn On Your Success in <span class="text-brand">Korea</span></h1>
+            <p class="text-slate-600 text-base md:text-lg max-w-2xl mx-auto mb-10 leading-relaxed font-normal">
+                日系企業・グローバル企業・外国人投資家および個人のお客様へ、韓国外資法人設立(FDI)、出入国ビザ、企業許認可、法定公認翻訳およびアポスティーユまで包括的な法務行政ソリューションをワンストップで提供いたします。
             </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="/jp/inquiry.html" class="bg-brand hover:bg-brand-hover text-white font-bold px-7 py-3.5 rounded-lg shadow-md transition text-center">個別相談を予約する</a>
+                <a href="#services" class="bg-white hover:bg-slate-100 text-slate-700 border border-slate-300 font-semibold px-7 py-3.5 rounded-lg shadow-sm transition text-center">業務分野を見る</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Statutory Authority Notice -->
+    <section class="pt-16 px-6 max-w-7xl mx-auto">
+        <div class="bg-blue-50/80 border border-blue-200 rounded-2xl p-6 md:p-8 shadow-sm">
+            <div class="flex items-start gap-4">
+                <div class="p-2.5 bg-brand text-white rounded-xl font-bold text-lg flex-shrink-0 mt-0.5 shadow-sm">⚖️</div>
+                <div>
+                    <h3 class="text-base md:text-lg font-bold text-slate-900 mb-1.5">大韓民国『行政士法』に基づく法定行政代理資格</h3>
+                    <p class="text-xs md:text-sm text-slate-600 leading-relaxed">
+                        大韓民国行政士法に基づき、韓国の各省庁・裁判所・出入国管理事務所に提出する公式な行政書類の作成・代理・提出および法定翻訳確認証明書の発行は、国家資格を保有する正規の行政書士（行政士）のみに法的に認められています。正規の専門代理人と連携し、韓国での事業と在留資格を確実にお守りください。
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Core Services (01 ~ 04) -->
+    <section id="services" class="py-16 px-6 max-w-7xl mx-auto scroll-mt-32">
+        <div class="text-center mb-16">
+            <h2 class="text-2xl md:text-3xl font-bold text-slate-900">4大専門業務分野</h2>
+            <p class="text-slate-600 mt-2 text-sm md:text-base">韓国ビジネス進出と滞在のための、厳格・迅速・権威ある法定行政ソリューション。</p>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+            <a href="/jp/service1.html" class="block bg-white p-8 rounded-2xl border border-slate-200 hover:border-brand hover:shadow-xl transition duration-300 group cursor-pointer flex flex-col">
+                <div class="w-12 h-12 bg-brand-light text-brand rounded-xl flex items-center justify-center font-bold text-xl mb-6 group-hover:bg-brand group-hover:text-white transition">01</div>
+                <h3 class="text-lg font-bold text-slate-900 mb-3">外資法人設立・FDI</h3>
+                <p class="text-slate-600 text-sm leading-relaxed mb-6 flex-grow">外国人直接投資(FDI)事前申告、外国人投資企業法人設立、韓国支店・連絡事務所設置、および D-7/D-8/D-9 企業投資ビザ代理。</p>
+                <span class="text-brand text-sm font-semibold flex items-center gap-1 group-hover:underline mt-auto">詳しく見る &rarr;</span>
+            </a>
             
-            <div class="flex justify-center">
-                <a href="index.html" class="bg-brand text-white font-bold px-8 py-3.5 rounded-lg shadow-md hover:bg-brand-hover transition">
-                    Return to Homepage
+            <a href="/jp/service2.html" class="block bg-white p-8 rounded-2xl border border-slate-200 hover:border-brand hover:shadow-xl transition duration-300 group cursor-pointer flex flex-col">
+                <div class="w-12 h-12 bg-brand-light text-brand rounded-xl flex items-center justify-center font-bold text-xl mb-6 group-hover:bg-brand group-hover:text-white transition">02</div>
+                <h3 class="text-lg font-bold text-slate-900 mb-3">ビザ・出入国・国籍</h3>
+                <p class="text-slate-600 text-sm leading-relaxed mb-6 flex-grow">E-7 専門人材就労ビザ、F-1-D デジタルノマドビザ、F-5 永住権、満65歳以上在外同胞の韓国国籍回復および複数国籍申告。</p>
+                <span class="text-brand text-sm font-semibold flex items-center gap-1 group-hover:underline mt-auto">詳しく見る &rarr;</span>
+            </a>
+            
+            <a href="/jp/service3.html" class="block bg-white p-8 rounded-2xl border border-slate-200 hover:border-brand hover:shadow-xl transition duration-300 group cursor-pointer flex flex-col">
+                <div class="w-12 h-12 bg-brand-light text-brand rounded-xl flex items-center justify-center font-bold text-xl mb-6 group-hover:bg-brand group-hover:text-white transition">03</div>
+                <h3 class="text-lg font-bold text-slate-900 mb-3">企業許認可・営業ライセンス</h3>
+                <p class="text-slate-600 text-sm leading-relaxed mb-6 flex-grow">500㎡未満工場登録、輸入食品・キムチ HACCP認証、KC安全認証、食薬処医療機器輸入業許可(MFDS)および総合旅行業登録。</p>
+                <span class="text-brand text-sm font-semibold flex items-center gap-1 group-hover:underline mt-auto">詳しく見る &rarr;</span>
+            </a>
+            
+            <a href="/jp/service4.html" class="block bg-white p-8 rounded-2xl border border-slate-200 hover:border-brand hover:shadow-xl transition duration-300 group cursor-pointer flex flex-col">
+                <div class="w-12 h-12 bg-brand-light text-brand rounded-xl flex items-center justify-center font-bold text-xl mb-6 group-hover:bg-brand group-hover:text-white transition">04</div>
+                <h3 class="text-lg font-bold text-slate-900 mb-3">公認翻訳確認・アポスティーユ</h3>
+                <p class="text-slate-600 text-sm leading-relaxed mb-6 flex-grow">行政書士法第20条に基づく法定『翻訳確認証明書』発行、韓国外交部・法務部アポスティーユ、および駐韓外国大使館の領事認証代行。</p>
+                <span class="text-brand text-sm font-semibold flex items-center gap-1 group-hover:underline mt-auto">詳しく見る &rarr;</span>
+            </a>
+        </div>
+    </section>
+
+    <!-- 5. Workflow & Communication Channels -->
+    <section class="py-20 px-6 max-w-7xl mx-auto border-t border-slate-200">
+        <div class="text-center mb-16">
+            <span class="text-brand font-bold text-sm tracking-widest uppercase">Process</span>
+            <h2 class="text-2xl md:text-3xl font-bold text-slate-900 mt-2">標準業務プロセス</h2>
+            <p class="text-slate-600 mt-2 text-sm md:text-base">透明・迅速・法的根拠に基づいた標準行政代理フロー。</p>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-6 mb-16">
+            <div class="bg-white p-6 md:p-8 rounded-2xl border border-slate-200 text-center shadow-sm hover:border-brand transition">
+                <span class="text-xs font-bold text-brand bg-brand-light px-3 py-1 rounded-full">STEP 01</span>
+                <h4 class="font-bold text-slate-900 text-lg mt-5 mb-2">法務・要件診断</h4>
+                <p class="text-xs text-slate-500 leading-relaxed">資本金出所、ビザ点数要件および各種許認可の法定基準を精密評価します。</p>
+            </div>
+            <div class="bg-white p-6 md:p-8 rounded-2xl border border-slate-200 text-center shadow-sm hover:border-brand transition">
+                <span class="text-xs font-bold text-brand bg-brand-light px-3 py-1 rounded-full">STEP 02</span>
+                <h4 class="font-bold text-slate-900 text-lg mt-5 mb-2">書類作成・公証翻訳</h4>
+                <p class="text-xs text-slate-500 leading-relaxed">公認韓国語・日本語翻訳、アポスティーユ認証および法定申請理由書を作成します。</p>
+            </div>
+            <div class="bg-white p-6 md:p-8 rounded-2xl border border-slate-200 text-center shadow-sm hover:border-brand transition">
+                <span class="text-xs font-bold text-brand bg-brand-light px-3 py-1 rounded-full">STEP 03</span>
+                <h4 class="font-bold text-slate-900 text-lg mt-5 mb-2">官公庁代理提出</h4>
+                <p class="text-xs text-slate-500 leading-relaxed">韓国出入国管理事務所、裁判所登記所、税務署および主務省庁へ正式提出します。</p>
+            </div>
+            <div class="bg-white p-6 md:p-8 rounded-2xl border border-slate-200 text-center shadow-sm hover:border-brand transition">
+                <span class="text-xs font-bold text-brand bg-brand-light px-3 py-1 rounded-full">STEP 04</span>
+                <h4 class="font-bold text-slate-900 text-lg mt-5 mb-2">審査追跡・許可発給</h4>
+                <p class="text-xs text-slate-500 leading-relaxed">審査状況をリアルタイム追跡し、補正対応を経て最終許可証・登録証を取得します。</p>
+            </div>
+        </div>
+
+        <!-- Communication Channels -->
+        <div class="bg-slate-50 p-8 md:p-12 rounded-2xl border border-slate-200 text-center shadow-sm">
+            <h3 class="text-xl md:text-2xl font-bold text-slate-900 mb-8">迅速で便利な 1対1 相談チャネル</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 max-w-2xl mx-auto">
+                <a href="/jp/inquiry.html" onclick="trackContactClick('Email Form Page')" class="channel-card flex flex-col items-center justify-center p-6 bg-white border border-slate-200 hover:border-brand rounded-2xl shadow-sm hover:shadow-md transition group text-center cursor-pointer">
+                    <div class="w-12 h-12 bg-slate-100 text-brand rounded-full flex items-center justify-center mb-4 group-hover:bg-brand group-hover:text-white transition flex-shrink-0">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                    </div>
+                    <span class="text-sm font-bold text-slate-800 leading-tight">オンライン相談フォーム</span>
+                </a>
+                
+                <a href="https://pf.kakao.com/_bcHxln" target="_blank" onclick="trackContactClick('KakaoTalk')" class="channel-card flex flex-col items-center justify-center p-6 bg-white border border-slate-200 hover:border-[#FEE500] rounded-2xl shadow-sm hover:shadow-md transition group text-center">
+                    <div class="w-12 h-12 bg-[#FEE500] text-[#371d1e] rounded-full flex items-center justify-center mb-4 group-hover:opacity-90 transition flex-shrink-0">
+                        <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24"><path d="M12 3c-5.52 0-10 3.58-10 8 0 2.86 1.86 5.37 4.71 6.83l-1.2 4.33c-.09.33.27.59.56.44l5.05-3.32c.29.04.58.06.88.06 5.52 0 10-3.58 10-8s-4.48-8-10-8z"/></svg>
+                    </div>
+                    <span class="text-sm font-bold text-slate-800 leading-tight">KakaoTalk リアルタイム相談</span>
                 </a>
             </div>
         </div>
-    </main>
+    </section>
 
-    <footer class="bg-brand-footer text-slate-600 py-10 px-6 border-t border-slate-200 mt-auto text-center text-xs">
-        <div class="max-w-7xl mx-auto space-y-2">
-            <p class="text-slate-700 font-semibold text-sm">Certified Public Translation & Administrative Attorneys Office ON:ON</p>
-            <p class="text-slate-500">Managing Attorney: Heo On | Magok 747 Tower #813, 168 Gonghang-daero, Gangseo-gu, Seoul</p>
-            <p class="text-slate-500">Email: on@on-admin.com | Tel: +82-10-7905-2506</p>
-            <p class="notranslate text-slate-400 pt-2">&copy; 2026 Certified Public Translation & Administrative Attorneys Office ON:ON. All rights reserved.</p>
+    <!-- 6. Case Studies -->
+    <section id="cases" class="bg-slate-100/70 py-20 px-6 border-t border-slate-200 scroll-mt-32">
+        <div class="max-w-5xl mx-auto">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-10">
+                <div>
+                    <span class="text-brand font-bold text-sm tracking-widest uppercase">Success Stories &amp; Guides</span>
+                    <h2 class="text-2xl md:text-3xl font-bold text-slate-900 mt-1">最新の実務ガイド・成功事例</h2>
+                </div>
+                <a href="/jp/cases.html" class="text-brand font-semibold text-sm hover:underline mt-2 md:mt-0 flex items-center gap-1">全25件の実務ガイド・事例を見る <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg></a>
+            </div>
+
+            <div id="blogger-cases-container" class="grid grid-cols-1 gap-6">
+                <article class="bg-white rounded-2xl p-6 md:p-8 border border-slate-200 shadow-sm hover:shadow-md transition flex flex-col justify-between">
+                    <div>
+                        <span class="bg-brand-light text-brand text-xs font-bold px-3 py-1 rounded-md mb-3 inline-block">01. 外資法人設立・FDI</span>
+                        <h3 class="text-lg md:text-xl font-bold text-slate-900 mb-3 leading-snug">[韓国外資法人設立・D-8ビザ] 韓国外国人投資企業設立 5ステップ完全ロードマップ</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-4">送金前のFDI事前申告 &rarr; 1億ウォン以上の資本金送金 &rarr; 裁判所法人登記・事業者登録 &rarr; 30日以内の外国人投資企業(FIE)登録 &rarr; D-8ビザ申請の全工程を徹底解説。</p>
+                    </div>
+                    <a href="/jp/cases/case-01.html" class="text-brand text-sm font-semibold hover:underline flex items-center gap-1 mt-auto">実務ガイド全文を読む &rarr;</a>
+                </article>
+                <article class="bg-white rounded-2xl p-6 md:p-8 border border-slate-200 shadow-sm hover:shadow-md transition flex flex-col justify-between">
+                    <div>
+                        <span class="bg-brand-light text-brand text-xs font-bold px-3 py-1 rounded-md mb-3 inline-block">02. ビザ・出入国・国籍</span>
+                        <h3 class="text-lg md:text-xl font-bold text-slate-900 mb-3 leading-snug">[韓国国籍回復・複数国籍] 満65歳以上在外同胞の韓国国籍回復および複数国籍保持 7ステップガイド</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-4">国籍喪失申告からF-4居所証取得、国籍回復許可、許可後1年以内の『外国国籍不行使誓約書』締結までの7段階実務手順。</p>
+                    </div>
+                    <a href="/jp/cases/case-08.html" class="text-brand text-sm font-semibold hover:underline flex items-center gap-1 mt-auto">実務ガイド全文を読む &rarr;</a>
+                </article>
+                <article class="bg-white rounded-2xl p-6 md:p-8 border border-slate-200 shadow-sm hover:shadow-md transition flex flex-col justify-between">
+                    <div>
+                        <span class="bg-brand-light text-brand text-xs font-bold px-3 py-1 rounded-md mb-3 inline-block">04. 公認翻訳確認・アポスティーユ</span>
+                        <h3 class="text-lg md:text-xl font-bold text-slate-900 mb-3 leading-snug">[韓国除籍謄本遡及調査・アポスティーユ] 海外在住同胞の韓国『除籍謄本』遠隔調査取得・公認翻訳事例</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-4">昔の韓国本籍地不明でも韓国渡航不要で除籍謄本特定・発給・公認翻訳・アポスティーユ・国際クーリエ配送までワンストップ対応。</p>
+                    </div>
+                    <a href="/jp/cases/case-24.html" class="text-brand text-sm font-semibold hover:underline flex items-center gap-1 mt-auto">実務ガイド全文を読む &rarr;</a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Media Channels -->
+    <section class="py-16 px-6 max-w-7xl mx-auto border-t border-slate-200">
+        <div class="bg-slate-50 p-6 md:p-10 rounded-2xl border border-slate-200 shadow-inner">
+            <h3 class="text-lg md:text-xl font-bold text-slate-900 mb-2 text-center">ON:ON 公式メディアチャネル</h3>
+            <p class="text-xs md:text-sm text-slate-500 text-center mb-8">韓国の最新法改正情報、ビザ動向、事務所の活動風景をお届けします。</p>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 max-w-3xl mx-auto">
+                <a href="https://www.youtube.com/@heo.on2506/shorts" target="_blank" class="channel-card flex flex-col items-center justify-center p-4 min-h-[130px] bg-white border border-slate-200 hover:border-[#FF0000] rounded-xl shadow-sm hover:shadow-md transition group text-center">
+                    <div class="w-11 h-11 bg-slate-100 text-[#FF0000] rounded-full flex items-center justify-center mb-3 group-hover:bg-[#FF0000] group-hover:text-white transition flex-shrink-0">
+                        <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.5 12 3.5 12 3.5s-7.505 0-9.377.55a3.016 3.016 0 0 0-2.122 2.136C0 8.07 0 12 0 12s0 3.93.501 5.814a3.016 3.016 0 0 0 2.122 2.136c1.872.55 9.377.55 9.377.55s7.505 0 9.377-.55a3.016 3.016 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                    </div>
+                    <span class="text-xs sm:text-sm font-bold text-slate-700 leading-tight block w-full">YouTube Shorts</span>
+                </a>
+                <a href="https://www.instagram.com/heo.on2506/" target="_blank" class="channel-card flex flex-col items-center justify-center p-4 min-h-[130px] bg-white border border-slate-200 hover:border-[#E1306C] rounded-xl shadow-sm hover:shadow-md transition group text-center">
+                    <div class="w-11 h-11 bg-slate-100 text-[#E1306C] rounded-full flex items-center justify-center mb-3 group-hover:bg-gradient-to-tr group-hover:from-[#F58529] group-hover:via-[#DD2A7B] group-hover:to-[#8134AF] group-hover:text-white transition flex-shrink-0">
+                        <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+                    </div>
+                    <span class="text-xs sm:text-sm font-bold text-slate-700 leading-tight block w-full">Instagram</span>
+                </a>
+                <a href="https://www.tiktok.com/@heoon2506?lang" target="_blank" class="channel-card flex flex-col items-center justify-center p-4 min-h-[130px] bg-white border border-slate-200 hover:border-[#000000] rounded-xl shadow-sm hover:shadow-md transition group text-center">
+                    <div class="w-11 h-11 bg-slate-100 text-[#000000] rounded-full flex items-center justify-center mb-3 group-hover:bg-[#000000] group-hover:text-white transition flex-shrink-0">
+                        <svg class="w-5 h-5 fill-current" viewBox="0 0 448 512"><path d="M448 209.91a210.06 210.06 0 0 1-122.77-39.25v178.72A162.55 162.55 0 1 1 162.6 161.73v77.52a85 85 0 1 0 85.05 84.97V0h76.45a142.3 142.3 0 0 0 123.9 123.42z"/></svg>
+                    </div>
+                    <span class="text-xs sm:text-sm font-bold text-slate-700 leading-tight block w-full">TikTok</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. Footer -->
+    <footer id="contact" class="bg-brand-footer text-slate-600 py-12 px-6 border-t border-slate-200">
+        <div class="max-w-7xl mx-auto">
+            <div class="mb-8">
+                <a href="/jp/index.html" class="inline-block hover:opacity-80 transition">
+                    <h2 class="text-xl font-bold text-slate-900 mb-4">公認翻訳および行政書士事務所 ON:ON</h2>
+                </a>
+                <div class="flex flex-wrap items-center gap-x-6 gap-y-2 text-sm text-slate-600">
+                    <p>代表行政書士 : 許 熅</p>
+                    <span class="hidden md:inline text-slate-300">|</span>
+                    <p>事業者登録番号 : 889-22-02024</p>
+                    <span class="hidden md:inline text-slate-300">|</span>
+                    <p>所在地 : 大韓民国ソウル特別市江西区空港大路168 麻谷747タワー 813号 [郵便番号 07807]</p>
+                </div>
+                <div class="flex flex-wrap items-center gap-x-6 gap-y-2 text-sm text-slate-600 mt-2">
+                    <p>メール : on@on-admin.com</p>
+                    <span class="hidden md:inline text-slate-300">|</span>
+                    <p>電話番号 : +82-10-9658-8864</p>
+                    <span class="hidden md:inline text-slate-300">|</span>
+                    <p>FAX : +82-50-4345-8864</p>
+                </div>
+            </div>
+
+            <div class="flex flex-col md:flex-row justify-between items-center text-xs text-slate-400 border-t border-slate-200 pt-6">
+                <p class="notranslate">&copy; 2026 Certified Public Translation &amp; Administrative Attorneys Office ON:ON. All rights reserved.</p>
+                <div class="flex gap-4 mt-4 md:mt-0">
+                    <a href="/jp/cases.html" class="hover:text-slate-600">実務ガイド・事例</a>
+                    <a href="/jp/faq.html" class="hover:text-slate-600">よくある質問</a>
+                    <a href="/privacy.html" class="hover:text-slate-600">プライバシーポリシー</a>
+                    <a href="/terms.html" class="hover:text-slate-600">利用規約</a>
+                </div>
+            </div>
         </div>
     </footer>
 
-    <!-- 페이지 공유 링크 복사 스크립트 -->
+    <!-- Blogger API Integration & Scroll Spy -->
+    <script>
+    function loadBloggerCases(data) {
+        const container = document.getElementById("blogger-cases-container");
+        if (!container) return;
+        
+        const entries = data && data.feed ? data.feed.entry : null;
+        if (!entries || entries.length === 0) return;
+
+        const categories = [
+            { id: 1, name: "01. 外資法人設立・FDI", labelKey: "service 1", post: null },
+            { id: 2, name: "02. ビザ・出入国・国籍", labelKey: "service 2", post: null },
+            { id: 3, name: "03. 企業許認可・営業ライセンス", labelKey: "service 3", post: null },
+            { id: 4, name: "04. 公認翻訳確認・アポスティーユ", labelKey: "service 4", post: null }
+        ];
+
+        entries.forEach(entry => {
+            const entryLabels = entry.category 
+                ? entry.category.map(c => c.term ? c.term.toLowerCase().trim() : "") 
+                : [];
+
+            categories.forEach(cat => {
+                if (!cat.post) {
+                    const isMatch = entryLabels.some(label => label.startsWith(cat.labelKey));
+                    if (isMatch) {
+                        cat.post = entry;
+                    }
+                }
+            });
+        });
+
+        const matchedPosts = categories.filter(cat => cat.post !== null);
+
+        if (matchedPosts.length > 0) {
+            container.innerHTML = ""; 
+            
+            matchedPosts.forEach(cat => {
+                const entry = cat.post;
+                const title = entry.title ? entry.title.$t : "無題";
+                
+                let link = "";
+                if (entry.link) { 
+                    for (let i = 0; i < entry.link.length; i++) { 
+                        if (entry.link[i].rel === "alternate") { link = entry.link[i].href; break; } 
+                    } 
+                }
+                
+                let content = entry.summary ? entry.summary.$t : (entry.content ? entry.content.$t : "");
+                let snippet = content.replace(/(<([^>]+)>)/ig, "");
+                
+                let labelsHTML = "";
+                if (entry.category) { 
+                    entry.category.slice(0, 2).forEach(c => { 
+                        if (c.term) {
+                            labelsHTML += `<span class="bg-brand-light text-brand text-xs font-bold px-3 py-1 rounded-md mb-1 inline-block mr-1">${c.term}</span>`; 
+                        }
+                    }); 
+                }
+
+                const cardHTML = `
+                <article class="bg-white rounded-2xl p-6 md:p-8 border border-slate-200 shadow-sm hover:shadow-md transition flex flex-col justify-between">
+                    <div>
+                        <div class="flex flex-wrap items-center gap-1 mb-3">${labelsHTML}</div>
+                        <h3 class="text-lg md:text-xl font-bold text-slate-900 mb-4 leading-snug">${title}</h3>
+                        <div class="bg-slate-50/80 p-5 rounded-xl border border-slate-100 mb-5">
+                            <p class="text-slate-600 text-sm leading-relaxed font-normal line-clamp-5">${snippet}</p>
+                        </div>
+                    </div>
+                    <a href="${link}" target="_blank" class="text-brand text-sm font-semibold hover:underline flex items-center gap-1 mt-auto">公式ブログで全文を読む <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg></a>
+                </article>
+                `;
+                container.insertAdjacentHTML('beforeend', cardHTML);
+            });
+        }
+    }
+
+    document.addEventListener("DOMContentLoaded", function() {
+        const navLinks = {
+            'services': document.getElementById('link-services')
+        };
+
+        function setActiveNav() {
+            const scrollPos = window.scrollY + 250;
+            const servicesSec = document.getElementById('services');
+
+            if (navLinks['services']) {
+                navLinks['services'].classList.remove('text-brand', 'font-bold');
+                navLinks['services'].classList.add('text-slate-600');
+            }
+
+            if (servicesSec && scrollPos >= servicesSec.offsetTop && scrollPos < servicesSec.offsetTop + servicesSec.offsetHeight) {
+                if (navLinks['services']) {
+                    navLinks['services'].classList.add('text-brand', 'font-bold');
+                    navLinks['services'].classList.remove('text-slate-600');
+                }
+            }
+        }
+
+        window.addEventListener('scroll', setActiveNav);
+        setActiveNav();
+
+        const script = document.createElement('script');
+        script.src = 'https://on-admin-jp.blogspot.com/feeds/posts/default?alt=json-in-script&callback=loadBloggerCases&max-results=30';
+        document.body.appendChild(script);
+    });
+    </script>
+
+    <!-- ページ共有リンクコピースクリプト -->
     <script>
       function copyPageLink(btn) {
         const url = window.location.href;
         const label = btn.querySelector('.share-label');
         const onCopied = () => {
-          if (label) label.textContent = 'Copied!';
-          setTimeout(() => { if (label) label.textContent = 'Share'; }, 2000);
+          if (label) label.textContent = 'コピー完了!';
+          setTimeout(() => { if (label) label.textContent = '共有'; }, 2000);
         };
         if (navigator.clipboard && window.isSecureContext) {
           navigator.clipboard.writeText(url).then(onCopied);
@@ -107,29 +549,36 @@
         }
       }
     </script>
-
+    
+    <!-- ChannelIO Script -->
     <script>
       (function() {
         var w = window;
-        if (w.ChannelIO) return w.console.error("ChannelIO script included twice.");
+        if (w.ChannelIO) return;
         var ch = function() { ch.c(arguments); };
-        ch.q = [];
-        ch.c = function(args) { ch.q.push(args); };
+        ch.q = []; ch.c = function(args) { ch.q.push(args); };
         w.ChannelIO = ch;
         function l() {
           if (w.ChannelIOInitialized) return;
           w.ChannelIOInitialized = true;
           var s = document.createElement("script");
-          s.type = "text/javascript";
-          s.async = true;
+          s.type = "text/javascript"; s.async = true;
           s.src = "https://cdn.channel.io/plugin/ch-plugin-web.js";
           var x = document.getElementsByTagName("script")[0];
           if (x.parentNode) x.parentNode.insertBefore(s, x);
         }
-        if (document.readyState === "complete") { l(); }
-        else { w.addEventListener("DOMContentLoaded", l); w.addEventListener("load", l); }
+        if (document.readyState === "complete") {
+          l();
+        } else {
+          w.addEventListener("DOMContentLoaded", l);
+          w.addEventListener("load", l);
+        }
       })();
-      ChannelIO('boot', { "pluginKey": "f436e58a-598d-460b-860c-8c4f997b8b6e" });
+
+      ChannelIO('boot', {
+        "pluginKey": "f436e58a-598d-460b-860c-8c4f997b8b6e"
+      });
     </script>
+    <script src="/search-modal.js"></script>
 </body>
 </html>

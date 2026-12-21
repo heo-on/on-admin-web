@@ -12,8 +12,6 @@ API_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
 MODEL = "gemini-3.8-flash"
 
 LANG_CONFIG = {
-    "en": {"name": "English", "dir": "en/cases", "cta": "Request a Consultation"},
-    "cn": {"name": "Simplified Chinese", "dir": "cn/cases", "cta": "预约专业咨询"},
     "jp": {"name": "Japanese", "dir": "jp/cases", "cta": "専門相談を予約する"},
 }
 

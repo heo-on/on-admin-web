@@ -6,7 +6,7 @@ from datetime import datetime
 
 CSV_PATH = "scripts/case_topics.csv"
 API_KEY = os.environ.get("GEMINI_API_KEY", "")
-MODEL = "gemini-2.0-flash"
+MODEL = "gemini-3.8-flash"
 
 LANG_CONFIG = {
     "en": {"name": "English", "dir": "en/cases", "cta": "Request a Consultation"},

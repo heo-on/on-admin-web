@@ -9,7 +9,7 @@ from datetime import datetime
 
 CSV_PATH = "scripts/case_topics.csv"
 API_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
-MODEL = "gemini-3.8-flash"
+MODEL = "gemini-3.8-flash-lite"
 
 LANG_CONFIG = {
     "jp": {"name": "Japanese", "dir": "jp/cases", "cta": "専門相談を予約する"},

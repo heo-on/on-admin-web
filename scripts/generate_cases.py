@@ -14,7 +14,6 @@ LANG_CONFIG = {
     "jp": {"name": "Japanese", "dir": "jp/cases", "cta": "専門相談を予約する"},
 }
 
-
 def call_gemini(prompt: str) -> str:
     url = f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent?key={API_KEY}"
     payload = {
@@ -26,8 +25,12 @@ def call_gemini(prompt: str) -> str:
         data=json.dumps(payload).encode("utf-8"),
         headers={"Content-Type": "application/json"},
     )
-    with urllib.request.urlopen(req, timeout=90) as resp:
-        data = json.loads(resp.read().decode("utf-8"))
+    try:
+        with urllib.request.urlopen(req, timeout=90) as resp:
+            data = json.loads(resp.read().decode("utf-8"))
+    except urllib.error.HTTPError as e:
+        body = e.read().decode("utf-8", errors="replace")
+        raise RuntimeError(f"Gemini API {e.code}: {body}") from e
     return data["candidates"][0]["content"]["parts"][0]["text"]
 
 

@@ -1,6 +1,6 @@
 window.ON_CASES_DATA_EN = [
   // ==========================================
-  // 01. FDI & Corporate Setup (case-01 ~ case-06)
+  // 01. FDI & Corporate Setup (case-01 ~ case-06, case-26)
   // ==========================================
   {
     id: "case-01",
@@ -61,6 +61,16 @@ window.ON_CASES_DATA_EN = [
     summary: "Applying for the D-8-1 Corporate Investment Visa via Change of Status or Visa Issuance Confirmation, proving source of funds, electronic tax invoice tracking, and office inspection prep.",
     url: "/en/cases/case-06.html",
     keywords: "D-8 visa application D-8-1 source of funds immigration inspection Change of Sojourn Status"
+  },
+  {
+    id: "case-26",
+    category: "fdi",
+    categoryLabel: "01. FDI & Corporate Setup",
+    badge: "Market Entry Comparison",
+    title: "[Korea Market Entry] 4 Entry Structures Compared: FDI Corp vs. Sole Proprietorship vs. Branch vs. Liaison Office",
+    summary: "Compare revenue eligibility, capital/remittance benchmarks, visa alignment, and compliance risks across foreign-invested corporations, sole proprietorships, branches, and liaison offices.",
+    url: "/en/cases/case-26.html",
+    keywords: "Korea market entry FDI corporation sole proprietorship branch liaison office D-8 D-9"
   },
 
   // ==========================================

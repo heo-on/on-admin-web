@@ -259,7 +259,7 @@ window.ON_CASES_DATA = [
     badge: "진출형태 비교",
     title: "[시장진출 비교] 외국인 한국 진출 4대 형태 완벽 비교 (외투법인 vs 개인사업자 vs 지사 vs 연락사무소)",
     summary: "외투법인, 개인사업자, 지사, 연락사무소의 매출 가능 여부, 자본·송금 기준, 비자 연계 및 리스크를 한눈에 비교합니다.",
-    url: "/en/cases/case-26.html",
+    url: "/cases/case-26.html",
     keywords: "외투법인 개인사업자 지사 연락사무소 한국진출 D8 D9 FDI"
   }
 ];

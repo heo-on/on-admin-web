@@ -1,6 +1,6 @@
 window.ON_CASES_DATA_EN = [
   // ==========================================
-  // 01. FDI & Corporate Setup (case-01 ~ case-06, case-26)
+  // 01. FDI & Corporate Setup (case-01 ~ case-06, case-26 ~ case-27)
   // ==========================================
   {
     id: "case-01",
@@ -71,6 +71,16 @@ window.ON_CASES_DATA_EN = [
     summary: "Compare revenue eligibility, capital/remittance benchmarks, visa alignment, and compliance risks across foreign-invested corporations, sole proprietorships, branches, and liaison offices.",
     url: "/en/cases/case-26.html",
     keywords: "Korea market entry FDI corporation sole proprietorship branch liaison office D-8 D-9"
+  },
+  {
+    id: "case-27",
+    category: "fdi",
+    categoryLabel: "01. FDI & Corporate Setup",
+    badge: "D-8-3 / D-9 Overview",
+    title: "[Korea Sole Proprietorship & Visas] D-8-3 & D-9 Pre-Filing Overview",
+    summary: "High-level overview of foreign-owned sole proprietorships in Korea and D-8-3 / D-9 visa screening risks before filing.",
+    url: "/en/cases/case-27.html",
+    keywords: "Korea sole proprietorship D-8-3 D-9 trade visa co-representative"
   },
 
   // ==========================================

@@ -1,6 +1,6 @@
 window.ON_CASES_DATA_EN = [
   // ==========================================
-  // 01. FDI & Corporate Setup (case-01 ~ case-06, case-26 ~ case-27)
+  // 01. FDI & Corporate Setup (case-01 ~ case-06, case-26 ~ case-28)
   // ==========================================
   {
     id: "case-01",
@@ -81,6 +81,16 @@ window.ON_CASES_DATA_EN = [
     summary: "High-level overview of foreign-owned sole proprietorships in Korea and D-8-3 / D-9 visa screening risks before filing.",
     url: "/en/cases/case-27.html",
     keywords: "Korea sole proprietorship D-8-3 D-9 trade visa co-representative"
+  },
+  {
+    id: "case-28",
+    category: "fdi",
+    categoryLabel: "01. FDI & Corporate Setup",
+    badge: "Branch vs. Liaison",
+    title: "[Branch vs. Liaison Office] Setup, Closure & Repatriation Overview",
+    summary: "High-level comparison of Korean branch and liaison office setup, closure risks, and fund repatriation checkpoints.",
+    url: "/en/cases/case-28.html",
+    keywords: "Korea branch office liaison office closure liquidation fund repatriation"
   },
 
   // ==========================================

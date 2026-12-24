@@ -189,7 +189,7 @@ window.ON_CASES_DATA = [
     keywords: "건축법위반 무단용도변경 시정명령사전통지 의견제출서 위반건축물 이행강제금 행정심판"
   },
 
-  // 04. 행정 · 법률 번역 · 인증 (case-19 ~ case-23)
+  // 04. 행정 · 법률 번역 · 인증 (case-19 ~ case-24)
   {
     id: "case-19",
     category: "translation",
@@ -251,7 +251,7 @@ window.ON_CASES_DATA = [
     keywords: "부모여행동의서 미성년자해외여행동의서 ParentalConsentLetter 단독친권 사실확인증명서 번역확인증명서 긴급번역"
   },
 
-  // 05. 외국인 진출 · 시장 진입 비교 (case-26 ~ case-27)
+  // 05. 외국인 진출 · 시장 진입 비교 (case-26 ~ case-28)
   {
     id: "case-26",
     category: "visa",
@@ -271,5 +271,15 @@ window.ON_CASES_DATA = [
     summary: "외국인 개인사업자 등록과 D-8-3·D-9 체류자격 연계 시 먼저 확인해야 할 요건 방향과 실사 리스크 요약.",
     url: "/cases/case-27.html",
     keywords: "개인사업자 D-8-3 D-9 무역경영 공동대표 외국인투자"
+  },
+  {
+    id: "case-28",
+    category: "visa",
+    categoryLabel: "외국인 투자법인 · 비자",
+    badge: "지사 · 연락사무소",
+    title: "[지사·연락사무소] 외국기업 국내지사 vs 연락사무소 설립·폐쇄 및 청산자금 회수",
+    summary: "외국기업 국내지사와 연락사무소의 역할 차이, 폐쇄·철수 시 점검할 리스크와 청산자금 회수 방향 요약.",
+    url: "/cases/case-28.html",
+    keywords: "국내지사 연락사무소 폐쇄 청산자금 회수 외국기업 진출"
   }
 ];

@@ -26,3 +26,13 @@ window.copyPageLink = function (btn) {
   if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(url).then(done, fallback);
   else fallback();
 };
+
+// 머리글 높이에 맞춰 보조 메뉴 위치 조정
+(function () {
+  var h = document.querySelector('header');
+  if (!h) return;
+  function set() { document.documentElement.style.setProperty('--header-h', h.offsetHeight + 'px'); }
+  set();
+  if (window.ResizeObserver) new ResizeObserver(set).observe(h);
+  else window.addEventListener('resize', set);
+})();

@@ -260,56 +260,58 @@
             <h3 class="text-xl md:text-2xl font-bold text-slate-900 mb-2">1对1 在线邮件咨询</h3>
             <p class="text-sm text-slate-500 mb-8">请详细填写您的需求背景，代表行政士将亲自审阅并尽快通过邮件回复。</p>
 
-            <form action="https://formsubmit.co/on@on-admin.com" method="POST" class="space-y-5" onsubmit="trackContactClick('Email Form Submit')">
-                <input type="hidden" name="_subject" value="[ON:ON CN] 新的中文在线咨询申请">
-                <input type="hidden" name="_captcha" value="false">
-                <input type="hidden" name="_next" value="https://on-admin.com/en/success">
+            <form id="inquiry" action="https://formsubmit.co/on@on-admin.com" method="POST" class="space-y-5">
+                <input type="hidden" name="_subject" value="[웹문의·중국어] 새 상담 문의">
+                <input type="hidden" name="_next" value="https://on-admin.com/cn/success">
                 <input type="hidden" name="_template" value="table">
+                <input type="hidden" name="_captcha" value="false">
+                <input type="hidden" name="접수경로" value="홈페이지 중국어 페이지">
+                <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
 
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
                     <div>
                         <label for="name" class="block text-sm font-bold text-slate-700 mb-1.5">姓名或公司名称 <span class="text-red-500">*</span></label>
-                        <input type="text" id="name" name="Name" required class="w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:border-brand focus:ring-1 focus:ring-brand transition text-sm text-slate-800" placeholder="张伟 / 韩国某贸易有限公司">
+                        <input type="text" id="name" name="이름_회사명" required class="w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:border-brand focus:ring-1 focus:ring-brand transition text-sm text-slate-800" placeholder="张伟 / 韩国某贸易有限公司">
                     </div>
                     
                     <div>
                         <label for="nationality" class="block text-sm font-bold text-slate-700 mb-1.5">国籍 / 所在地区 <span class="text-red-500">*</span></label>
-                        <input type="text" id="nationality" name="Nationality" required class="w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:border-brand focus:ring-1 focus:ring-brand transition text-sm text-slate-800" placeholder="中国 / 中国香港 / 新加坡 / 韩国等">
+                        <input type="text" id="nationality" name="국적" required class="w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:border-brand focus:ring-1 focus:ring-brand transition text-sm text-slate-800" placeholder="中国 / 中国香港 / 新加坡 / 韩国等">
                     </div>
                 </div>
 
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
                     <div>
                         <label for="phone" class="block text-sm font-bold text-slate-700 mb-1.5">联系电话（手机/微信号） <span class="text-red-500">*</span></label>
-                        <input type="tel" id="phone" name="Phone" required class="w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:border-brand focus:ring-1 focus:ring-brand transition text-sm text-slate-800" placeholder="+86 138-0000-0000 或 +82 10-0000-0000">
+                        <input type="tel" id="phone" name="연락처" required class="w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:border-brand focus:ring-1 focus:ring-brand transition text-sm text-slate-800" placeholder="+86 138-0000-0000 或 +82 10-0000-0000">
                     </div>
                     
                     <div>
                         <label for="email" class="block text-sm font-bold text-slate-700 mb-1.5">接收回复的电子邮箱 <span class="text-red-500">*</span></label>
-                        <input type="email" id="email" name="Email" required class="w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:border-brand focus:ring-1 focus:ring-brand transition text-sm text-slate-800" placeholder="example@email.com">
+                        <input type="email" id="email" name="email" required class="w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:border-brand focus:ring-1 focus:ring-brand transition text-sm text-slate-800" placeholder="example@email.com">
                     </div>
                 </div>
 
                 <div>
                     <label for="category" class="block text-sm font-bold text-slate-700 mb-1.5">咨询业务领域 <span class="text-red-500">*</span></label>
-                    <select id="category" name="Counseling Field" required class="w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:border-brand focus:ring-1 focus:ring-brand transition text-sm text-slate-800 cursor-pointer">
+                    <select id="category" name="상담분야" required class="w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:border-brand focus:ring-1 focus:ring-brand transition text-sm text-slate-800 cursor-pointer">
                         <option value="" disabled selected>请选择您需要咨询的业务领域</option>
-                        <option value="Business Setup & FDI">01. 外商投资(FDI)与韩国公司设立</option>
-                        <option value="Visa & Nationality">02. 签证·出入境·韩国国籍事务</option>
-                        <option value="Corporate Permits & Licenses">03. 企业许可与营业执照审批</option>
-                        <option value="Translation & Apostille">04. 公认翻译确认与海牙认证/领事双认证</option>
-                        <option value="Other">05. 其他一般行政法律咨询</option>
+                        <option value="법인설립·투자">外商投资(FDI)与韩国公司设立</option>
+                        <option value="비자·국적">签证·出入境·韩国国籍事务</option>
+                        <option value="기업 인허가">企业许可与营业执照审批</option>
+                        <option value="번역·아포스티유">公认翻译确认与海牙认证/领事双认证</option>
+                        <option value="기타">其他一般行政法律咨询</option>
                     </select>
                 </div>
 
                 <div>
                     <label for="title_user" class="block text-sm font-bold text-slate-700 mb-1.5">咨询主题 <span class="text-red-500">*</span></label>
-                    <input type="text" id="title_user" name="Title" required class="w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:border-brand focus:ring-1 focus:ring-brand transition text-sm text-slate-800" placeholder="请简述您要咨询的核心问题（例如：韩国设立综合旅行社及D-8签证）">
+                    <input type="text" id="title_user" name="문의제목" required class="w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:border-brand focus:ring-1 focus:ring-brand transition text-sm text-slate-800" placeholder="请简述您要咨询的核心问题（例如：韩国设立综合旅行社及D-8签证）">
                 </div>
 
                 <div>
                     <label for="message" class="block text-sm font-bold text-slate-700 mb-1.5">详细咨询内容 <span class="text-red-500">*</span></label>
-                    <textarea id="message" name="Details" rows="6" required class="w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:border-brand focus:ring-1 focus:ring-brand transition text-sm text-slate-800 resize-none" placeholder="为了给您提供更精准的法律解答，请尽可能详细地描述您的当前签证状态、投资预算、目标时间或文件提交目的国。"></textarea>
+                    <textarea id="message" name="문의내용" rows="6" required class="w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:border-brand focus:ring-1 focus:ring-brand transition text-sm text-slate-800 resize-none" placeholder="为了给您提供更精准的法律解答，请尽可能详细地描述您的当前签证状态、投资预算、目标时间或文件提交目的国。"></textarea>
                 </div>
 
                 <div class="bg-slate-50 p-4 rounded-lg border border-slate-200">
@@ -323,7 +325,7 @@
                 </div>
 
                 <div class="pt-2 text-center md:text-right">
-                    <button type="submit" onclick="alert('您的咨询已成功发送，代表行政士将尽快审阅并通过邮件回复您。');" class="w-full md:w-auto bg-brand text-white font-bold text-base px-10 py-3.5 rounded-lg shadow-md hover:bg-brand-hover hover:shadow-lg transition cursor-pointer">
+                    <button id="submit-btn" type="submit" class="w-full md:w-auto bg-brand text-white font-bold text-base px-10 py-3.5 rounded-lg shadow-md hover:bg-brand-hover hover:shadow-lg transition cursor-pointer">
                         发送咨询邮件
                     </button>
                 </div>
@@ -488,5 +490,6 @@
     </script>
     <script src="/search-modal.js"></script>
     <script src="/site.js"></script>
+    <script src="/inquiry-form.js"></script>
 </body>
 </html>

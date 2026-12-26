@@ -1,11 +1,11 @@
 window.ON_CASES_DATA_EN = [
   // ==========================================
-  // 01. FDI & Corporate Setup (case-01 ~ case-06, case-26 ~ case-28)
+  // FDI & Corporate Setup (case-01 ~ case-06, case-26 ~ case-28)
   // ==========================================
   {
     id: "case-01",
     category: "fdi",
-    categoryLabel: "01. FDI & Corporate Setup",
+    categoryLabel: "FDI & Corporate Setup",
     badge: "Complete Roadmap",
     title: "[Korea FDI & D-8 Visa] Complete 5-Step Roadmap for Foreign-Invested Company Setup",
     summary: "Streamlined 5-step strategy for foreign entrepreneurs to establish a KRW 100M+ foreign-invested corporation and obtain a D-8 Corporate Investment Visa in South Korea.",
@@ -15,7 +15,7 @@ window.ON_CASES_DATA_EN = [
   {
     id: "case-02",
     category: "fdi",
-    categoryLabel: "01. FDI & Corporate Setup",
+    categoryLabel: "FDI & Corporate Setup",
     badge: "STEP 01",
     title: "[Korea FDI Step 1] Foreign Investment Declaration & Capital Remittance Guide",
     summary: "Prior FDI declaration rule at a designated FX bank or KOTRA before wiring funds, KRW 100M+ FX buffer tips, and essential bank certificates.",
@@ -25,7 +25,7 @@ window.ON_CASES_DATA_EN = [
   {
     id: "case-03",
     category: "fdi",
-    categoryLabel: "01. FDI & Corporate Setup",
+    categoryLabel: "FDI & Corporate Setup",
     badge: "STEP 02",
     title: "[Korea FDI Step 2] Corporate Incorporation Registration & Business Licensing Guide",
     summary: "Drafting Articles of Incorporation, aligning statutory business objectives, Apostille & certified translation of foreign officer records, Seoul 3x registration tax, and office lease succession clause.",
@@ -35,7 +35,7 @@ window.ON_CASES_DATA_EN = [
   {
     id: "case-04",
     category: "fdi",
-    categoryLabel: "01. FDI & Corporate Setup",
+    categoryLabel: "FDI & Corporate Setup",
     badge: "STEP 03",
     title: "[Korea FDI Step 3] Business Registration & Capital FX Conversion Guide",
     summary: "District tax office business registration, opening a corporate operating account without an ARC, converting escrow capital into KRW, and securing the Certificate of Foreign Currency Purchase.",
@@ -45,7 +45,7 @@ window.ON_CASES_DATA_EN = [
   {
     id: "case-05",
     category: "fdi",
-    categoryLabel: "01. FDI & Corporate Setup",
+    categoryLabel: "FDI & Corporate Setup",
     badge: "STEP 04",
     title: "[Korea FDI Step 4] Foreign-Invested Enterprise (FIE) Registration Guide",
     summary: "Complying with the mandatory 30-day statutory window after capital settlement to obtain the FIE Registration Certificate—the #1 prerequisite for the D-8 investor visa.",
@@ -55,7 +55,7 @@ window.ON_CASES_DATA_EN = [
   {
     id: "case-06",
     category: "fdi",
-    categoryLabel: "01. FDI & Corporate Setup",
+    categoryLabel: "FDI & Corporate Setup",
     badge: "STEP 05 · FINAL",
     title: "[Korea FDI Step 5] D-8 Corporate Investment Visa Application & Status Change Guide",
     summary: "Applying for the D-8-1 Corporate Investment Visa via Change of Status or Visa Issuance Confirmation, proving source of funds, electronic tax invoice tracking, and office inspection prep.",
@@ -65,7 +65,7 @@ window.ON_CASES_DATA_EN = [
   {
     id: "case-26",
     category: "fdi",
-    categoryLabel: "01. FDI & Corporate Setup",
+    categoryLabel: "FDI & Corporate Setup",
     badge: "Market Entry Comparison",
     title: "[Korea Market Entry] 4 Entry Structures Compared: FDI Corp vs. Sole Proprietorship vs. Branch vs. Liaison Office",
     summary: "Compare revenue eligibility, capital/remittance benchmarks, visa alignment, and compliance risks across foreign-invested corporations, sole proprietorships, branches, and liaison offices.",
@@ -75,7 +75,7 @@ window.ON_CASES_DATA_EN = [
   {
     id: "case-27",
     category: "fdi",
-    categoryLabel: "01. FDI & Corporate Setup",
+    categoryLabel: "FDI & Corporate Setup",
     badge: "D-8-3 / D-9 Overview",
     title: "[Korea Sole Proprietorship & Visas] D-8-3 & D-9 Pre-Filing Overview",
     summary: "High-level overview of foreign-owned sole proprietorships in Korea and D-8-3 / D-9 visa screening risks before filing.",
@@ -85,7 +85,7 @@ window.ON_CASES_DATA_EN = [
   {
     id: "case-28",
     category: "fdi",
-    categoryLabel: "01. FDI & Corporate Setup",
+    categoryLabel: "FDI & Corporate Setup",
     badge: "Branch vs. Liaison",
     title: "[Branch vs. Liaison Office] Setup, Closure & Repatriation Overview",
     summary: "High-level comparison of Korean branch and liaison office setup, closure risks, and fund repatriation checkpoints.",
@@ -94,12 +94,12 @@ window.ON_CASES_DATA_EN = [
   },
 
   // ==========================================
-  // 02. Visa, Immigration & Nationality (case-07 ~ case-13)
+  // Visa, Immigration & Nationality (case-07 ~ case-13)
   // ==========================================
   {
     id: "case-07",
     category: "visa",
-    categoryLabel: "02. Visa, Immigration & Nationality",
+    categoryLabel: "Visa, Immigration & Nationality",
     badge: "Digital Nomad · F-1-D",
     title: "[Korea Digital Nomad Visa] F-1-D Workation Visa Eligibility, Income Rules & Regional Benefits",
     summary: "Eligibility for overseas remote workers and business owners, GNI per capita income thresholds by age and non-capital depopulated regions, and certified translation & visa filing.",
@@ -109,7 +109,7 @@ window.ON_CASES_DATA_EN = [
   {
     id: "case-08",
     category: "visa",
-    categoryLabel: "02. Visa, Immigration & Nationality",
+    categoryLabel: "Visa, Immigration & Nationality",
     badge: "Nationality · Dual Citizenship",
     title: "[Korean Nationality & Dual Citizenship] 7-Step Guide to Nationality Restoration at Age 65+",
     summary: "How overseas Koreans aged 65+ restore Korean nationality while retaining foreign citizenship via the Pledge Not to Exercise Foreign Nationality (외국국적불행사서약).",
@@ -119,7 +119,7 @@ window.ON_CASES_DATA_EN = [
   {
     id: "case-09",
     category: "visa",
-    categoryLabel: "02. Visa, Immigration & Nationality",
+    categoryLabel: "Visa, Immigration & Nationality",
     badge: "Skilled Worker · E-7-4R",
     title: "[Korea Skilled Worker Visa] E-7-4R Regional Specialized Visa Requirements & Employer Rules",
     summary: "Long-term residency pathway for E-9/E-10/H-2 workers in population-declining areas: income thresholds, KIIP/TOPIK Level 2 rules, regional governor recommendation, and employer quotas.",
@@ -129,7 +129,7 @@ window.ON_CASES_DATA_EN = [
   {
     id: "case-10",
     category: "visa",
-    categoryLabel: "02. Visa, Immigration & Nationality",
+    categoryLabel: "Visa, Immigration & Nationality",
     badge: "Entertainment · E-6 Visa",
     title: "[Korea Entertainment Visa] E-6 Visa Acquisition & Extension Checklist",
     summary: "Initial acquisition and extension checkpoints for musicians, models, and performers: KMRB Performance Recommendation Letters, withholding tax proof, and venue compliance.",
@@ -139,7 +139,7 @@ window.ON_CASES_DATA_EN = [
   {
     id: "case-11",
     category: "visa",
-    categoryLabel: "02. Visa, Immigration & Nationality",
+    categoryLabel: "Visa, Immigration & Nationality",
     badge: "Tech Startup · D-10-2 / D-8-4",
     title: "[Korea Tech Startup Visa] D-10-2 Incubation to D-8-4 Startup Visa Roadmap (OASIS Points)",
     summary: "Launching a tech startup in Korea without KRW 100M upfront capital: transitioning from D-10-2 preparation to D-8-4 Tech Startup Visa with 60+ OASIS points and IP filings.",
@@ -149,7 +149,7 @@ window.ON_CASES_DATA_EN = [
   {
     id: "case-12",
     category: "visa",
-    categoryLabel: "02. Visa, Immigration & Nationality",
+    categoryLabel: "Visa, Immigration & Nationality",
     badge: "Visa Dossier · Apostille",
     title: "[Korea Visa Document Guide] Apostille, Consular Legalization & Certified Translation for D-8 / D-10 Visas",
     summary: "How to authenticate and translate overseas diplomas, employment certificates, capital source proofs, and criminal background checks for Korean D-8 and D-10 visas.",
@@ -159,7 +159,7 @@ window.ON_CASES_DATA_EN = [
   {
     id: "case-13",
     category: "visa",
-    categoryLabel: "02. Visa, Immigration & Nationality",
+    categoryLabel: "Visa, Immigration & Nationality",
     badge: "Medical Visa · C-3-3 / G-1-10",
     title: "[Korea Medical Tourism Visa] Inviting Foreign Patients (C-3-3) & G-1-10 Long-Term Treatment Change",
     summary: "How MOHW-registered hospitals sponsor international patients via C-3-3 Visa Issuance Confirmation and handle in-country status changes to G-1-10 when recovery exceeds 90 days.",
@@ -168,12 +168,12 @@ window.ON_CASES_DATA_EN = [
   },
 
   // ==========================================
-  // 03. Corporate Permits & Licenses (case-14 ~ case-19)
+  // Corporate Permits & Licenses (case-14 ~ case-19)
   // ==========================================
   {
     id: "case-14",
     category: "permits",
-    categoryLabel: "03. Corporate Permits & Licenses",
+    categoryLabel: "Corporate Permits & Licenses",
     badge: "Tourism License · Travel Agency",
     title: "[Korea Travel Agency License] 3-Step Setup Guide for Foreign Founders (Visa, Capital & Office)",
     summary: "Follow the strict sequence of Visa (F-2/F-5/F-6/D-8) → Capital (KRW 50M or KRW 100M) → Commercial Office to register a General Travel Agency in South Korea.",
@@ -183,7 +183,7 @@ window.ON_CASES_DATA_EN = [
   {
     id: "case-15",
     category: "permits",
-    categoryLabel: "03. Corporate Permits & Licenses",
+    categoryLabel: "Corporate Permits & Licenses",
     badge: "Medical Devices · MFDS / NIDS",
     title: "[Medical Device Permit Case] MFDS Import Business License & Class I Product Notification (NIDS)",
     summary: "Completed case study securing both the MFDS Medical Device Import Business License and NIDS Class I Product Notification for imported reading glasses, plus 6 post-notification duties.",
@@ -193,7 +193,7 @@ window.ON_CASES_DATA_EN = [
   {
     id: "case-16",
     category: "permits",
-    categoryLabel: "03. Corporate Permits & Licenses",
+    categoryLabel: "Corporate Permits & Licenses",
     badge: "Imported Food · HACCP",
     title: "[Imported Food & Kimchi HACCP] 5-Step Roadmap for Overseas Factory Audit, Registration & Customs Clearance",
     summary: "5-step compliance workflow for imported cabbage kimchi: overseas plant MFDS registration, Korean HACCP audit, Imported Food Sales Business Registration, and 3-year renewal.",
@@ -203,7 +203,7 @@ window.ON_CASES_DATA_EN = [
   {
     id: "case-17",
     category: "permits",
-    categoryLabel: "03. Corporate Permits & Licenses",
+    categoryLabel: "Corporate Permits & Licenses",
     badge: "Factory Registration · Manufacturing",
     title: "[Korea Factory Registration] Under 500㎡ Small Factory Filing, Zoning, Environment & 4-Step Guide",
     summary: "Voluntary factory registration under 500㎡ for KONEPS public bids, KOSME funding, and conglomerate vendor registration, covering Building Register use, zoning, and environmental rules.",
@@ -213,7 +213,7 @@ window.ON_CASES_DATA_EN = [
   {
     id: "case-18",
     category: "permits",
-    categoryLabel: "03. Corporate Permits & Licenses",
+    categoryLabel: "Corporate Permits & Licenses",
     badge: "Corporate Certification · Tax Relief",
     title: "[Korea Venture Certification] 3-Year Corporate Tax Relief Window & 4 Application Types",
     summary: "Up to 50% corporate/income tax reduction and 75% acquisition tax cut within 3 years of founding, KODIT/KOTEC credit guarantees, and the 4 Venture Certification tracks.",
@@ -223,7 +223,7 @@ window.ON_CASES_DATA_EN = [
   {
     id: "case-19",
     category: "permits",
-    categoryLabel: "03. Corporate Permits & Licenses",
+    categoryLabel: "Corporate Permits & Licenses",
     badge: "R&D Center · KOITA Tax Credits",
     title: "[Korea R&D Center Registration] Corporate R&D Center vs. R&D Department (KOITA) & Tax Credits",
     summary: "Comparing KOITA Corporate R&D Center and R&D Department registration rules: researcher headcount (1+ vs. 2–10+), partition & 50㎡ space exemptions, and R&D tax deductions.",
@@ -232,12 +232,12 @@ window.ON_CASES_DATA_EN = [
   },
 
   // ==========================================
-  // 04. Certified Translation & Apostille (case-20 ~ case-25)
+  // Certified Translation & Apostille (case-20 ~ case-25)
   // ==========================================
   {
     id: "case-20",
     category: "translation",
-    categoryLabel: "04. Certified Translation & Apostille",
+    categoryLabel: "Certified Translation & Apostille",
     badge: "Canada IRCC · Certified Translation",
     title: "[Canada IRCC Certified Translation] Korean Detailed Basic, Family & Marriage Certificates Guide",
     summary: "Why Detailed (상세) versions of Basic, Family, and Marriage Relation Certificates plus a statutory Certificate of Translation are mandatory for Canadian Express Entry & Spousal Sponsorship.",
@@ -247,7 +247,7 @@ window.ON_CASES_DATA_EN = [
   {
     id: "case-21",
     category: "translation",
-    categoryLabel: "04. Certified Translation & Apostille",
+    categoryLabel: "Certified Translation & Apostille",
     badge: "China Court · Apostille in Korea",
     title: "[China Divorce Litigation] Korean Court & Civil Records Translation, Notarization & Apostille Guide",
     summary: "Preparing Korean passports, court divorce confirmations, and family records for Chinese court proceedings via legal translation, notarial proxy, and MOFA Apostille in Korea.",
@@ -257,7 +257,7 @@ window.ON_CASES_DATA_EN = [
   {
     id: "case-22",
     category: "translation",
-    categoryLabel: "04. Certified Translation & Apostille",
+    categoryLabel: "Certified Translation & Apostille",
     badge: "Consular Legalization · Thailand",
     title: "[Thailand Consular Legalization] Korean Marriage & Family Certificates Translation, MOFA & Thai Embassy Guide",
     summary: "4-stage diplomatic authentication chain for Thailand: certified English translation & notary proxy, Korean MOFA stamp, Royal Thai Embassy in Seoul legalization, and courier dispatch.",
@@ -267,7 +267,7 @@ window.ON_CASES_DATA_EN = [
   {
     id: "case-23",
     category: "translation",
-    categoryLabel: "04. Certified Translation & Apostille",
+    categoryLabel: "Certified Translation & Apostille",
     badge: "Birth Certificate · MOJ Apostille",
     title: "[Korean Birth Certificate Apostille] Notarial Proxy & MOJ Apostille for Foreign Children Born in Korea (Hungary Case)",
     summary: "Remote authentication of a Korean hospital birth certificate for Hungarian citizenship by descent, explaining Korean Notary Act translation rules and Ministry of Justice Apostille.",
@@ -277,7 +277,7 @@ window.ON_CASES_DATA_EN = [
   {
     id: "case-24",
     category: "translation",
-    categoryLabel: "04. Certified Translation & Apostille",
+    categoryLabel: "Certified Translation & Apostille",
     badge: "Civil Record Tracing · Apostille",
     title: "[Korean Family Record Tracing & Apostille] Removal Register (Jejeokdeungbon) Retrieval & Apostille for Portugal Visa",
     summary: "Tracing and obtaining a Korean Removal Register (Jejeokdeungbon) from abroad without knowing former registered domicile, followed by translation, notarization, and Apostille to Portugal.",
@@ -287,7 +287,7 @@ window.ON_CASES_DATA_EN = [
   {
     id: "case-25",
     category: "translation",
-    categoryLabel: "04. Certified Translation & Apostille",
+    categoryLabel: "Certified Translation & Apostille",
     badge: "US Visa · Legal Translation",
     title: "[US Spouse Visa Legal Translation] Urgent Non-Indictment Certificate (Suspension of Prosecution) Translation",
     summary: "Next-day certified English translation of a Korean Prosecutor's Non-Indictment Certificate using KLRI guidelines and U.S. legal terminology for a US Embassy CR-1/IR-1 interview.",

@@ -3,7 +3,7 @@
 // 새 칼럼 추가 시 아래 배열에 항목을 추가하면 목록·페이지네이션·통합검색에 자동 반영됩니다.
 // =========================================================================
 window.ON_CASES_DATA = [
-  // 01. 외국인 투자법인 · 비자 (case-01 ~ case-06)
+  // 외국인 투자법인 · 비자 (case-01 ~ case-06)
   {
     id: "case-01",
     category: "visa",
@@ -65,7 +65,7 @@ window.ON_CASES_DATA = [
     keywords: "D8비자 사증발급인정서 체류자격변경 자금출처 사업계획서 동반가족 F3"
   },
 
-  // 02. 의료분야 · 각종 인허가 (case-07 ~ case-12)
+  // 의료분야 · 각종 인허가 (case-07 ~ case-12)
   {
     id: "case-07",
     category: "license",
@@ -127,7 +127,7 @@ window.ON_CASES_DATA = [
     keywords: "외국인환자유치기관 성형외과 피부과 유치의료기관등록 배상책임보험"
   },
 
-  // 03. 행정처분 · 군인징계 (case-13 ~ case-18)
+  // 행정처분 · 군인징계 (case-13 ~ case-18)
   {
     id: "case-13",
     category: "military",
@@ -189,7 +189,7 @@ window.ON_CASES_DATA = [
     keywords: "건축법위반 무단용도변경 시정명령사전통지 의견제출서 위반건축물 이행강제금 행정심판"
   },
 
-  // 04. 행정 · 법률 번역 · 인증 (case-19 ~ case-24)
+  // 행정 · 법률 번역 · 인증 (case-19 ~ case-24)
   {
     id: "case-19",
     category: "translation",

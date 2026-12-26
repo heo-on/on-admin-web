@@ -2,7 +2,7 @@
 // 필요한 설정: Pages > Settings > Variables and Secrets 의 비밀값 EMAIL_API_TOKEN (Email Sending: Edit)
 const ACCOUNT = '5c80ce8d1aac785d5df14d282e3e9b71';
 const FROM = { address: 'inquiry@form.on-admin.com', name: '온:ON 웹문의' };
-const TO = 'heoon2506@gmail.com';
+const TO = 'on@on-admin.com'; // 이 주소로 받아야 Gmail이 on@on-admin.com으로 답장함
 const LANG = { ko: '국문', en: '영어', 'zh-CN': '중국어', ja: '일본어' };
 const FIELDS = [
   ['name', '이름·회사명', 100, true],

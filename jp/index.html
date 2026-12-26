@@ -148,6 +148,7 @@
       "availableLanguage": ["Japanese", "Korean", "English", "Chinese"]
     }
     </script>
+    <link rel="stylesheet" href="/site.css">
 </head>
 <body class="bg-slate-50 text-slate-800 font-sans antialiased">
 
@@ -159,10 +160,11 @@
                 <span id="site-name" class="text-sm md:text-base font-bold text-slate-900 leading-tight">公認翻訳および行政書士事務所 ON:ON<span lang="en" class="block mt-0.5 text-[10px] md:text-[11px] font-medium tracking-tight text-slate-500">Certified Public Translation &amp; Administrative Attorneys Office ON:ON</span></span>
             </a>
             <nav aria-label="メインメニュー" id="main-nav" class="order-3 min-[1440px]:order-2 w-full min-[1440px]:w-auto min-[1440px]:ml-auto flex gap-5 overflow-x-auto text-sm font-medium text-slate-600">
-                <a href="/jp/about" class="nav-link flex-shrink-0 whitespace-nowrap py-1 transition hover:text-brand">事務所概要</a>
+                <a href="#about" class="nav-link flex-shrink-0 whitespace-nowrap py-1 transition hover:text-brand">代表紹介</a>
                 <a href="#services" id="link-services" class="nav-link flex-shrink-0 whitespace-nowrap py-1 transition hover:text-brand">業務分野</a>
                 <a href="/jp/cases" class="nav-link flex-shrink-0 whitespace-nowrap py-1 transition hover:text-brand">実務ガイド・事例</a>
                 <a href="/jp/faq" class="nav-link flex-shrink-0 whitespace-nowrap py-1 transition hover:text-brand">よくある質問</a>
+                <a href="#location" class="nav-link flex-shrink-0 whitespace-nowrap py-1 transition hover:text-brand">アクセス</a>
             </nav>
             <div class="order-2 min-[1440px]:order-3 ml-auto min-[1440px]:ml-0 flex items-center gap-1.5 md:gap-2 flex-shrink-0">
                 <button onclick="openGlobalSearch()" type="button" title="検索 (Ctrl+K)" aria-label="検索" class="h-9 px-2.5 flex items-center gap-1.5 rounded-lg border border-slate-200 bg-slate-50 hover:border-brand text-brand transition">
@@ -185,14 +187,11 @@
     </header>
 
     <!-- 2. Hero Section -->
-    <section class="relative py-28 md:py-36 px-6 overflow-hidden bg-cover bg-center border-b border-slate-200" style="background-image: url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=2000&q=80');">
-        <div class="absolute inset-0 bg-slate-50/90 backdrop-blur-[1px]"></div>
-        <div class="relative max-w-5xl mx-auto text-center">
-            <span class="inline-block bg-brand/10 border border-brand/20 text-brand text-xs md:text-sm font-bold px-4 py-1.5 rounded-full mb-6">韓国法務部正式登録機関 · 公認翻訳および行政書士事務所 ON:ON</span>
-            <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold tracking-tight text-slate-900 mb-6">韓国ビジネスの成功を力強くサポート<br>Turn On Your Success in <span class="text-brand">Korea</span></h1>
-            <p class="text-slate-600 text-base md:text-lg max-w-2xl mx-auto mb-10 leading-relaxed font-normal">
-                日系企業・グローバル企業・外国人投資家および個人のお客様へ、韓国外資法人設立(FDI)、出入国ビザ、企業許認可、法定公認翻訳およびアポスティーユまで包括的な法務行政ソリューションをワンストップで提供いたします。
-            </p>
+    <section class="photo-home p-seoul py-20 md:py-28 px-6 border-b border-slate-200">
+        <div class="max-w-5xl mx-auto text-center">
+            <span class="inline-block bg-white/80 border border-brand/20 text-brand text-xs md:text-sm font-bold px-4 py-1.5 rounded-full mb-6">韓国法務部登録 出入国業務代行機関</span>
+            <h1 class="text-3xl md:text-5xl font-extrabold tracking-tight leading-tight text-slate-900 mb-6"><span class="text-brand">韓国</span>での会社設立・許認可・書類認証</h1>
+            <p class="text-slate-700 text-base md:text-lg max-w-3xl mx-auto mb-10 leading-relaxed">海外の企業や起業家の皆さまの韓国法人設立、事業の許認可、公認翻訳とアポスティーユ取得をお手伝いします。</p>
             <div class="flex flex-col sm:flex-row justify-center gap-4">
                 <a href="/jp/inquiry" class="bg-brand hover:bg-brand-hover text-white font-bold px-7 py-3.5 rounded-lg shadow-md transition text-center">個別相談を予約する</a>
                 <a href="#services" class="bg-white hover:bg-slate-100 text-slate-700 border border-slate-300 font-semibold px-7 py-3.5 rounded-lg shadow-sm transition text-center">業務分野を見る</a>
@@ -200,17 +199,24 @@
         </div>
     </section>
 
-    <!-- 3. Statutory Authority Notice -->
-    <section class="pt-16 px-6 max-w-7xl mx-auto">
-        <div class="bg-blue-50/80 border border-blue-200 rounded-2xl p-6 md:p-8 shadow-sm">
-            <div class="flex items-start gap-4">
-                <div class="p-2.5 bg-brand text-white rounded-xl font-bold text-lg flex-shrink-0 mt-0.5 shadow-sm">⚖️</div>
-                <div>
-                    <h3 class="text-base md:text-lg font-bold text-slate-900 mb-1.5">大韓民国『行政士法』に基づく法定行政代理資格</h3>
-                    <p class="text-xs md:text-sm text-slate-600 leading-relaxed">
-                        大韓民国行政士法に基づき、韓国の各省庁・裁判所・出入国管理事務所に提出する公式な行政書類の作成・代理・提出および法定翻訳確認証明書の発行は、国家資格を保有する正規の行政書士（行政士）のみに法的に認められています。正規の専門代理人と連携し、韓国での事業と在留資格を確実にお守りください。
-                    </p>
-                </div>
+    <!-- 대표 소개 -->
+    <section id="about" class="bg-white border-b border-slate-200 scroll-mt-40 min-[1440px]:scroll-mt-20">
+        <div class="max-w-6xl mx-auto px-6 py-16 md:py-20 grid grid-cols-1 md:grid-cols-12 gap-10 lg:gap-16 items-center">
+            <div class="md:col-span-5 lg:col-span-4">
+                <img src="/profile-2026.jpg" width="390" height="535" alt="代表行政書士 許熅" class="w-full max-w-[340px] mx-auto rounded-2xl object-cover shadow-lg">
+            </div>
+            <div class="md:col-span-7 lg:col-span-8">
+                <p class="text-brand font-bold text-sm mb-2">代表行政書士</p>
+                <h2 class="text-3xl md:text-4xl font-extrabold text-slate-900 mb-5">許熅 <span class="text-lg font-medium text-slate-500 ml-1">Heo On</span></h2>
+                <p class="text-xl md:text-2xl font-bold text-slate-900 leading-snug mb-5">韓国での会社設立から許認可、<br>書類の認証まで、ひとつの事務所で。</p>
+                <p class="text-slate-600 leading-relaxed mb-7 max-w-2xl">ソウルの行政書士（韓国行政士）、許熅です。外国人投資法人の設立、事業の許認可、公認翻訳、韓国アポスティーユの取得代行まで、海外の企業や起業家の皆さまをお手伝いします。必要な書類と進め方を、はじめに分かりやすくご説明します。</p>
+                <ul class="grid lg:grid-cols-2 gap-x-8 gap-y-3 text-sm md:text-base text-slate-700 border-t border-slate-200 pt-6 mb-8">
+                    <li>韓国法務部登録 出入国業務代行機関</li>
+                    <li>一般行政士・外国語翻訳行政士</li>
+                    <li>元韓国陸軍将校（人事担当）</li>
+                    <li>大韓行政士会 正会員</li>
+                </ul>
+                <a href="/jp/inquiry" class="inline-block bg-brand hover:bg-brand-hover text-white font-bold px-6 py-3 rounded-lg shadow-sm transition text-center">相談を予約する</a>
             </div>
         </div>
     </section>
@@ -224,32 +230,43 @@
         
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
             <a href="/jp/service1" class="block bg-white p-8 rounded-2xl border border-slate-200 hover:border-brand hover:shadow-xl transition duration-300 group cursor-pointer flex flex-col">
-                <div class="w-12 h-12 bg-brand-light text-brand rounded-xl flex items-center justify-center font-bold text-xl mb-6 group-hover:bg-brand group-hover:text-white transition">01</div>
                 <h3 class="text-lg font-bold text-slate-900 mb-3">外資法人設立・FDI</h3>
                 <p class="text-slate-600 text-sm leading-relaxed mb-6 flex-grow">外国人直接投資(FDI)事前申告、外国人投資企業法人設立、韓国支店・連絡事務所設置、および D-7/D-8/D-9 企業投資ビザ代理。</p>
                 <span class="text-brand text-sm font-semibold flex items-center gap-1 group-hover:underline mt-auto">詳しく見る &rarr;</span>
             </a>
             
-            <a href="/jp/service2" class="block bg-white p-8 rounded-2xl border border-slate-200 hover:border-brand hover:shadow-xl transition duration-300 group cursor-pointer flex flex-col">
-                <div class="w-12 h-12 bg-brand-light text-brand rounded-xl flex items-center justify-center font-bold text-xl mb-6 group-hover:bg-brand group-hover:text-white transition">02</div>
-                <h3 class="text-lg font-bold text-slate-900 mb-3">ビザ・出入国・国籍</h3>
-                <p class="text-slate-600 text-sm leading-relaxed mb-6 flex-grow">E-7 専門人材就労ビザ、F-1-D デジタルノマドビザ、F-5 永住権、満65歳以上在外同胞の韓国国籍回復および複数国籍申告。</p>
-                <span class="text-brand text-sm font-semibold flex items-center gap-1 group-hover:underline mt-auto">詳しく見る &rarr;</span>
-            </a>
-            
             <a href="/jp/service3" class="block bg-white p-8 rounded-2xl border border-slate-200 hover:border-brand hover:shadow-xl transition duration-300 group cursor-pointer flex flex-col">
-                <div class="w-12 h-12 bg-brand-light text-brand rounded-xl flex items-center justify-center font-bold text-xl mb-6 group-hover:bg-brand group-hover:text-white transition">03</div>
                 <h3 class="text-lg font-bold text-slate-900 mb-3">企業許認可・営業ライセンス</h3>
                 <p class="text-slate-600 text-sm leading-relaxed mb-6 flex-grow">500㎡未満工場登録、輸入食品・キムチ HACCP認証、KC安全認証、食薬処医療機器輸入業許可(MFDS)および総合旅行業登録。</p>
                 <span class="text-brand text-sm font-semibold flex items-center gap-1 group-hover:underline mt-auto">詳しく見る &rarr;</span>
             </a>
             
             <a href="/jp/service4" class="block bg-white p-8 rounded-2xl border border-slate-200 hover:border-brand hover:shadow-xl transition duration-300 group cursor-pointer flex flex-col">
-                <div class="w-12 h-12 bg-brand-light text-brand rounded-xl flex items-center justify-center font-bold text-xl mb-6 group-hover:bg-brand group-hover:text-white transition">04</div>
                 <h3 class="text-lg font-bold text-slate-900 mb-3">公認翻訳確認・アポスティーユ</h3>
                 <p class="text-slate-600 text-sm leading-relaxed mb-6 flex-grow">行政書士法第20条に基づく法定『翻訳確認証明書』発行、韓国外交部・法務部アポスティーユ、および駐韓外国大使館の領事認証代行。</p>
                 <span class="text-brand text-sm font-semibold flex items-center gap-1 group-hover:underline mt-auto">詳しく見る &rarr;</span>
             </a>
+            
+            <a href="/jp/service2" class="block bg-white p-8 rounded-2xl border border-slate-200 hover:border-brand hover:shadow-xl transition duration-300 group cursor-pointer flex flex-col">
+                <h3 class="text-lg font-bold text-slate-900 mb-3">ビザ・出入国・国籍</h3>
+                <p class="text-slate-600 text-sm leading-relaxed mb-6 flex-grow">E-7 専門人材就労ビザ、F-1-D デジタルノマドビザ、F-5 永住権、満65歳以上在外同胞の韓国国籍回復および複数国籍申告。</p>
+                <span class="text-brand text-sm font-semibold flex items-center gap-1 group-hover:underline mt-auto">詳しく見る &rarr;</span>
+            </a>
+        </div>
+    </section>
+
+    <!-- 3. Statutory Authority Notice -->
+    <section class="px-6 max-w-7xl mx-auto">
+        <div class="bg-blue-50/80 border border-blue-200 rounded-2xl p-6 md:p-8 shadow-sm">
+            <div class="flex items-start gap-4">
+                <div class="p-2.5 bg-brand text-white rounded-xl font-bold text-lg flex-shrink-0 mt-0.5 shadow-sm">⚖️</div>
+                <div>
+                    <h3 class="text-base md:text-lg font-bold text-slate-900 mb-1.5">大韓民国『行政士法』に基づく法定行政代理資格</h3>
+                    <p class="text-xs md:text-sm text-slate-600 leading-relaxed">
+                        大韓民国行政士法に基づき、韓国の各省庁・裁判所・出入国管理事務所に提出する公式な行政書類の作成・代理・提出および法定翻訳確認証明書の発行は、国家資格を保有する正規の行政書士（行政士）のみに法的に認められています。正規の専門代理人と連携し、韓国での事業と在留資格を確実にお守りください。
+                    </p>
+                </div>
+            </div>
         </div>
     </section>
 
@@ -313,7 +330,7 @@
                     <span class="text-brand font-bold text-sm tracking-widest uppercase">Success Stories &amp; Guides</span>
                     <h2 class="text-2xl md:text-3xl font-bold text-slate-900 mt-1">最新の実務ガイド・成功事例</h2>
                 </div>
-                <a href="/jp/cases" class="text-brand font-semibold text-sm hover:underline mt-2 md:mt-0 flex items-center gap-1">全25件の実務ガイド・事例を見る <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg></a>
+                <a href="/jp/cases" class="text-brand font-semibold text-sm hover:underline mt-2 md:mt-0 flex items-center gap-1">実務ガイド・事例をすべて見る <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg></a>
             </div>
 
             <div id="blogger-cases-container" class="grid grid-cols-1 gap-6">
@@ -369,6 +386,27 @@
                     </div>
                     <span class="text-xs sm:text-sm font-bold text-slate-700 leading-tight block w-full">TikTok</span>
                 </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 오시는 길 -->
+    <section id="location" class="bg-white border-t border-slate-200 scroll-mt-40 min-[1440px]:scroll-mt-20">
+        <div class="max-w-7xl mx-auto px-6 py-16 md:py-20">
+            <h2 class="text-2xl md:text-3xl font-bold text-slate-900 mb-8">アクセス</h2>
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-stretch">
+                <div class="lg:col-span-7 h-72 md:h-96 lg:h-auto lg:min-h-[400px] bg-slate-100 rounded-2xl border border-slate-200 overflow-hidden">
+                    <iframe title="事務所の地図" src="https://maps.google.com/maps?q=37.5592736391913,126.826136981493&hl=ja&z=17&output=embed" class="w-full h-full border-0" allowfullscreen loading="lazy"></iframe>
+                </div>
+                <div class="lg:col-span-5 flex flex-col justify-center">
+                    <dl class="divide-y divide-slate-200 text-slate-600">
+                        <div class="pb-5"><dt class="font-bold text-slate-900 mb-1">住所</dt><dd>ソウル特別市江西区空港大路168<br>麻谷747タワー 813号（郵便番号07807）</dd></div>
+                        <div class="py-5"><dt class="font-bold text-slate-900 mb-1">地下鉄</dt><dd>5号線 麻谷駅6番出口から徒歩1分</dd></div>
+                        <div class="py-5"><dt class="font-bold text-slate-900 mb-1">駐車場</dt><dd>ビル地下駐車場をご利用いただけます（ご予約の方は無料登録）</dd></div>
+                        <div class="pt-5"><dt class="font-bold text-slate-900 mb-1">電話</dt><dd><a href="tel:+821096588864" class="text-2xl font-extrabold text-brand">+82-10-9658-8864</a></dd></div>
+                    </dl>
+                    <a href="/jp/inquiry" class="mt-8 bg-brand hover:bg-brand-hover text-white font-bold px-6 py-3.5 rounded-lg shadow-sm transition text-center">相談を予約する</a>
+                </div>
             </div>
         </div>
     </section>

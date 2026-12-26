@@ -152,6 +152,7 @@
       "availableLanguage": ["English", "Korean", "Chinese", "Japanese"]
     }
     </script>
+    <link rel="stylesheet" href="/site.css">
 </head>
 <body class="bg-slate-50 text-slate-800 font-sans antialiased">
 
@@ -164,10 +165,11 @@
                 <span id="site-name" class="text-sm md:text-base font-bold text-slate-900 leading-tight">Certified Public Translation &amp;<br class="min-[1440px]:hidden"> Administrative Attorneys Office ON:ON</span>
             </a>
             <nav aria-label="Main menu" id="main-nav" class="order-3 min-[1440px]:order-2 w-full min-[1440px]:w-auto min-[1440px]:ml-auto flex gap-5 overflow-x-auto text-sm font-medium text-slate-600">
-                <a href="/en/about" class="nav-link flex-shrink-0 whitespace-nowrap py-1 transition hover:text-brand">About Us</a>
+                <a href="#about" class="nav-link flex-shrink-0 whitespace-nowrap py-1 transition hover:text-brand">About</a>
                 <a href="#services" id="link-services" class="nav-link flex-shrink-0 whitespace-nowrap py-1 transition hover:text-brand">Services</a>
                 <a href="/en/cases" class="nav-link flex-shrink-0 whitespace-nowrap py-1 transition hover:text-brand">Case Studies</a>
                 <a href="/en/faq" class="nav-link flex-shrink-0 whitespace-nowrap py-1 transition hover:text-brand">FAQ</a>
+                <a href="#location" class="nav-link flex-shrink-0 whitespace-nowrap py-1 transition hover:text-brand">Location</a>
             </nav>
             <div class="order-2 min-[1440px]:order-3 ml-auto min-[1440px]:ml-0 flex items-center gap-1.5 md:gap-2 flex-shrink-0">
                 <button onclick="openGlobalSearch()" type="button" title="Search (Ctrl+K)" aria-label="Search" class="h-9 px-2.5 flex items-center gap-1.5 rounded-lg border border-slate-200 bg-slate-50 hover:border-brand text-brand transition">
@@ -190,14 +192,11 @@
     </header>
 
     <!-- 2. Hero Section -->
-    <section class="relative py-28 md:py-36 px-6 overflow-hidden bg-cover bg-center border-b border-slate-200" style="background-image: url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=2000&q=80');">
-        <div class="absolute inset-0 bg-slate-50/90 backdrop-blur-[1px]"></div>
-        <div class="relative max-w-5xl mx-auto text-center">
-            <span class="inline-block bg-brand/10 border border-brand/20 text-brand text-xs md:text-sm font-bold px-4 py-1.5 rounded-full mb-6">Registered with Ministry of Justice · Office ON:ON</span>
-            <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold tracking-tight text-slate-900 mb-6">Turn On Your Success in <span class="text-brand">Korea</span></h1>
-            <p class="text-slate-600 text-base md:text-lg max-w-2xl mx-auto mb-10 leading-relaxed font-normal">
-                Comprehensive legal and administrative solutions for global enterprises, foreign investors, and international residents. Specializing in FDI company incorporation, immigration visas, corporate permits, and certified legal translation &amp; Apostille.
-            </p>
+    <section class="photo-home p-seoul py-20 md:py-28 px-6 border-b border-slate-200">
+        <div class="max-w-5xl mx-auto text-center">
+            <span class="inline-block bg-white/80 border border-brand/20 text-brand text-xs md:text-sm font-bold px-4 py-1.5 rounded-full mb-6">Registered with Korea's Ministry of Justice</span>
+            <h1 class="text-3xl md:text-5xl font-extrabold tracking-tight leading-tight text-slate-900 mb-6">Company setup, permits and certified documents in <span class="text-brand">Korea</span></h1>
+            <p class="text-slate-700 text-base md:text-lg max-w-3xl mx-auto mb-10 leading-relaxed">We help overseas founders and companies incorporate in Korea, obtain business permits, and prepare certified translations and Korean apostilles.</p>
             <div class="flex flex-col sm:flex-row justify-center gap-4">
                 <a href="/en/inquiry" class="bg-brand hover:bg-brand-hover text-white font-bold px-7 py-3.5 rounded-lg shadow-md transition text-center">Book Consultation</a>
                 <a href="#services" class="bg-white hover:bg-slate-100 text-slate-700 border border-slate-300 font-semibold px-7 py-3.5 rounded-lg shadow-sm transition text-center">Explore Services</a>
@@ -205,17 +204,24 @@
         </div>
     </section>
 
-    <!-- 3. Statutory Authority Notice -->
-    <section class="pt-16 px-6 max-w-7xl mx-auto">
-        <div class="bg-blue-50/80 border border-blue-200 rounded-2xl p-6 md:p-8 shadow-sm">
-            <div class="flex items-start gap-4">
-                <div class="p-2.5 bg-brand text-white rounded-xl font-bold text-lg flex-shrink-0 mt-0.5 shadow-sm">⚖️</div>
-                <div>
-                    <h3 class="text-base md:text-lg font-bold text-slate-900 mb-1.5">Statutory Administrative Attorney Legal Representation</h3>
-                    <p class="text-xs md:text-sm text-slate-600 leading-relaxed">
-                        Under the Administrative Scrivener Act of the Republic of Korea, only licensed Administrative Attorneys are legally authorized to prepare and submit official administrative petitions, corporate filings, and visa documents to government ministries. Ensure your Korean business and legal status are fully protected by working with licensed legal counsel.
-                    </p>
-                </div>
+    <!-- 대표 소개 -->
+    <section id="about" class="bg-white border-b border-slate-200 scroll-mt-40 min-[1440px]:scroll-mt-20">
+        <div class="max-w-6xl mx-auto px-6 py-16 md:py-20 grid grid-cols-1 md:grid-cols-12 gap-10 lg:gap-16 items-center">
+            <div class="md:col-span-5 lg:col-span-4">
+                <img src="/profile-2026.jpg" width="390" height="535" alt="Heo On, administrative attorney" class="w-full max-w-[340px] mx-auto rounded-2xl object-cover shadow-lg">
+            </div>
+            <div class="md:col-span-7 lg:col-span-8">
+                <p class="text-brand font-bold text-sm mb-2">Administrative Attorney</p>
+                <h2 class="text-3xl md:text-4xl font-extrabold text-slate-900 mb-5">Heo On <span class="text-lg font-medium text-slate-500 ml-1">許熅</span></h2>
+                <p class="text-xl md:text-2xl font-bold text-slate-900 leading-snug mb-5">Set up in Korea with one office handling the paperwork.</p>
+                <p class="text-slate-600 leading-relaxed mb-7 max-w-2xl">I'm Heo On, a licensed administrative attorney in Seoul. My office helps overseas founders and companies register a business in Korea, obtain the permits they need, and prepare certified translations and Korean apostilles. You'll know what is required, and in what order, before you commit.</p>
+                <ul class="grid lg:grid-cols-2 gap-x-8 gap-y-3 text-sm md:text-base text-slate-700 border-t border-slate-200 pt-6 mb-8">
+                    <li>Immigration agency registered with Korea's Ministry of Justice</li>
+                    <li>Licensed in general administrative affairs and foreign-language translation</li>
+                    <li>Former Republic of Korea Army officer (personnel)</li>
+                    <li>Member, Korea Association of Administrative Attorneys</li>
+                </ul>
+                <a href="/en/inquiry" class="inline-block bg-brand hover:bg-brand-hover text-white font-bold px-6 py-3 rounded-lg shadow-sm transition text-center">Book a consultation</a>
             </div>
         </div>
     </section>
@@ -229,32 +235,43 @@
         
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
             <a href="/en/service1" class="block bg-white p-8 rounded-2xl border border-slate-200 hover:border-brand hover:shadow-xl transition duration-300 group cursor-pointer flex flex-col">
-                <div class="w-12 h-12 bg-brand-light text-brand rounded-xl flex items-center justify-center font-bold text-xl mb-6 group-hover:bg-brand group-hover:text-white transition">01</div>
                 <h3 class="text-lg font-bold text-slate-900 mb-3">FDI &amp; Corporate Setup</h3>
                 <p class="text-slate-600 text-sm leading-relaxed mb-6 flex-grow">Foreign Direct Investment (FDI) declaration, foreign-invested enterprise incorporation, branch office setup, and D-7/D-8/D-9 corporate investment visas.</p>
                 <span class="text-brand text-sm font-semibold flex items-center gap-1 group-hover:underline mt-auto">Learn More &rarr;</span>
             </a>
             
-            <a href="/en/service2" class="block bg-white p-8 rounded-2xl border border-slate-200 hover:border-brand hover:shadow-xl transition duration-300 group cursor-pointer flex flex-col">
-                <div class="w-12 h-12 bg-brand-light text-brand rounded-xl flex items-center justify-center font-bold text-xl mb-6 group-hover:bg-brand group-hover:text-white transition">02</div>
-                <h3 class="text-lg font-bold text-slate-900 mb-3">Visa, Immigration &amp; Nationality</h3>
-                <p class="text-slate-600 text-sm leading-relaxed mb-6 flex-grow">E-7 professional employment visas, F-1-D digital nomad visas, F-5 permanent residency, dual nationality declaration, and restoration of Korean citizenship.</p>
-                <span class="text-brand text-sm font-semibold flex items-center gap-1 group-hover:underline mt-auto">Learn More &rarr;</span>
-            </a>
-            
             <a href="/en/service3" class="block bg-white p-8 rounded-2xl border border-slate-200 hover:border-brand hover:shadow-xl transition duration-300 group cursor-pointer flex flex-col">
-                <div class="w-12 h-12 bg-brand-light text-brand rounded-xl flex items-center justify-center font-bold text-xl mb-6 group-hover:bg-brand group-hover:text-white transition">03</div>
                 <h3 class="text-lg font-bold text-slate-900 mb-3">Corporate Permits &amp; Licenses</h3>
                 <p class="text-slate-600 text-sm leading-relaxed mb-6 flex-grow">Factory registration, imported food &amp; Kimchi HACCP certification, KC safety certification, medical device import &amp; sales licenses (MFDS), and travel agency permits.</p>
                 <span class="text-brand text-sm font-semibold flex items-center gap-1 group-hover:underline mt-auto">Learn More &rarr;</span>
             </a>
             
             <a href="/en/service4" class="block bg-white p-8 rounded-2xl border border-slate-200 hover:border-brand hover:shadow-xl transition duration-300 group cursor-pointer flex flex-col">
-                <div class="w-12 h-12 bg-brand-light text-brand rounded-xl flex items-center justify-center font-bold text-xl mb-6 group-hover:bg-brand group-hover:text-white transition">04</div>
                 <h3 class="text-lg font-bold text-slate-900 mb-3">Certified Translation &amp; Apostille</h3>
                 <p class="text-slate-600 text-sm leading-relaxed mb-6 flex-grow">Issuance of statutory Certificates of Translation Confirmation, Ministry of Foreign Affairs (MOFA) Hague Apostille, and embassy consular legalization.</p>
                 <span class="text-brand text-sm font-semibold flex items-center gap-1 group-hover:underline mt-auto">Learn More &rarr;</span>
             </a>
+            
+            <a href="/en/service2" class="block bg-white p-8 rounded-2xl border border-slate-200 hover:border-brand hover:shadow-xl transition duration-300 group cursor-pointer flex flex-col">
+                <h3 class="text-lg font-bold text-slate-900 mb-3">Visa, Immigration &amp; Nationality</h3>
+                <p class="text-slate-600 text-sm leading-relaxed mb-6 flex-grow">E-7 professional employment visas, F-1-D digital nomad visas, F-5 permanent residency, dual nationality declaration, and restoration of Korean citizenship.</p>
+                <span class="text-brand text-sm font-semibold flex items-center gap-1 group-hover:underline mt-auto">Learn More &rarr;</span>
+            </a>
+        </div>
+    </section>
+
+    <!-- 3. Statutory Authority Notice -->
+    <section class="px-6 max-w-7xl mx-auto">
+        <div class="bg-blue-50/80 border border-blue-200 rounded-2xl p-6 md:p-8 shadow-sm">
+            <div class="flex items-start gap-4">
+                <div class="p-2.5 bg-brand text-white rounded-xl font-bold text-lg flex-shrink-0 mt-0.5 shadow-sm">⚖️</div>
+                <div>
+                    <h3 class="text-base md:text-lg font-bold text-slate-900 mb-1.5">Statutory Administrative Attorney Legal Representation</h3>
+                    <p class="text-xs md:text-sm text-slate-600 leading-relaxed">
+                        Under the Administrative Scrivener Act of the Republic of Korea, only licensed Administrative Attorneys are legally authorized to prepare and submit official administrative petitions, corporate filings, and visa documents to government ministries. Ensure your Korean business and legal status are fully protected by working with licensed legal counsel.
+                    </p>
+                </div>
+            </div>
         </div>
     </section>
 
@@ -318,7 +335,7 @@
                     <span class="text-brand font-bold text-sm tracking-widest uppercase">Success Stories &amp; Guides</span>
                     <h2 class="text-2xl md:text-3xl font-bold text-slate-900 mt-1">Recent Case Studies</h2>
                 </div>
-                <a href="/en/cases" class="text-brand font-semibold text-sm hover:underline mt-2 md:mt-0 flex items-center gap-1">View All 25 Guides &amp; Cases <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg></a>
+                <a href="/en/cases" class="text-brand font-semibold text-sm hover:underline mt-2 md:mt-0 flex items-center gap-1">View all guides &amp; cases <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg></a>
             </div>
 
             <div id="blogger-cases-container" class="grid grid-cols-1 gap-6">
@@ -351,6 +368,27 @@
                     </div>
                     <span class="text-xs sm:text-sm font-bold text-slate-700 leading-tight block w-full">TikTok</span>
                 </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 오시는 길 -->
+    <section id="location" class="bg-white border-t border-slate-200 scroll-mt-40 min-[1440px]:scroll-mt-20">
+        <div class="max-w-7xl mx-auto px-6 py-16 md:py-20">
+            <h2 class="text-2xl md:text-3xl font-bold text-slate-900 mb-8">Office location</h2>
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-stretch">
+                <div class="lg:col-span-7 h-72 md:h-96 lg:h-auto lg:min-h-[400px] bg-slate-100 rounded-2xl border border-slate-200 overflow-hidden">
+                    <iframe title="Map of Office ON:ON" src="https://maps.google.com/maps?q=37.5592736391913,126.826136981493&hl=en&z=17&output=embed" class="w-full h-full border-0" allowfullscreen loading="lazy"></iframe>
+                </div>
+                <div class="lg:col-span-5 flex flex-col justify-center">
+                    <dl class="divide-y divide-slate-200 text-slate-600">
+                        <div class="pb-5"><dt class="font-bold text-slate-900 mb-1">Address</dt><dd>Room 813, Magok 747 Tower, 168 Gonghang-daero<br>Gangseo-gu, Seoul 07807, Republic of Korea</dd></div>
+                        <div class="py-5"><dt class="font-bold text-slate-900 mb-1">Subway</dt><dd>Magok Station (Line 5), Exit 6. 1-minute walk.</dd></div>
+                        <div class="py-5"><dt class="font-bold text-slate-900 mb-1">Parking</dt><dd>Underground parking in the building, free for visitors with an appointment.</dd></div>
+                        <div class="pt-5"><dt class="font-bold text-slate-900 mb-1">Phone</dt><dd><a href="tel:+821096588864" class="text-2xl font-extrabold text-brand">+82-10-9658-8864</a></dd></div>
+                    </dl>
+                    <a href="/en/inquiry" class="mt-8 bg-brand hover:bg-brand-hover text-white font-bold px-6 py-3.5 rounded-lg shadow-sm transition text-center">Book a consultation</a>
+                </div>
             </div>
         </div>
     </section>

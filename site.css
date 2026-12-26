@@ -1,0 +1,27 @@
+/* 모든 페이지 공용 스타일 */
+/* 상단 배경 사진: 글씨가 또렷하도록 색을 덮어 은은하게만 비침 */
+.photo-top, .photo-home, .photo-article { background-size: cover; background-position: center; }
+.photo-top.p-city { background-image: linear-gradient(rgba(0,32,160,.84), rgba(0,32,160,.84)), url(/img/city.jpg); }
+.photo-home.p-city { background-image: linear-gradient(rgba(248,250,252,.86), rgba(248,250,252,.86)), url(/img/city.jpg); }
+.photo-article.p-city { background-image: linear-gradient(rgba(255,255,255,.88), rgba(255,255,255,.95)), url(/img/city.jpg); }
+.photo-top.p-docs { background-image: linear-gradient(rgba(0,32,160,.84), rgba(0,32,160,.84)), url(/img/docs.jpg); }
+.photo-home.p-docs { background-image: linear-gradient(rgba(248,250,252,.86), rgba(248,250,252,.86)), url(/img/docs.jpg); }
+.photo-article.p-docs { background-image: linear-gradient(rgba(255,255,255,.88), rgba(255,255,255,.95)), url(/img/docs.jpg); }
+.photo-top.p-law { background-image: linear-gradient(rgba(0,32,160,.84), rgba(0,32,160,.84)), url(/img/law.jpg); }
+.photo-home.p-law { background-image: linear-gradient(rgba(248,250,252,.86), rgba(248,250,252,.86)), url(/img/law.jpg); }
+.photo-article.p-law { background-image: linear-gradient(rgba(255,255,255,.88), rgba(255,255,255,.95)), url(/img/law.jpg); }
+.photo-top.p-flight { background-image: linear-gradient(rgba(0,32,160,.84), rgba(0,32,160,.84)), url(/img/flight.jpg); }
+.photo-home.p-flight { background-image: linear-gradient(rgba(248,250,252,.86), rgba(248,250,252,.86)), url(/img/flight.jpg); }
+.photo-article.p-flight { background-image: linear-gradient(rgba(255,255,255,.88), rgba(255,255,255,.95)), url(/img/flight.jpg); }
+.photo-top.p-books { background-image: linear-gradient(rgba(0,32,160,.84), rgba(0,32,160,.84)), url(/img/books.jpg); }
+.photo-home.p-books { background-image: linear-gradient(rgba(248,250,252,.86), rgba(248,250,252,.86)), url(/img/books.jpg); }
+.photo-article.p-books { background-image: linear-gradient(rgba(255,255,255,.88), rgba(255,255,255,.95)), url(/img/books.jpg); }
+.photo-top.p-library { background-image: linear-gradient(rgba(0,32,160,.84), rgba(0,32,160,.84)), url(/img/library.jpg); }
+.photo-home.p-library { background-image: linear-gradient(rgba(248,250,252,.86), rgba(248,250,252,.86)), url(/img/library.jpg); }
+.photo-article.p-library { background-image: linear-gradient(rgba(255,255,255,.88), rgba(255,255,255,.95)), url(/img/library.jpg); }
+.photo-top.p-meeting { background-image: linear-gradient(rgba(0,32,160,.84), rgba(0,32,160,.84)), url(/img/meeting.jpg); }
+.photo-home.p-meeting { background-image: linear-gradient(rgba(248,250,252,.86), rgba(248,250,252,.86)), url(/img/meeting.jpg); }
+.photo-article.p-meeting { background-image: linear-gradient(rgba(255,255,255,.88), rgba(255,255,255,.95)), url(/img/meeting.jpg); }
+.photo-top.p-seoul { background-image: linear-gradient(rgba(0,32,160,.84), rgba(0,32,160,.84)), url(/img/seoul.jpg); }
+.photo-home.p-seoul { background-image: linear-gradient(rgba(248,250,252,.86), rgba(248,250,252,.86)), url(/img/seoul.jpg); }
+.photo-article.p-seoul { background-image: linear-gradient(rgba(255,255,255,.88), rgba(255,255,255,.95)), url(/img/seoul.jpg); }

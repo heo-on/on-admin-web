@@ -270,6 +270,12 @@
 # 국문 사무소 소개는 홈의 대표 소개로 통합
 /about  /#about  301
 /about.html  /#about  301
+/en/about  /en/#about  301
+/en/about.html  /en/#about  301
+/cn/about  /cn/#about  301
+/cn/about.html  /cn/#about  301
+/jp/about  /jp/#about  301
+/jp/about.html  /jp/#about  301
 
 # 예전 언어 폴더의 나머지 주소 (목록에 없는 페이지) → 각 언어 메인
 /ko/*  /  301

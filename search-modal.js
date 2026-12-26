@@ -33,7 +33,7 @@
     { category: "Service 02", title: "Visa, Immigration & Nationality · F-1-D, E-7, F-5, Dual Citizenship", desc: "Digital Nomad F-1-D visa, E-7 skilled worker visa, F-5 permanent residency, and Korean nationality restoration at age 65+.", url: "/en/service2", keywords: "visa immigration F-1-D digital nomad E-7 F-5 permanent residency dual citizenship" },
     { category: "Service 03", title: "Corporate Permits & Licenses · Factory, HACCP, MFDS Medical Devices & Venture", desc: "Factory registration under 500㎡, imported food & Kimchi HACCP, MFDS medical device licensing, Venture Certification, and KOITA R&D.", url: "/en/service3", keywords: "factory registration HACCP medical device MFDS NIDS venture certification KOITA travel agency" },
     { category: "Service 04", title: "Certified Translation & Apostille · IRCC, USCIS, MOFA & Embassy Legalization", desc: "Statutory Certificates of Translation under Article 20, notarial proxy, MOFA/MOJ Hague Apostille, and Embassy consular legalization.", url: "/en/service4", keywords: "certified translation apostille notarization IRCC USCIS embassy legalization family relation certificate" },
-    { category: "About Us", title: "About Office ON:ON & Managing Attorney Heo On", desc: "Ministry of Justice registered immigration & administrative agency in Magok, Seoul. Former ROK Army Personnel Officer.", url: "/en/about", keywords: "about Heo On attorney profile Magok Seoul Gangseo" },
+    { category: "About Us", title: "About Office ON:ON & Managing Attorney Heo On", desc: "Ministry of Justice registered immigration & administrative agency in Magok, Seoul. Former ROK Army Personnel Officer.", url: "/en/#about", keywords: "about Heo On attorney profile Magok Seoul Gangseo" },
     { category: "Contact & Directions", title: "1:1 Online Inquiry & Office Location (Magok Station Exit 6)", desc: "Online consultation form, KakaoTalk chat, Suite 813, Magok 747 Tower, 168 Gonghang-daero, Gangseo-gu, Seoul.", url: "/en/inquiry", keywords: "contact inquiry email phone address directions Magok station" },
 
     { category: "FAQ", title: "Q. Should I incorporate the Korean company first or wire the KRW 100M capital first?", desc: "File the Foreign Investment Declaration (FDI) at a designated FX bank or KOTRA BEFORE remitting KRW 100M+ from your own overseas account.", url: "/en/faq", keywords: "FDI order capital remittance KRW 100 million incorporation" },
@@ -49,7 +49,7 @@
     { category: "业务领域 02", title: "签证·出入境·国籍事务 · F-1-D数字游民、E-7、F-5永驻、双重国籍", desc: "F-1-D数字游民签证、E-7专业工作签证、F-5韩国永久居留权及65岁以上海外同胞国籍恢复与双重国籍。", url: "/cn/service2", keywords: "签证 出入境 F-1-D 数字游民 E-7 F-5 永驻权 双重国籍 国籍恢复" },
     { category: "业务领域 03", title: "企业许可与营业执照 · 综合旅行社、工厂登记、HACCP与医疗器械许可", desc: "韩国综合旅行社营业执照、500㎡以下小规模工厂登记证、进口食品泡菜HACCP、食药处医疗器械进口许可及KC认证。", url: "/cn/service3", keywords: "旅行社营业执照 工厂登记 HACCP 医疗器械 MFDS NIDS 风险企业 KOITA KC认证" },
     { category: "业务领域 04", title: "公认翻译确认与海牙认证 · IRCC、USCIS、韩国外交部/法务部海牙认证及使领馆双认证", desc: "韩国《行政士法》第20条法定《翻译确认证明书》、公证嘱托、韩国海牙认证(Apostille)及驻韩使领馆领事双认证。", url: "/cn/service4", keywords: "公认翻译 翻译确认证明书 海牙认证 Apostille 领事双认证 家族关系证明书 除籍誊本" },
-    { category: "事务所介绍", title: "事务所介绍与代表行政士许煴资质", desc: "韩国法务部正式登记出入境民愿代办机构，国家公认一般行政士及外语翻译行政士，位于首尔麻谷核心商务区。", url: "/cn/about", keywords: "许煴 代表行政士 事务所介绍 麻谷 江西区" },
+    { category: "事务所介绍", title: "事务所介绍与代表行政士许煴资质", desc: "韩国法务部正式登记出入境民愿代办机构，国家公认一般行政士及外语翻译行政士，位于首尔麻谷核心商务区。", url: "/cn/#about", keywords: "许煴 代表行政士 事务所介绍 麻谷 江西区" },
     { category: "在线咨询 · 交通", title: "1对1在线咨询与事务所交通路线（地铁5号线麻谷站6号出口）", desc: "在线邮件咨询表单、KakaoTalk实时咨询、首尔特别市江西区空港大路168 麻谷747大厦 813室。", url: "/cn/inquiry", keywords: "在线咨询 联系电话 地址 交通路线 麻谷站 747大厦" },
 
     { category: "常见问题", title: "Q. 设立韩国外商投资公司，应该先注册法人还是先向韩国汇入1亿韩元资本金？", desc: "两者都不是第一步——先向指定外汇银行或KOTRA提交外商投资(FDI)事前申报才是法定第一步。", url: "/cn/faq", keywords: "FDI顺序 股本金汇款 1亿韩元 法人设立" },
@@ -65,7 +65,7 @@
     { category: "業務分野 02", title: "ビザ・出入国・韓国国籍回復 · F-1-Dデジタルノマド、E-7、F-5永住権、複数国籍", desc: "F-1-Dデジタルノマドビザ、E-7専門就労ビザ、F-5永住権および満65歳以上同胞の韓国国籍回復・複数国籍手続き。", url: "/jp/service2", keywords: "ビザ 出入国 F-1-D デジタルノマド E-7 F-5 永住権 複数国籍 韓国国籍回復" },
     { category: "業務分野 03", title: "企業許認可・営業ライセンス · 総合旅行業、工場登録、HACCP・医療機器輸入業許可", desc: "総合旅行業登録、500㎡未満工場登録証、輸入食品・キムチHACCP、食薬処医療機器輸入業許可およびKC安全認証。", url: "/jp/service3", keywords: "総合旅行業 工場登録 HACCP 医療機器 MFDS NIDS ベンチャー確認 KOITA KC認証" },
     { category: "業務分野 04", title: "公認翻訳確認・アポスティーユ・領事認証 · IRCC、USCIS、韓国外交部/法務部アポスティーユ", desc: "韓国行政士法第20条法定『翻訳確認証明書』発行、公証嘱託、韓国アポスティーユおよび駐韓外国大使館領事認証。", url: "/jp/service4", keywords: "公認翻訳 翻訳確認証明書 アポスティーユ Apostille 領事認証 家族関係証明書 除籍謄本" },
-    { category: "事務所概要", title: "事務所概要および代表行政書士 許 熅 (ホ・オン) 紹介", desc: "大韓民国法務部正式登録の出入国民願代行機関、国家公認一般行政書士・外国語翻訳行政書士。ソウル麻谷駅6番出口徒歩1分。", url: "/jp/about", keywords: "許熅 ホ・オン 代表行政書士 事務所概要 麻谷 江西区" },
+    { category: "事務所概要", title: "事務所概要および代表行政書士 許 熅 (ホ・オン) 紹介", desc: "大韓民国法務部正式登録の出入国民願代行機関、国家公認一般行政書士・外国語翻訳行政書士。ソウル麻谷駅6番出口徒歩1分。", url: "/jp/#about", keywords: "許熅 ホ・オン 代表行政書士 事務所概要 麻谷 江西区" },
     { category: "お問い合わせ・アクセス", title: "1対1 オンライン相談およびアクセス案内（ソウル地下鉄5号線麻谷駅6番出口）", desc: "オンライン相談フォーム、KakaoTalkリアルタイム相談、ソウル特別市江西区空港大路168 麻谷747タワー813号。", url: "/jp/inquiry", keywords: "お問い合わせ 電話番号 所在地 アクセス 麻谷駅 747タワー" },
 
     { category: "よくある質問", title: "Q. 韓国外資法人を設立する際、法人登記と1億ウォンの資本金送金はどちらを先に行うべきですか？", desc: "どちらも最初ではありません。まず指定外国為替銀行またはKOTRAへ『外国人投資(FDI)事前申告』を行う必要があります。", url: "/jp/faq", keywords: "FDI手順 資本金送金 1億ウォン 法人設立登記" },

@@ -267,6 +267,10 @@
 /inquiry_ja.html  /jp/inquiry  301
 /inquiry_jp.html  /jp/inquiry  301
 
+# 국문 사무소 소개는 홈의 대표 소개로 통합
+/about  /#about  301
+/about.html  /#about  301
+
 # 예전 언어 폴더의 나머지 주소 (목록에 없는 페이지) → 각 언어 메인
 /ko/*  /  301
 /zh/*  /cn/  301

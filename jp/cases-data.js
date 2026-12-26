@@ -9,7 +9,7 @@ window.ON_CASES_DATA_JP = [
     badge: "完全ロードマップ",
     title: "[韓国外資法人設立・D-8ビザ] 韓国外国人投資企業設立 5ステップ完全ロードマップ",
     summary: "外国企業・起業家が韓国に1億ウォン以上を出資して外国人投資企業(FIE)を設立し、D-8企業投資ビザを取得するための5段階実務戦略。",
-    url: "/jp/cases/case-01.html",
+    url: "/jp/cases/case-01",
     keywords: "韓国外資法人設立 FDI D-8ビザ 外国人投資企業 KOTRA 1億ウォン"
   },
   {
@@ -19,7 +19,7 @@ window.ON_CASES_DATA_JP = [
     badge: "STEP 01",
     title: "[韓国FDI 第1段階] 外国人投資(FDI)事前申告および資本金送金実務ガイド",
     summary: "資本金送金前の外国為替銀行・KOTRAへのFDI事前申告鉄則、1億ウォン以上の為替・手数料バッファ計算および銀行発行証明書の取得方法。",
-    url: "/jp/cases/case-02.html",
+    url: "/jp/cases/case-02",
     keywords: "FDI事前申告 資本金送金 外国為替銀行 KOTRA 外国人投資申告済証 株金保管証明書"
   },
   {
@@ -29,7 +29,7 @@ window.ON_CASES_DATA_JP = [
     badge: "STEP 02",
     title: "[韓国FDI 第2段階] 韓国法人設立登記・定款事業目的・アポスティーユ翻訳とオフィス賃貸特約ガイド",
     summary: "定款作成および許認可業種の事業目的設計、外国役員書類のアポスティーユ・公認韓国語翻訳、ソウル登録税3倍重課およびオフィス賃貸承継特約条項。",
-    url: "/jp/cases/case-03.html",
+    url: "/jp/cases/case-03",
     keywords: "韓国法人設立登記 定款 事業目的 ソウル登録税重課 賃貸借承継特約"
   },
   {
@@ -39,7 +39,7 @@ window.ON_CASES_DATA_JP = [
     badge: "STEP 03",
     title: "[韓国FDI 第3段階] 税務署事業者登録・法人口座開設および資本金両替実務ガイド",
     summary: "管轄税務署での事業者登録証発行、外国人登録証(ARC)取得前の法人口座開設方法、株金保管口座から法人口座へのウォン貨両替手続き。",
-    url: "/jp/cases/case-04.html",
+    url: "/jp/cases/case-04",
     keywords: "韓国事業者登録証 法人口座開設 資本金両替 外国為替買入証明書"
   },
   {
@@ -49,7 +49,7 @@ window.ON_CASES_DATA_JP = [
     badge: "STEP 04",
     title: "[韓国FDI 第4段階] 外国人投資企業(FIE)登録および30日以内の法定期限ガイド",
     summary: "資本金払込完了日から30日以内に義務付けられている外国人投資企業(FIE)登録手続きと『外国人投資企業登録証明書』発行ガイド。",
-    url: "/jp/cases/case-05.html",
+    url: "/jp/cases/case-05",
     keywords: "外国人投資企業登録証明書 30日法定期限 FIE登録 変更登録"
   },
   {
@@ -59,7 +59,7 @@ window.ON_CASES_DATA_JP = [
     badge: "STEP 05 · FINAL",
     title: "[韓国FDI 第5段階・最終] D-8企業投資ビザ申請・韓国内資格変更および実地審査ガイド",
     summary: "韓国内在留資格変更または査証発給認定書によるD-8-1ビザ申請、資金出所立証、電子税金計算書証憑管理および出入国現地調査対策。",
-    url: "/jp/cases/case-06.html",
+    url: "/jp/cases/case-06",
     keywords: "D-8ビザ申請 D-8-1 資金出所立証 出入国現地調査 在留資格変更 査証発給認定書"
   },
   {
@@ -69,7 +69,7 @@ window.ON_CASES_DATA_JP = [
     badge: "進出形態比較",
     title: "[韓国進出4形態比較] 外資系法人 vs 個人事業主 vs 支店 vs 連絡事務所",
     summary: "外資系法人、個人事業主、支店、連絡事務所の売上可否、資本・送金目安、ビザ要件およびリスクを比較します。",
-    url: "/jp/cases/case-26.html",
+    url: "/jp/cases/case-26",
     keywords: "外資系法人 個人事業主 支店 連絡事務所 韓国進出 D-8 D-9 FDI"
   },
   {
@@ -79,7 +79,7 @@ window.ON_CASES_DATA_JP = [
     badge: "D-8-3 / D-9 概要",
     title: "[韓国個人事業主・ビザ連携] D-8-3 / D-9 事前確認ポイント",
     summary: "韓国での外国人個人事業主設立と D-8-3 / D-9 在留資格連携における確認ポイント。",
-    url: "/jp/cases/case-27.html",
+    url: "/jp/cases/case-27",
     keywords: "韓国個人事業主 D-8-3 D-9 貿易経営 共同代表 外資"
   },
   {
@@ -89,7 +89,7 @@ window.ON_CASES_DATA_JP = [
     badge: "支店・連絡事務所",
     title: "[支店・連絡事務所] 韓国設立・閉鎖および清算資金回収ガイド",
     summary: "外国企業の韓国支店・連絡事務所の役割差、閉鎖リスクおよび資金回収のポイント。",
-    url: "/jp/cases/case-28.html",
+    url: "/jp/cases/case-28",
     keywords: "韓国支店 連絡事務所 閉鎖 清算資金回収 外資撤退"
   },
 
@@ -103,7 +103,7 @@ window.ON_CASES_DATA_JP = [
     badge: "デジタルノマド · F-1-D",
     title: "[韓国デジタルノマドビザ] F-1-D ワーケーションビザ取得要件・GNI所得基準・非首都圏優遇ガイド",
     summary: "海外企業のリモートワーカー・個人事業主向けF-1-Dビザの年齢・地域別1人当たりGNI所得要件、非首都圏人口減少地域優遇および公認翻訳手続き。",
-    url: "/jp/cases/case-07.html",
+    url: "/jp/cases/case-07",
     keywords: "F-1-Dビザ 韓国デジタルノマドビザ ワーケーション GNI所得基準 人口減少地域"
   },
   {
@@ -113,7 +113,7 @@ window.ON_CASES_DATA_JP = [
     badge: "国籍回復 · 複数国籍",
     title: "[韓国国籍回復・複数国籍] 満65歳以上在外同胞の韓国国籍回復および複数国籍保持 7ステップガイド",
     summary: "満65歳以上の在外同胞が『外国国籍不行使誓約書』の締結により外国国籍を放棄せず韓国国籍を回復し複数国籍を保持する7段階実務手順。",
-    url: "/jp/cases/case-08.html",
+    url: "/jp/cases/case-08",
     keywords: "韓国国籍回復 複数国籍 二重国籍 65歳以上同胞 F-4ビザ 外国国籍不行使誓約書"
   },
   {
@@ -123,7 +123,7 @@ window.ON_CASES_DATA_JP = [
     badge: "熟練技能 · E-7-4R",
     title: "[韓国熟練技能ビザ] E-7-4R 地域特化型熟練技能ビザ取得要件および雇用企業枠ガイド",
     summary: "人口減少地域のE-9/E-10/H-2労働者の長期定住転換制度：所得基準、KIIP・TOPIK 2級韓国語要件、広域自治体推薦書および雇用企業枠解説。",
-    url: "/jp/cases/case-09.html",
+    url: "/jp/cases/case-09",
     keywords: "E-7-4Rビザ 地域特化熟練技能ビザ KIIP TOPIK 広域自治体推薦書"
   },
   {
@@ -133,7 +133,7 @@ window.ON_CASES_DATA_JP = [
     badge: "芸術興行 · E-6ビザ",
     title: "[韓国芸術興行ビザ] E-6ビザ新規取得および在留期間延長チェックリスト",
     summary: "ミュージシャン・モデル・芸能人のE-6ビザ新規申請および延長審査要点：映像物等級委員会(KMRB)公演推薦書、源泉徴収納税証明および会場適法性。",
-    url: "/jp/cases/case-10.html",
+    url: "/jp/cases/case-10",
     keywords: "E-6ビザ 韓国芸術興行ビザ 公演推薦書 KMRB 在留期間延長 源泉徴収税"
   },
   {
@@ -143,7 +143,7 @@ window.ON_CASES_DATA_JP = [
     badge: "技術創業 · D-10-2 / D-8-4",
     title: "[韓国技術創業ビザ] D-10-2創業準備からD-8-4技術創業ビザ取得ロードマップ（OASIS点数制）",
     summary: "初期外資1億ウォンなしで韓国にてテックスタートアップを起業：D-10-2準備からOASIS点数60点以上と特許出願によりD-8-4技術創業ビザへ転換。",
-    url: "/jp/cases/case-11.html",
+    url: "/jp/cases/case-11",
     keywords: "D-8-4ビザ D-10-2ビザ 韓国技術創業ビザ OASIS点数 知的財産権特許"
   },
   {
@@ -153,7 +153,7 @@ window.ON_CASES_DATA_JP = [
     badge: "ビザ書類認証 · アポスティーユ",
     title: "[韓国ビザ提出書類認証] D-8・D-10・E-7ビザ海外卒業証明・経歴・犯罪経歴証明のアポスティーユ・公認翻訳ガイド",
     summary: "韓国ビザ申請用の海外学位証明書、在職証明書、資金出所書類および無犯罪証明書のアポスティーユ、領事確認および行政書士法第20条法定翻訳確認証明書。",
-    url: "/jp/cases/case-12.html",
+    url: "/jp/cases/case-12",
     keywords: "韓国ビザ提出書類 アポスティーユ Apostille 領事確認 翻訳確認証明書 D-8 D-10 E-7"
   },
   {
@@ -163,7 +163,7 @@ window.ON_CASES_DATA_JP = [
     badge: "医療観光ビザ · C-3-3 / G-1-10",
     title: "[韓国医療観光ビザ] 外国人患者招聘(C-3-3)および長期治療療養(G-1-10)資格変更ガイド",
     summary: "保健福祉部登録医療機関・誘致業者によるC-3-3査証発給認定申請および治療期間が90日を超える場合の韓国内G-1-10在留資格変更手続き。",
-    url: "/jp/cases/case-13.html",
+    url: "/jp/cases/case-13",
     keywords: "C-3-3医療観光ビザ G-1-10治療療養ビザ 韓国医療観光 査証発給認定書"
   },
 
@@ -177,7 +177,7 @@ window.ON_CASES_DATA_JP = [
     badge: "観光許認可 · 総合旅行業",
     title: "[韓国旅行業登録] 外国人起業家の韓国総合旅行業設立 3ステップガイド（ビザ・資本金・オフィス要件）",
     summary: "『ビザ(F-2/F-5/F-6/D-8) → 資本金(5,000万ウォンまたは1億ウォン) → 独立商業用オフィス』の厳格な3段階手順による韓国総合旅行業設立ガイド。",
-    url: "/jp/cases/case-14.html",
+    url: "/jp/cases/case-14",
     keywords: "韓国旅行業登録 総合旅行業 観光振興法 外国人起業家 旅行会社設立"
   },
   {
@@ -187,7 +187,7 @@ window.ON_CASES_DATA_JP = [
     badge: "医療機器許認可 · MFDS / NIDS",
     title: "[医療機器許認可事例] 韓国食薬処(MFDS)医療機器輸入業許可および1等級品目届出(NIDS)全工程",
     summary: "視力補正用老眼鏡の韓国輸入販売に向けた地方食薬庁『医療機器輸入業許可』およびNIDS『1等級品目届出』取得完了事例と届出後の6大遵守義務。",
-    url: "/jp/cases/case-15.html",
+    url: "/jp/cases/case-15",
     keywords: "韓国医療機器輸入業許可 MFDS NIDS 1等級品目届出 UDI 韓国語ラベル"
   },
   {
@@ -197,7 +197,7 @@ window.ON_CASES_DATA_JP = [
     badge: "輸入食品 · HACCP認証",
     title: "[輸入食品・キムチHACCP認証] 海外製造工場登録・現地審査・韓国税関通関 5ステップロードマップ",
     summary: "韓国へ白菜キムチ等のHACCP義務対象食品を輸出入する5段階手順：海外製造業所MFDS事前登録、韓国基準HACCP現地審査、輸入食品販売業登録および3年更新。",
-    url: "/jp/cases/case-16.html",
+    url: "/jp/cases/case-16",
     keywords: "輸入食品HACCP 韓国キムチHACCP MFDS海外製造業所登録 輸入食品販売業 韓国税関通関"
   },
   {
@@ -207,7 +207,7 @@ window.ON_CASES_DATA_JP = [
     badge: "工場登録 · 製造業許認可",
     title: "[韓国工場登録証] 500㎡未満小規模工場の任意登録・建築物用途・環境許認可 4ステップガイド",
     summary: "建築面積500㎡未満の小規模工場でも『工場登録証明書』を取得して韓国調達庁(KONEPS)公共入札、KOSME政策資金、大手企業ベンダー登録資格を得る4段階解説。",
-    url: "/jp/cases/case-17.html",
+    url: "/jp/cases/case-17",
     keywords: "韓国工場登録証 500平米未満工場 KONEPS 建築物台帳用途 環境排出施設"
   },
   {
@@ -217,7 +217,7 @@ window.ON_CASES_DATA_JP = [
     badge: "企業認証 · 税制優遇",
     title: "[韓国ベンチャー企業確認] 創業3年以内の法人税50%減免の黄金期と4つの申請類型ガイド",
     summary: "創業3年以内の確認取得で法人税・所得税50%減免（5年間）、取得税75%減免、信用・技術保証枠拡大およびベンチャー確認4類型の比較解説。",
-    url: "/jp/cases/case-18.html",
+    url: "/jp/cases/case-18",
     keywords: "韓国ベンチャー企業確認 法人税50%減免 KODIT KOTEC 革新成長類型"
   },
   {
@@ -227,7 +227,7 @@ window.ON_CASES_DATA_JP = [
     badge: "R&D認定 · KOITA税額控除",
     title: "[韓国R&Dセンター認定] 企業付設研究所 vs 研究開発専担部署(KOITA) 設立要件・R&D税額控除ガイド",
     summary: "韓国産業技術振興協会(KOITA)の企業付設研究所と研究開発専担部署の要件比較：研究員人数(1名 vs 2〜10名以上)、50㎡以下パーティション緩和およびR&D税額控除。",
-    url: "/jp/cases/case-19.html",
+    url: "/jp/cases/case-19",
     keywords: "KOITA認定 韓国企業付設研究所 研究開発専担部署 R&D税額控除"
   },
 
@@ -241,7 +241,7 @@ window.ON_CASES_DATA_JP = [
     badge: "カナダIRCC · 公認翻訳",
     title: "[カナダ移民IRCC公認翻訳] 韓国『基本証明書・家族関係証明書・婚姻関係証明書(詳細)』翻訳確認ガイド",
     summary: "カナダ移民局(IRCC)のExpress Entry・配偶者スポンサーシップ申請に必須の韓国詳細版3種証明書と韓国行政書士法第20条法定『翻訳確認証明書』ガイド。",
-    url: "/jp/cases/case-20.html",
+    url: "/jp/cases/case-20",
     keywords: "カナダIRCC公認翻訳 韓国基本証明書 家族関係証明書 詳細版 翻訳確認証明書"
   },
   {
@@ -251,7 +251,7 @@ window.ON_CASES_DATA_JP = [
     badge: "中国裁判所訴訟 · 韓国アポスティーユ",
     title: "[中国離婚訴訟・韓国アポスティーユ] 韓国パスポート・裁判所離婚確認書・家族関係証明書の中国語翻訳・公証・韓国アポスティーユガイド",
     summary: "中国裁判所へ提出する韓国パスポート写し、裁判所離婚確認書および家族関係証明書の中国語法律翻訳、公証嘱託、韓国アポスティーユ一括代理ガイド。",
-    url: "/jp/cases/case-21.html",
+    url: "/jp/cases/case-21",
     keywords: "中国離婚訴訟 韓国アポスティーユ 韓国裁判所文書翻訳 公証嘱託 中国人民法院"
   },
   {
@@ -261,7 +261,7 @@ window.ON_CASES_DATA_JP = [
     badge: "領事認証 · タイ王国大使館",
     title: "[タイ領事認証] 韓国婚姻関係・家族関係証明書の英語翻訳公証・韓国外交部確認・駐韓タイ大使館認証ガイド",
     summary: "非ハーグ条約国タイ提出用の4段階外交認証チェーン：公認英語翻訳・公証嘱託、韓国外交部領事確認、駐韓タイ王国大使館認証および国際クーリエ発送。",
-    url: "/jp/cases/case-22.html",
+    url: "/jp/cases/case-22",
     keywords: "駐韓タイ王国大使館 領事認証 韓国外交部確認 韓国婚姻関係証明書翻訳"
   },
   {
@@ -271,7 +271,7 @@ window.ON_CASES_DATA_JP = [
     badge: "出生証明書 · 法務部アポスティーユ",
     title: "[韓国出生証明書アポスティーユ] 韩国生まれ外国籍子女の病院『出生証明書』公証嘱託・法務部アポスティーユ事例（ハンガリー国籍事例）",
     summary: "韓国で生まれた外国籍子女の本国国籍登録のため、韓国病院発行出生証明書の韓国語翻訳、公証嘱託および韓国法務部(MOJ)アポスティーユを遠隔完了した実例。",
-    url: "/jp/cases/case-23.html",
+    url: "/jp/cases/case-23",
     keywords: "韓国病院出生証明書 アポスティーユ 韓国生まれ外国籍子女 法務部アポスティーユ"
   },
   {
@@ -281,7 +281,7 @@ window.ON_CASES_DATA_JP = [
     badge: "除籍謄本遡及調査 · アポスティーユ",
     title: "[韓国除籍謄本遡及調査・アポスティーユ] 海外在住同胞の韓国『除籍謄本(제적등본)』遠隔調査取得・英語公認翻訳・アポスティーユ事例（ポルトガルビザ事例）",
     summary: "両親の昔の韓国本籍地が不明な海外在住同胞のため、韓国の『除籍謄本』を遡及調査で特定・発給し、公認翻訳・公証・韓国アポスティーユ取得後に海外直送した実例。",
-    url: "/jp/cases/case-24.html",
+    url: "/jp/cases/case-24",
     keywords: "韓国除籍謄本遡及調査 제적등본 アポスティーユ 在日韓国人相続戸籍"
   },
   {
@@ -291,7 +291,7 @@ window.ON_CASES_DATA_JP = [
     badge: "米国ビザ · 司法法律翻訳",
     title: "[米国配偶者ビザ法律翻訳] 韓国検察庁『不起訴決定書（起訴猶予）』緊急英語公認翻訳事例（CR-1 / IR-1面接対応）",
     summary: "駐韓米国大使館CR-1/IR-1面接直前に求められた韓国検察庁『不起訴決定書（起訴猶予）』を、韓国法制処(KLRI)公式基準の刑事法用語で翌日緊急翻訳した実例。",
-    url: "/jp/cases/case-25.html",
+    url: "/jp/cases/case-25",
     keywords: "米国配偶者ビザ CR-1 IR-1 不起訴決定書 起訴猶予 法律公認翻訳 KLRI"
   }
 ];

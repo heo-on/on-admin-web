@@ -1,21 +1,35 @@
 <!DOCTYPE html>
 <html lang="en" data-lang="en" class="scroll-smooth">
 <head>
+    <!-- Google Analytics (GA4) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XSDTEEZRW3"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-XSDTEEZRW3');
+
+      function trackContactClick(channelName) {
+        gtag('event', 'click_contact', { 'channel_type': channelName });
+      }
+    </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="robots" content="index, follow">
     <title>Case Studies &amp; Practice Guides | Office ON:ON Korea FDI, Visa &amp; Certified Translation</title>
+    <link rel="canonical" href="https://on-admin.com/en/cases">
+    <link rel="alternate" hreflang="ko" href="https://on-admin.com/cases">
+    <link rel="alternate" hreflang="en" href="https://on-admin.com/en/cases">
+    <link rel="alternate" hreflang="zh-CN" href="https://on-admin.com/cn/cases">
+    <link rel="alternate" hreflang="ja" href="https://on-admin.com/jp/cases">
+    <link rel="alternate" hreflang="x-default" href="https://on-admin.com/en/cases">
+    <meta property="og:url" content="https://on-admin.com/en/cases">
     <meta name="description" content="In-depth practice guides and case studies by Managing Administrative Attorney Heo On: South Korea FDI corporate setup, D-8/E-7/F-1-D visas, factory &amp; HACCP permits, and certified legal translation &amp; Apostille.">
-    <link rel="canonical" href="https://on-admin.com/en/cases.html">
-    <link rel="alternate" hreflang="en" href="https://on-admin.com/en/cases.html">
-    <link rel="alternate" hreflang="ko" href="https://on-admin.com/cases.html">
-    <link rel="alternate" hreflang="x-default" href="https://on-admin.com/en/cases.html">
     <meta property="og:type" content="website">
     <meta property="og:locale" content="en_US">
     <meta property="og:title" content="Case Studies &amp; Practice Guides | Office ON:ON">
     <meta property="og:description" content="25+ comprehensive legal &amp; administrative guides for Korea FDI setup, visas, corporate licensing, and certified translation &amp; Apostille.">
     <meta property="og:image" content="https://on-admin.com/og-image.png">
-    <meta property="og:url" content="https://on-admin.com/en/cases.html">
     <link rel="icon" type="image/png" href="/logo.png">
 
     <script src="https://cdn.tailwindcss.com"></script>
@@ -47,13 +61,13 @@
           "inLanguage": "en",
           "name": "Case Studies & Practice Guides | Office ON:ON",
           "description": "Practice guides and case studies on Korea FDI company setup, immigration visas, corporate permits, and certified translation & Apostille.",
-          "url": "https://on-admin.com/en/cases.html"
+          "url": "https://on-admin.com/en/cases"
         },
         {
           "@type": "BreadcrumbList",
           "itemListElement": [
-            { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://on-admin.com/en/index.html" },
-            { "@type": "ListItem", "position": 2, "name": "Case Studies & Practice Guides", "item": "https://on-admin.com/en/cases.html" }
+            { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://on-admin.com/en/" },
+            { "@type": "ListItem", "position": 2, "name": "Case Studies & Practice Guides", "item": "https://on-admin.com/en/cases" }
           ]
         }
       ]
@@ -65,7 +79,7 @@
     <!-- 1. Header Navigation -->
     <header class="bg-white/95 backdrop-blur-md border-b border-slate-200 sticky top-0 z-50">
         <div class="max-w-7xl mx-auto px-6 py-3.5 flex flex-col md:flex-row justify-between items-center gap-3 md:gap-0">
-            <a href="/en/index.html" class="flex items-center gap-3.5 w-full md:w-auto hover:opacity-80 transition cursor-pointer">
+            <a href="/en/" class="flex items-center gap-3.5 w-full md:w-auto hover:opacity-80 transition cursor-pointer">
                 <img src="/logo.png" alt="Office ON:ON Logo" class="h-10 w-auto rounded shadow-sm object-contain border border-slate-100">
                 <div class="flex flex-col">
                     <span class="text-xs sm:text-sm md:text-base font-bold text-slate-900 leading-tight">Certified Public Translation &amp; Administrative Attorneys Office ON:ON</span>
@@ -75,10 +89,10 @@
 
             <div class="flex items-center gap-3 w-full md:w-auto justify-between md:justify-end">
                 <nav class="hidden lg:flex gap-6 text-sm font-medium text-slate-600 mr-2">
-                    <a href="/en/about.html" class="hover:text-brand transition py-1 whitespace-nowrap">About Us</a>
-                    <a href="/en/index.html#services" class="hover:text-brand transition py-1 whitespace-nowrap">Services</a>
-                    <a href="/en/cases.html" class="text-brand font-bold py-1 whitespace-nowrap">Case Studies</a>
-                    <a href="/en/faq.html" class="hover:text-brand transition py-1 whitespace-nowrap">FAQ</a>
+                    <a href="/en/about" class="hover:text-brand transition py-1 whitespace-nowrap">About Us</a>
+                    <a href="/en/#services" class="hover:text-brand transition py-1 whitespace-nowrap">Services</a>
+                    <a href="/en/cases" class="text-brand font-bold py-1 whitespace-nowrap">Case Studies</a>
+                    <a href="/en/faq" class="hover:text-brand transition py-1 whitespace-nowrap">FAQ</a>
                 </nav>
 
                 <div class="flex items-center gap-2">
@@ -89,12 +103,12 @@
                     </button>
 
                     <div class="flex items-center gap-1 bg-slate-100 p-1 rounded-lg text-xs font-semibold flex-shrink-0">
-                        <a href="/cases.html" class="text-slate-500 hover:text-slate-900 px-2 py-1 transition font-medium">KR</a>
-                        <a href="/en/cases.html" class="bg-white text-slate-900 px-2 py-1 rounded shadow-sm transition font-bold">EN</a>
-                        <a href="/cn/cases.html" class="text-slate-500 hover:text-slate-900 px-2 py-1 transition font-medium">CN</a>
-                        <a href="/jp/cases.html" class="text-slate-500 hover:text-slate-900 px-2 py-1 transition font-medium">JP</a>
+                        <a href="/cases" class="text-slate-500 hover:text-slate-900 px-2 py-1 transition font-medium">KR</a>
+                        <a href="/en/cases" class="bg-white text-slate-900 px-2 py-1 rounded shadow-sm transition font-bold">EN</a>
+                        <a href="/cn/cases" class="text-slate-500 hover:text-slate-900 px-2 py-1 transition font-medium">CN</a>
+                        <a href="/jp/cases" class="text-slate-500 hover:text-slate-900 px-2 py-1 transition font-medium">JP</a>
                     </div>
-                    <a href="/en/inquiry.html" class="bg-brand text-white text-xs md:text-sm font-bold px-3.5 py-1.5 rounded-lg shadow-sm hover:bg-brand-hover transition whitespace-nowrap">
+                    <a href="/en/inquiry" class="bg-brand text-white text-xs md:text-sm font-bold px-3.5 py-1.5 rounded-lg shadow-sm hover:bg-brand-hover transition whitespace-nowrap">
                         Inquiry
                     </a>
                 </div>
@@ -170,7 +184,7 @@
     <footer class="bg-brand-footer text-slate-600 py-12 px-6 border-t border-slate-200">
         <div class="max-w-7xl mx-auto">
             <div class="mb-8">
-                <a href="/en/index.html" class="inline-block hover:opacity-80 transition">
+                <a href="/en/" class="inline-block hover:opacity-80 transition">
                     <h2 class="text-xl font-bold text-slate-900 mb-4">Certified Public Translation &amp; Administrative Attorneys Office ON:ON</h2>
                 </a>
                 <div class="flex flex-wrap items-center gap-x-6 gap-y-2 text-sm text-slate-600">
@@ -191,10 +205,10 @@
             <div class="flex flex-col md:flex-row justify-between items-center text-xs text-slate-400 border-t border-slate-200 pt-6">
                 <p>&copy; 2026 Certified Public Translation &amp; Administrative Attorneys Office ON:ON. All rights reserved.</p>
                 <div class="flex gap-4 mt-4 md:mt-0">
-                    <a href="/en/cases.html" class="hover:text-slate-600">Case Studies</a>
-                    <a href="/en/faq.html" class="hover:text-slate-600">FAQ</a>
-                    <a href="/privacy.html" class="hover:text-slate-600">Privacy Policy</a>
-                    <a href="/terms.html" class="hover:text-slate-600">Terms of Service</a>
+                    <a href="/en/cases" class="hover:text-slate-600">Case Studies</a>
+                    <a href="/en/faq" class="hover:text-slate-600">FAQ</a>
+                    <a href="/privacy" class="hover:text-slate-600">Privacy Policy</a>
+                    <a href="/terms" class="hover:text-slate-600">Terms of Service</a>
                 </div>
             </div>
         </div>

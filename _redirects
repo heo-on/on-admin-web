@@ -258,6 +258,15 @@
 /zh/women-owned-business-certification  /cn/service3  301
 /zh/women-owned-business-certification/  /cn/service3  301
 
+/index_en.html  /en/  301
+/index_cn.html  /cn/  301
+/index_jp.html  /jp/  301
+/index_ja.html  /jp/  301
+/inquiry_en.html  /en/inquiry  301
+/inquiry_cn.html  /cn/inquiry  301
+/inquiry_ja.html  /jp/inquiry  301
+/inquiry_jp.html  /jp/inquiry  301
+
 # 예전 언어 폴더의 나머지 주소 (목록에 없는 페이지) → 각 언어 메인
 /ko/*  /  301
 /zh/*  /cn/  301

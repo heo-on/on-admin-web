@@ -1,21 +1,35 @@
 <!DOCTYPE html>
 <html lang="en" data-lang="en" class="scroll-smooth">
 <head>
+    <!-- Google Analytics (GA4) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XSDTEEZRW3"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-XSDTEEZRW3');
+
+      function trackContactClick(channelName) {
+        gtag('event', 'click_contact', { 'channel_type': channelName });
+      }
+    </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="robots" content="index, follow">
     <title>FAQ | Korea FDI, D-8 Visa, Corporate Permits &amp; Certified Translation | Office ON:ON</title>
+    <link rel="canonical" href="https://on-admin.com/en/faq">
+    <link rel="alternate" hreflang="ko" href="https://on-admin.com/faq">
+    <link rel="alternate" hreflang="en" href="https://on-admin.com/en/faq">
+    <link rel="alternate" hreflang="zh-CN" href="https://on-admin.com/cn/faq">
+    <link rel="alternate" hreflang="ja" href="https://on-admin.com/jp/faq">
+    <link rel="alternate" hreflang="x-default" href="https://on-admin.com/en/faq">
+    <meta property="og:url" content="https://on-admin.com/en/faq">
     <meta name="description" content="Frequently Asked Questions on South Korea Foreign Direct Investment (FDI), D-8/F-1-D/E-7 visas, Korean dual citizenship at 65+, factory &amp; HACCP licensing, and statutory Certificates of Translation &amp; Apostille.">
-    <link rel="canonical" href="https://on-admin.com/en/faq.html">
-    <link rel="alternate" hreflang="en" href="https://on-admin.com/en/faq.html">
-    <link rel="alternate" hreflang="ko" href="https://on-admin.com/faq.html">
-    <link rel="alternate" hreflang="x-default" href="https://on-admin.com/en/faq.html">
     <meta property="og:type" content="website">
     <meta property="og:locale" content="en_US">
     <meta property="og:title" content="FAQ | Korea FDI, Visas, Permits &amp; Certified Translation | Office ON:ON">
     <meta property="og:description" content="Direct legal answers by Managing Administrative Attorney Heo On on Korea FDI setup, visas, corporate permits, and Apostille certification.">
     <meta property="og:image" content="https://on-admin.com/og-image.png">
-    <meta property="og:url" content="https://on-admin.com/en/faq.html">
     <link rel="icon" type="image/png" href="/logo.png">
 
     <script src="https://cdn.tailwindcss.com"></script>
@@ -99,8 +113,8 @@
         {
           "@type": "BreadcrumbList",
           "itemListElement": [
-            { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://on-admin.com/en/index.html" },
-            { "@type": "ListItem", "position": 2, "name": "FAQ", "item": "https://on-admin.com/en/faq.html" }
+            { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://on-admin.com/en/" },
+            { "@type": "ListItem", "position": 2, "name": "FAQ", "item": "https://on-admin.com/en/faq" }
           ]
         }
       ]
@@ -112,7 +126,7 @@
     <!-- 1. Header Navigation -->
     <header class="bg-white/95 backdrop-blur-md border-b border-slate-200 sticky top-0 z-50">
         <div class="max-w-7xl mx-auto px-6 py-3.5 flex flex-col md:flex-row justify-between items-center gap-3 md:gap-0">
-            <a href="/en/index.html" class="flex items-center gap-3.5 w-full md:w-auto hover:opacity-80 transition cursor-pointer">
+            <a href="/en/" class="flex items-center gap-3.5 w-full md:w-auto hover:opacity-80 transition cursor-pointer">
                 <img src="/logo.png" alt="Office ON:ON Logo" class="h-10 w-auto rounded shadow-sm object-contain border border-slate-100">
                 <div class="flex flex-col">
                     <span class="text-xs sm:text-sm md:text-base font-bold text-slate-900 leading-tight">Certified Public Translation &amp; Administrative Attorneys Office ON:ON</span>
@@ -122,10 +136,10 @@
 
             <div class="flex items-center gap-3 w-full md:w-auto justify-between md:justify-end">
                 <nav class="hidden lg:flex gap-6 text-sm font-medium text-slate-600 mr-2">
-                    <a href="/en/about.html" class="hover:text-brand transition py-1 whitespace-nowrap">About Us</a>
-                    <a href="/en/index.html#services" class="hover:text-brand transition py-1 whitespace-nowrap">Services</a>
-                    <a href="/en/cases.html" class="hover:text-brand transition py-1 whitespace-nowrap">Case Studies</a>
-                    <a href="/en/faq.html" class="text-brand font-bold py-1 whitespace-nowrap">FAQ</a>
+                    <a href="/en/about" class="hover:text-brand transition py-1 whitespace-nowrap">About Us</a>
+                    <a href="/en/#services" class="hover:text-brand transition py-1 whitespace-nowrap">Services</a>
+                    <a href="/en/cases" class="hover:text-brand transition py-1 whitespace-nowrap">Case Studies</a>
+                    <a href="/en/faq" class="text-brand font-bold py-1 whitespace-nowrap">FAQ</a>
                 </nav>
 
                 <div class="flex items-center gap-2">
@@ -136,12 +150,12 @@
                     </button>
 
                     <div class="flex items-center gap-1 bg-slate-100 p-1 rounded-lg text-xs font-semibold flex-shrink-0">
-                        <a href="/faq.html" class="text-slate-500 hover:text-slate-900 px-2 py-1 transition font-medium">KR</a>
-                        <a href="/en/faq.html" class="bg-white text-slate-900 px-2 py-1 rounded shadow-sm transition font-bold">EN</a>
-                        <a href="/cn/faq.html" class="text-slate-500 hover:text-slate-900 px-2 py-1 transition font-medium">CN</a>
-                        <a href="/jp/faq.html" class="text-slate-500 hover:text-slate-900 px-2 py-1 transition font-medium">JP</a>
+                        <a href="/faq" class="text-slate-500 hover:text-slate-900 px-2 py-1 transition font-medium">KR</a>
+                        <a href="/en/faq" class="bg-white text-slate-900 px-2 py-1 rounded shadow-sm transition font-bold">EN</a>
+                        <a href="/cn/faq" class="text-slate-500 hover:text-slate-900 px-2 py-1 transition font-medium">CN</a>
+                        <a href="/jp/faq" class="text-slate-500 hover:text-slate-900 px-2 py-1 transition font-medium">JP</a>
                     </div>
-                    <a href="/en/inquiry.html" class="bg-brand text-white text-xs md:text-sm font-bold px-3.5 py-1.5 rounded-lg shadow-sm hover:bg-brand-hover transition whitespace-nowrap">
+                    <a href="/en/inquiry" class="bg-brand text-white text-xs md:text-sm font-bold px-3.5 py-1.5 rounded-lg shadow-sm hover:bg-brand-hover transition whitespace-nowrap">
                         Inquiry
                     </a>
                 </div>
@@ -177,7 +191,7 @@
                     </summary>
                     <div class="mt-4 pt-4 border-t border-slate-100 text-sm md:text-base text-slate-600 leading-relaxed space-y-2">
                         <p><strong>Neither comes first—filing the Foreign Investment Declaration (FDI) at a designated FX bank or KOTRA comes first.</strong> Unreported inbound wires cannot be recognized as legal FDI capital.</p>
-                        <p>The mandatory sequence is: <strong>(1) FDI Declaration &rarr; (2) KRW 100M+ Capital Remittance from your own overseas account (with a 5–10% FX/fee buffer) &rarr; (3) Court Incorporation &rarr; (4) Tax Business Registration &amp; FX Conversion &rarr; (5) FIE Registration within 30 days &rarr; (6) D-8-1 Visa Filing</strong>. <a href="/en/cases/case-01.html" class="text-brand font-bold hover:underline">Read the Complete 5-Step Roadmap &rarr;</a> <span class="text-slate-300">|</span> <a href="/en/cases/case-26.html" class="text-brand font-bold hover:underline">4 Market Entry Structures (CASE-26) &rarr;</a></p>
+                        <p>The mandatory sequence is: <strong>(1) FDI Declaration &rarr; (2) KRW 100M+ Capital Remittance from your own overseas account (with a 5–10% FX/fee buffer) &rarr; (3) Court Incorporation &rarr; (4) Tax Business Registration &amp; FX Conversion &rarr; (5) FIE Registration within 30 days &rarr; (6) D-8-1 Visa Filing</strong>. <a href="/en/cases/case-01" class="text-brand font-bold hover:underline">Read the Complete 5-Step Roadmap &rarr;</a> <span class="text-slate-300">|</span> <a href="/en/cases/case-26" class="text-brand font-bold hover:underline">4 Market Entry Structures (CASE-26) &rarr;</a></p>
                     </div>
                 </details>
 
@@ -187,7 +201,7 @@
                         <span class="text-brand text-xl font-bold group-open:rotate-45 transition-transform">+</span>
                     </summary>
                     <div class="mt-4 pt-4 border-t border-slate-100 text-sm md:text-base text-slate-600 leading-relaxed">
-                        <p>Yes, provided you sign under the investor’s personal name and insert the mandatory special covenant: <em>"Upon incorporation, the tenant status shall be transferred to the newly formed corporation, and the lessor shall actively cooperate."</em> Note that pure virtual offices frequently fail tax audits and D-8 visa inspections. <a href="/en/cases/case-03.html" class="text-brand font-bold hover:underline">See Step 2 Incorporation Guide &rarr;</a> <span class="text-slate-300">|</span> <a href="/en/cases/case-26.html" class="text-brand font-bold hover:underline">Compare Corp, Sole Prop, Branch &amp; Liaison (CASE-26) &rarr;</a></p>
+                        <p>Yes, provided you sign under the investor’s personal name and insert the mandatory special covenant: <em>"Upon incorporation, the tenant status shall be transferred to the newly formed corporation, and the lessor shall actively cooperate."</em> Note that pure virtual offices frequently fail tax audits and D-8 visa inspections. <a href="/en/cases/case-03" class="text-brand font-bold hover:underline">See Step 2 Incorporation Guide &rarr;</a> <span class="text-slate-300">|</span> <a href="/en/cases/case-26" class="text-brand font-bold hover:underline">Compare Corp, Sole Prop, Branch &amp; Liaison (CASE-26) &rarr;</a></p>
                     </div>
                 </details>
             </div>
@@ -206,7 +220,7 @@
                         <span class="text-brand text-xl font-bold group-open:rotate-45 transition-transform">+</span>
                     </summary>
                     <div class="mt-4 pt-4 border-t border-slate-100 text-sm md:text-base text-slate-600 leading-relaxed">
-                        <p>Yes. Foreign innovators and international students can start with the <strong>D-10-2 Tech Startup Preparation Visa</strong> to complete OASIS courses and file patent applications, then convert to the <strong>D-8-4 Tech Startup Visa</strong> upon incorporating and scoring at least <strong>60 points out of 300</strong> on the OASIS grid. <a href="/en/cases/case-11.html" class="text-brand font-bold hover:underline">Read Tech Startup Visa Guide &rarr;</a></p>
+                        <p>Yes. Foreign innovators and international students can start with the <strong>D-10-2 Tech Startup Preparation Visa</strong> to complete OASIS courses and file patent applications, then convert to the <strong>D-8-4 Tech Startup Visa</strong> upon incorporating and scoring at least <strong>60 points out of 300</strong> on the OASIS grid. <a href="/en/cases/case-11" class="text-brand font-bold hover:underline">Read Tech Startup Visa Guide &rarr;</a></p>
                     </div>
                 </details>
 
@@ -216,7 +230,7 @@
                         <span class="text-brand text-xl font-bold group-open:rotate-45 transition-transform">+</span>
                     </summary>
                     <div class="mt-4 pt-4 border-t border-slate-100 text-sm md:text-base text-slate-600 leading-relaxed">
-                        <p>Income requirements are benchmarked to the Bank of Korea’s prior-year GNI per capita: in the Seoul Capital Area, <strong>1.5x GNI</strong> (ages 18–34) and <strong>2.0x GNI</strong> (ages 35+). In non-capital and designated depopulated areas, the threshold drops to <strong>1.0x GNI</strong> (ages 18–34) and <strong>1.5x GNI</strong> (ages 35+) with a 1-month+ local lease or workation booking. <a href="/en/cases/case-07.html" class="text-brand font-bold hover:underline">Read F-1-D Visa Guide &rarr;</a></p>
+                        <p>Income requirements are benchmarked to the Bank of Korea’s prior-year GNI per capita: in the Seoul Capital Area, <strong>1.5x GNI</strong> (ages 18–34) and <strong>2.0x GNI</strong> (ages 35+). In non-capital and designated depopulated areas, the threshold drops to <strong>1.0x GNI</strong> (ages 18–34) and <strong>1.5x GNI</strong> (ages 35+) with a 1-month+ local lease or workation booking. <a href="/en/cases/case-07" class="text-brand font-bold hover:underline">Read F-1-D Visa Guide &rarr;</a></p>
                     </div>
                 </details>
 
@@ -226,7 +240,7 @@
                         <span class="text-brand text-xl font-bold group-open:rotate-45 transition-transform">+</span>
                     </summary>
                     <div class="mt-4 pt-4 border-t border-slate-100 text-sm md:text-base text-slate-600 leading-relaxed">
-                        <p>Yes. Overseas Koreans aged 65 or older entering Korea for permanent residence can retain dual citizenship by signing the <strong>Pledge Not to Exercise Foreign Nationality (외국국적불행사서약)</strong> after reporting loss of nationality, obtaining an F-4 Residence Card, and receiving nationality restoration approval (approx. 6–7 months). <a href="/en/cases/case-08.html" class="text-brand font-bold hover:underline">See 7-Step Dual Citizenship Guide &rarr;</a></p>
+                        <p>Yes. Overseas Koreans aged 65 or older entering Korea for permanent residence can retain dual citizenship by signing the <strong>Pledge Not to Exercise Foreign Nationality (외국국적불행사서약)</strong> after reporting loss of nationality, obtaining an F-4 Residence Card, and receiving nationality restoration approval (approx. 6–7 months). <a href="/en/cases/case-08" class="text-brand font-bold hover:underline">See 7-Step Dual Citizenship Guide &rarr;</a></p>
                     </div>
                 </details>
             </div>
@@ -245,7 +259,7 @@
                         <span class="text-brand text-xl font-bold group-open:rotate-45 transition-transform">+</span>
                     </summary>
                     <div class="mt-4 pt-4 border-t border-slate-100 text-sm md:text-base text-slate-600 leading-relaxed">
-                        <p>While the <em>Tourism Promotion Act</em> sets a minimum paid-in capital of KRW 50 million (valid if you already hold an F-2, F-5, or F-6 visa), applicants applying for a <strong>D-8 Corporate Investment Visa</strong> must meet Immigration’s <strong>KRW 100 million</strong> foreign investment threshold. Always follow the strict order: <strong>Visa &rarr; Capital &rarr; Commercial Office</strong>. <a href="/en/cases/case-14.html" class="text-brand font-bold hover:underline">Read Travel Agency Setup Guide &rarr;</a></p>
+                        <p>While the <em>Tourism Promotion Act</em> sets a minimum paid-in capital of KRW 50 million (valid if you already hold an F-2, F-5, or F-6 visa), applicants applying for a <strong>D-8 Corporate Investment Visa</strong> must meet Immigration’s <strong>KRW 100 million</strong> foreign investment threshold. Always follow the strict order: <strong>Visa &rarr; Capital &rarr; Commercial Office</strong>. <a href="/en/cases/case-14" class="text-brand font-bold hover:underline">Read Travel Agency Setup Guide &rarr;</a></p>
                     </div>
                 </details>
 
@@ -255,7 +269,7 @@
                         <span class="text-brand text-xl font-bold group-open:rotate-45 transition-transform">+</span>
                     </summary>
                     <div class="mt-4 pt-4 border-t border-slate-100 text-sm md:text-base text-slate-600 leading-relaxed">
-                        <p>Factory registration is optional under 500㎡, but obtaining a <strong>Factory Registration Certificate</strong> is essential for KOSME policy loans, KONEPS Direct Production Confirmation bids, and conglomerate supplier onboarding—provided the Building Register lists "Factory" or "Class 2 Neighborhood Living Facility (Manufacturing)" and no environmental emission permits apply. <a href="/en/cases/case-17.html" class="text-brand font-bold hover:underline">Read Factory Registration Guide &rarr;</a></p>
+                        <p>Factory registration is optional under 500㎡, but obtaining a <strong>Factory Registration Certificate</strong> is essential for KOSME policy loans, KONEPS Direct Production Confirmation bids, and conglomerate supplier onboarding—provided the Building Register lists "Factory" or "Class 2 Neighborhood Living Facility (Manufacturing)" and no environmental emission permits apply. <a href="/en/cases/case-17" class="text-brand font-bold hover:underline">Read Factory Registration Guide &rarr;</a></p>
                     </div>
                 </details>
             </div>
@@ -274,7 +288,7 @@
                         <span class="text-brand text-xl font-bold group-open:rotate-45 transition-transform">+</span>
                     </summary>
                     <div class="mt-4 pt-4 border-t border-slate-100 text-sm md:text-base text-slate-600 leading-relaxed">
-                        <p>IRCC requires the <strong>"Detailed (상세)"</strong> versions of the <strong>Basic Certificate</strong>, <strong>Family Relation Certificate</strong>, and <strong>Marriage Relation Certificate</strong>. Under Article 20 of Korea’s Licensed Administrative Agent Act, a statutory <strong>Certificate of Translation (번역확인증명서)</strong> issued by a licensed Foreign-Language Administrative Attorney is accepted directly by IRCC without costly double notarization. <a href="/en/cases/case-20.html" class="text-brand font-bold hover:underline">Read IRCC Translation Guide &rarr;</a></p>
+                        <p>IRCC requires the <strong>"Detailed (상세)"</strong> versions of the <strong>Basic Certificate</strong>, <strong>Family Relation Certificate</strong>, and <strong>Marriage Relation Certificate</strong>. Under Article 20 of Korea’s Licensed Administrative Agent Act, a statutory <strong>Certificate of Translation (번역확인증명서)</strong> issued by a licensed Foreign-Language Administrative Attorney is accepted directly by IRCC without costly double notarization. <a href="/en/cases/case-20" class="text-brand font-bold hover:underline">Read IRCC Translation Guide &rarr;</a></p>
                     </div>
                 </details>
 
@@ -284,7 +298,7 @@
                         <span class="text-brand text-xl font-bold group-open:rotate-45 transition-transform">+</span>
                     </summary>
                     <div class="mt-4 pt-4 border-t border-slate-100 text-sm md:text-base text-slate-600 leading-relaxed">
-                        <p>Yes. Whether you need a Korean Removal Register (<em>Jejeokdeungbon</em>), a hospital birth certificate for a foreign child born in Korea, or MOFA &amp; Embassy consular legalization (e.g., for Thailand or China), our office handles record retrieval, certified translation, notarial proxy, MOFA/MOJ Apostille, and international DHL/EMS courier dispatch without requiring you to visit Korea. <a href="/en/cases/case-24.html" class="text-brand font-bold hover:underline">See Remote Tracing &amp; Apostille Case &rarr;</a></p>
+                        <p>Yes. Whether you need a Korean Removal Register (<em>Jejeokdeungbon</em>), a hospital birth certificate for a foreign child born in Korea, or MOFA &amp; Embassy consular legalization (e.g., for Thailand or China), our office handles record retrieval, certified translation, notarial proxy, MOFA/MOJ Apostille, and international DHL/EMS courier dispatch without requiring you to visit Korea. <a href="/en/cases/case-24" class="text-brand font-bold hover:underline">See Remote Tracing &amp; Apostille Case &rarr;</a></p>
                     </div>
                 </details>
             </div>
@@ -297,8 +311,8 @@
                 <p class="text-xs md:text-sm text-slate-600">Send your inquiry or scanned documents for a direct legal review by Managing Attorney Heo On.</p>
             </div>
             <div class="flex flex-wrap gap-3 flex-shrink-0">
-                <a href="/en/inquiry.html" class="bg-brand hover:bg-brand-hover text-white text-sm font-bold px-6 py-3 rounded-xl shadow transition">Request Consultation</a>
-                <a href="/en/cases.html" class="bg-white hover:bg-slate-100 text-slate-700 border border-slate-300 text-sm font-bold px-5 py-3 rounded-xl transition">Explore 26 Guides</a>
+                <a href="/en/inquiry" class="bg-brand hover:bg-brand-hover text-white text-sm font-bold px-6 py-3 rounded-xl shadow transition">Request Consultation</a>
+                <a href="/en/cases" class="bg-white hover:bg-slate-100 text-slate-700 border border-slate-300 text-sm font-bold px-5 py-3 rounded-xl transition">Explore 26 Guides</a>
             </div>
         </div>
     </main>
@@ -307,7 +321,7 @@
     <footer class="bg-brand-footer text-slate-600 py-12 px-6 border-t border-slate-200">
         <div class="max-w-7xl mx-auto">
             <div class="mb-8">
-                <a href="/en/index.html" class="inline-block hover:opacity-80 transition">
+                <a href="/en/" class="inline-block hover:opacity-80 transition">
                     <h2 class="text-xl font-bold text-slate-900 mb-4">Certified Public Translation &amp; Administrative Attorneys Office ON:ON</h2>
                 </a>
                 <div class="flex flex-wrap items-center gap-x-6 gap-y-2 text-sm text-slate-600">
@@ -328,10 +342,10 @@
             <div class="flex flex-col md:flex-row justify-between items-center text-xs text-slate-400 border-t border-slate-200 pt-6">
                 <p>&copy; 2026 Certified Public Translation &amp; Administrative Attorneys Office ON:ON. All rights reserved.</p>
                 <div class="flex gap-4 mt-4 md:mt-0">
-                    <a href="/en/cases.html" class="hover:text-slate-600">Case Studies</a>
-                    <a href="/en/faq.html" class="hover:text-slate-600">FAQ</a>
-                    <a href="/privacy.html" class="hover:text-slate-600">Privacy Policy</a>
-                    <a href="/terms.html" class="hover:text-slate-600">Terms of Service</a>
+                    <a href="/en/cases" class="hover:text-slate-600">Case Studies</a>
+                    <a href="/en/faq" class="hover:text-slate-600">FAQ</a>
+                    <a href="/privacy" class="hover:text-slate-600">Privacy Policy</a>
+                    <a href="/terms" class="hover:text-slate-600">Terms of Service</a>
                 </div>
             </div>
         </div>

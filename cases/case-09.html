@@ -1,17 +1,34 @@
 <!DOCTYPE html>
 <html lang="ko" data-lang="ko" class="scroll-smooth">
 <head>
+    <!-- Google Analytics (GA4) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XSDTEEZRW3"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-XSDTEEZRW3');
+
+      function trackContactClick(channelName) {
+        gtag('event', 'click_contact', { 'channel_type': channelName });
+      }
+    </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="robots" content="index, follow">
     <title>[기업인증] 벤처기업인증 혜택 및 신청 유형별 중소기업 요건 총정리 | 행정사사무소 온:ON</title>
+    <link rel="canonical" href="https://on-admin.com/cases/case-09">
+    <link rel="alternate" hreflang="ko" href="https://on-admin.com/cases/case-09">
+    <link rel="alternate" hreflang="en" href="https://on-admin.com/en/cases/case-18">
+    <link rel="alternate" hreflang="zh-CN" href="https://on-admin.com/cn/cases/case-18">
+    <link rel="alternate" hreflang="ja" href="https://on-admin.com/jp/cases/case-18">
+    <link rel="alternate" hreflang="x-default" href="https://on-admin.com/en/cases/case-18">
+    <meta property="og:url" content="https://on-admin.com/cases/case-09">
     <meta name="description" content="창업 3년 이내 법인세·소득세 50% 감면, 취득세 75% 감면 골든타임! 벤처기업인증 4가지 신청 유형(혁신성장·연구개발·벤처투자·예비벤처) 요건 및 구비서류·실사 대비 실무 가이드.">
-    <link rel="canonical" href="https://on-admin.com/cases/case-09.html">
     <meta property="og:type" content="article">
     <meta property="og:title" content="[기업인증] 벤처기업인증 혜택 및 신청 유형별 중소기업 요건 총정리 | 행정사사무소 온:ON">
     <meta property="og:description" content="중소기업·스타트업 절세와 정책자금의 핵심! 벤처기업인증 3대 혜택, 4가지 유형별 요건 및 창업 후 3년 골든타임 전략 정리.">
     <meta property="og:image" content="https://on-admin.com/og-image.png">
-    <meta property="og:url" content="https://on-admin.com/cases/case-09.html">
     <link rel="icon" type="image/png" href="/logo.png">
 
     <script src="https://cdn.tailwindcss.com"></script>
@@ -33,16 +50,7 @@
         }
     </script>
 
-    <!-- 구글 웹사이트 번역 스크립트 -->
     <script type="text/javascript">
-        function googleTranslateElementInit() {
-            new google.translate.TranslateElement({
-                pageLanguage: 'ko',
-                includedLanguages: 'en,zh-CN,ja,ko',
-                autoDisplay: false
-            }, 'google_translate_element');
-        }
-
         function updateLanguageState(langCode) {
             document.documentElement.setAttribute('data-lang', langCode);
             const buttons = document.querySelectorAll('.lang-btn');
@@ -69,29 +77,14 @@
         }
 
         function changeLanguage(langCode) {
-            const baseLang = document.documentElement.getAttribute('lang') || 'ko';
-            if (langCode === baseLang) {
-                document.cookie = "googtrans=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;";
-                document.cookie = "googtrans=; expires=Thu, 01 Jan 1970 00:00:00 UTC; domain=" + location.hostname + "; path=/;";
-                location.reload();
-            } else {
-                const select = document.querySelector('.goog-te-combo');
-                if (select) {
-                    select.value = langCode;
-                    select.dispatchEvent(new Event('change'));
-                }
-                updateLanguageState(langCode);
-            }
+            const pages = { 'en': '/en/cases/case-18', 'zh-CN': '/cn/cases/case-18', 'ja': '/jp/cases/case-18' };
+            if (pages[langCode]) window.location.href = pages[langCode];
         }
 
         document.addEventListener("DOMContentLoaded", function() {
-            let currentLang = 'ko';
-            const match = document.cookie.match(/googtrans=\/[^\/]+\/([a-zA-Z-]+)/);
-            if (match) currentLang = match[1];
-            updateLanguageState(currentLang);
+            updateLanguageState('ko');
         });
     </script>
-    <script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
 
     <style>
         .goog-te-banner-frame, iframe.goog-te-banner-frame,
@@ -132,15 +125,15 @@
           },
           "mainEntityOfPage": {
             "@type": "WebPage",
-            "@id": "https://on-admin.com/cases/case-09.html"
+            "@id": "https://on-admin.com/cases/case-09"
           }
         },
         {
           "@type": "BreadcrumbList",
           "itemListElement": [
             { "@type": "ListItem", "position": 1, "name": "홈", "item": "https://on-admin.com/" },
-            { "@type": "ListItem", "position": 2, "name": "업무 사례·실무 칼럼", "item": "https://on-admin.com/cases.html" },
-            { "@type": "ListItem", "position": 3, "name": "벤처기업인증 혜택 및 유형별 요건", "item": "https://on-admin.com/cases/case-09.html" }
+            { "@type": "ListItem", "position": 2, "name": "업무 사례·실무 칼럼", "item": "https://on-admin.com/cases" },
+            { "@type": "ListItem", "position": 3, "name": "벤처기업인증 혜택 및 유형별 요건", "item": "https://on-admin.com/cases/case-09" }
           ]
         }
       ]
@@ -149,12 +142,11 @@
 </head>
 <body class="bg-slate-50 text-slate-800 font-sans antialiased break-keep">
 
-    <div id="google_translate_element"></div>
 
     <!-- 1. 상단 헤더 & 네비게이션 -->
     <header class="bg-white/95 backdrop-blur-md border-b border-slate-200 sticky top-0 z-50">
         <div class="max-w-7xl mx-auto px-6 py-3.5 flex flex-col md:flex-row justify-between items-center gap-3 md:gap-0">
-            <a href="/index.html" class="flex items-center gap-3.5 w-full md:w-auto hover:opacity-80 transition cursor-pointer">
+            <a href="/" class="flex items-center gap-3.5 w-full md:w-auto hover:opacity-80 transition cursor-pointer">
                 <img src="/logo.png" alt="행정사사무소 온 로고" class="h-10 w-auto rounded shadow-sm object-contain border border-slate-100">
                 <div class="flex flex-col">
                     <span id="dynamic-main-title" class="notranslate text-sm md:text-base font-bold text-slate-900 leading-none">공인번역&일반 행정사사무소 온:ON</span>
@@ -164,10 +156,10 @@
 
             <div class="flex items-center gap-3 w-full md:w-auto justify-between md:justify-end">
                 <nav class="hidden lg:flex gap-6 text-sm font-medium text-slate-600 mr-1">
-                    <a href="/about.html" class="hover:text-brand transition py-1 whitespace-nowrap">사무소 소개</a>
-                    <a href="/index.html#services" class="hover:text-brand transition py-1 whitespace-nowrap">전문 분야</a>
-                    <a href="/cases.html" class="text-brand font-bold py-1 whitespace-nowrap">업무 사례·칼럼</a>
-                    <a href="/faq.html" class="hover:text-brand transition py-1 whitespace-nowrap">자주 묻는 질문</a>
+                    <a href="/about" class="hover:text-brand transition py-1 whitespace-nowrap">사무소 소개</a>
+                    <a href="/#services" class="hover:text-brand transition py-1 whitespace-nowrap">전문 분야</a>
+                    <a href="/cases" class="text-brand font-bold py-1 whitespace-nowrap">업무 사례·칼럼</a>
+                    <a href="/faq" class="hover:text-brand transition py-1 whitespace-nowrap">자주 묻는 질문</a>
                 </nav>
 
                 <div class="flex items-center gap-2">
@@ -183,7 +175,7 @@
                         <button onclick="changeLanguage('ja')" data-lang="ja" class="lang-btn text-slate-500 hover:text-slate-900 px-1.5 py-1 transition font-medium">JP</button>
                     </div>
 
-                    <a href="/contact.html#inquiry-form" class="bg-brand text-white text-xs md:text-sm font-bold px-3.5 py-1.5 rounded-lg shadow-sm hover:bg-brand-hover transition whitespace-nowrap">
+                    <a href="/contact#inquiry-form" class="bg-brand text-white text-xs md:text-sm font-bold px-3.5 py-1.5 rounded-lg shadow-sm hover:bg-brand-hover transition whitespace-nowrap">
                         상담 문의
                     </a>
                 </div>
@@ -194,9 +186,9 @@
     <!-- 2. 브레드크럼 & 아티클 본문 -->
     <main class="max-w-4xl mx-auto px-6 py-12">
         <nav class="flex items-center gap-2 text-xs text-slate-500 mb-6">
-            <a href="/index.html" class="hover:text-brand">홈</a>
+            <a href="/" class="hover:text-brand">홈</a>
             <span>&gt;</span>
-            <a href="/cases.html" class="hover:text-brand">업무 사례·실무 칼럼</a>
+            <a href="/cases" class="hover:text-brand">업무 사례·실무 칼럼</a>
             <span>&gt;</span>
             <span class="text-brand font-bold">벤처기업인증</span>
         </nav>
@@ -324,8 +316,8 @@
                 </section>
 
                 <div class="pt-6 border-t border-slate-200 flex justify-between items-center text-sm font-bold">
-                    <a href="/cases/case-08.html" class="px-5 py-3 rounded-xl border border-slate-300 text-slate-700 hover:bg-slate-100 transition">&larr; 이전 글: 의료기기 1·2등급 인허가</a>
-                    <a href="/cases.html" class="px-5 py-3 rounded-xl bg-brand text-white hover:bg-brand-hover transition">실무 칼럼 전체 목록 &rarr;</a>
+                    <a href="/cases/case-08" class="px-5 py-3 rounded-xl border border-slate-300 text-slate-700 hover:bg-slate-100 transition">&larr; 이전 글: 의료기기 1·2등급 인허가</a>
+                    <a href="/cases" class="px-5 py-3 rounded-xl bg-brand text-white hover:bg-brand-hover transition">실무 칼럼 전체 목록 &rarr;</a>
                 </div>
             </div>
 
@@ -336,8 +328,8 @@
                     <p class="text-xs md:text-sm text-slate-600">창업 3년 이내 절세 골든타임 점검, 유형별 요건 분석, 현장 실사 대비까지 대표 행정사가 직접 지원합니다.</p>
                 </div>
                 <div class="flex flex-wrap gap-3 flex-shrink-0">
-                    <a href="/contact.html#inquiry-form" class="bg-brand hover:bg-brand-hover text-white text-sm font-bold px-6 py-3 rounded-xl shadow transition">1:1 상담 신청하기</a>
-                    <a href="/cases.html" class="bg-white hover:bg-slate-100 text-slate-700 border border-slate-300 text-sm font-bold px-5 py-3 rounded-xl transition">목록으로</a>
+                    <a href="/contact#inquiry-form" class="bg-brand hover:bg-brand-hover text-white text-sm font-bold px-6 py-3 rounded-xl shadow transition">1:1 상담 신청하기</a>
+                    <a href="/cases" class="bg-white hover:bg-slate-100 text-slate-700 border border-slate-300 text-sm font-bold px-5 py-3 rounded-xl transition">목록으로</a>
                 </div>
             </div>
         </article>
@@ -347,7 +339,7 @@
     <footer class="bg-brand-footer text-slate-600 py-12 px-6 border-t border-slate-200 mt-12">
         <div class="max-w-7xl mx-auto">
             <div class="mb-8">
-                <a href="/index.html" class="inline-block hover:opacity-80 transition">
+                <a href="/" class="inline-block hover:opacity-80 transition">
                     <h2 class="text-xl font-bold text-slate-900 mb-4">공인번역&일반 행정사사무소 온:ON</h2>
                 </a>
                 <div class="flex flex-wrap items-center gap-x-6 gap-y-2 text-sm text-slate-600">
@@ -360,18 +352,18 @@
                 <div class="flex flex-wrap items-center gap-x-6 gap-y-2 text-sm text-slate-600 mt-2">
                     <p>이메일 : on@on-admin.com</p>
                     <span class="hidden md:inline text-slate-300">|</span>
-                    <p>전화 : 010-7905-2506</p>
+                    <p>전화 : 010-9658-8864</p>
                     <span class="hidden md:inline text-slate-300">|</span>
-                    <p>팩스 : 050-4414-2506</p>
+                    <p>팩스 : 050-4345-8864</p>
                 </div>
             </div>
             <div class="flex flex-col md:flex-row justify-between items-center text-xs text-slate-400 border-t border-slate-200 pt-6">
                 <p class="notranslate">&copy; 2026 Certified Public Translation & Administrative Attorneys Office ON:ON. All rights reserved.</p>
                 <div class="flex gap-4 mt-4 md:mt-0">
-                    <a href="/cases.html" class="hover:text-slate-600">업무 사례·칼럼</a>
-                    <a href="/faq.html" class="hover:text-slate-600">자주 묻는 질문</a>
-                    <a href="/privacy.html" class="hover:text-slate-600">개인정보처리방침</a>
-                    <a href="/terms.html" class="hover:text-slate-600">이용약관</a>
+                    <a href="/cases" class="hover:text-slate-600">업무 사례·칼럼</a>
+                    <a href="/faq" class="hover:text-slate-600">자주 묻는 질문</a>
+                    <a href="/privacy" class="hover:text-slate-600">개인정보처리방침</a>
+                    <a href="/terms" class="hover:text-slate-600">이용약관</a>
                 </div>
             </div>
         </div>

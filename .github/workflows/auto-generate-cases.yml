@@ -1,9 +1,7 @@
 name: Auto Generate Cases (EN/CN/JP)
 
 on:
-  schedule:
-    # 매주 월, 수, 금 오전 10시 (한국 시간, UTC 01:00)
-    - cron: "0 1 * * 1,3,5"
+  # 컨펌 없이 바로 게시되지 않도록 예약 실행을 중지함 (승인형 자동화로 교체 예정)
   workflow_dispatch: # Actions 탭에서 지금 바로 테스트 실행 가능
 
 permissions:

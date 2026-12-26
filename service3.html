@@ -436,21 +436,8 @@
                 
                 const uniquePostsMap = new Map();
                 allPosts.forEach(post => uniquePostsMap.set(post.link, post));
-                let uniquePosts = Array.from(uniquePostsMap.values());
-
-                const excludeKeywords = ["번역", "인증", "아포스티유", "비자", "의료기기", "해썹", "haccp"];
-                let safePosts = uniquePosts.filter(post => {
-                    const targetText = post.title.toLowerCase();
-                    return !excludeKeywords.some(kw => targetText.includes(kw.toLowerCase()));
-                });
-
-                safePosts.sort((a, b) => {
-                    const dateA = new Date(a.pubDate.replace(/\.\s*/g, '/').replace(/\/$/, ''));
-                    const dateB = new Date(b.pubDate.replace(/\.\s*/g, '/').replace(/\/$/, ''));
-                    return dateB - dateA;
-                });
-
-                safePosts = safePosts.slice(0, 3);
+                // 최신순 3건
+                const safePosts = Array.from(uniquePostsMap.values()).sort((a, b) => Number(b.link.split('/').pop()) - Number(a.link.split('/').pop())).slice(0, 3);
 
                 if (!safePosts || safePosts.length === 0) {
                     renderFallback(container);
@@ -480,7 +467,7 @@
                                 <span class="text-[11px] text-slate-400">※ 본 내용은 블로그 요약본입니다. 전체 진행 과정은 원문에서 확인하실 수 있습니다.</span>
                                 <a href="${post.link}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs md:text-sm font-bold text-brand hover:underline flex-shrink-0">
                                     <span>블로그 원문 보기</span>
-                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
                                 </a>
                             </div>
                         </article>
@@ -504,7 +491,7 @@
                         </p>
                         <a href="https://blog.naver.com/PostList.naver?blogId=juuudy_&from=postList&categoryNo=58" target="_blank" class="bg-brand text-white font-bold px-6 py-2.5 rounded-lg shadow-sm hover:bg-brand-hover transition text-sm flex items-center gap-2">
                             블로그 방문하기 
-                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
                         </a>
                     </div>
                 `;

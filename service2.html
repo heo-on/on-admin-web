@@ -412,7 +412,7 @@
                 <span class="hover:text-brand cursor-pointer">아포스티유·영사확인</span>
                 <span class="hover:text-brand cursor-pointer">기업·법률서류 번역</span>
                 <a href="https://blog.naver.com/juuudy_" target="_blank" class="text-brand font-medium hover:underline ml-auto flex items-center gap-1">
-                    블로그 바로가기 <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                    블로그 바로가기 <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
                 </a>
             </div>
 
@@ -434,22 +434,16 @@
             const container = document.getElementById('service2-posts-container');
             if (!container) return;
 
-            fetch('/api/naver-cases?categoryNo=67')
-                .then(response => {
-                    if (!response.ok) throw new Error('API 호출 에러');
-                    return response.json();
-                })
-                .then(data => {
+            Promise.all(['67', '63'].map(no =>
+                fetch(`/api/naver-cases?categoryNo=${no}`)
+                    .then(res => res.ok ? res.json() : { items: [] })
+                    .then(data => data.items || [])
+                    .catch(() => [])
+            ))
+                .then(lists => {
                     container.innerHTML = '';
-
-                    const excludeKeywords = ["번역", "비자", "아포스티유", "징계", "행정심판", "출입국", "영사확인"];
-                    
-                    const safePosts = data.items.filter(post => {
-                        const targetText = post.title.toLowerCase();
-                        return !excludeKeywords.some(kw => targetText.includes(kw.toLowerCase()));
-                    });
-
-                    const displayPosts = safePosts.slice(0, 3);
+                    // 최신순 3건
+                    const displayPosts = lists.flat().sort((a, b) => Number(b.link.split('/').pop()) - Number(a.link.split('/').pop())).slice(0, 3);
 
                     if (!displayPosts || displayPosts.length === 0) {
                         renderFallback(container);
@@ -479,7 +473,7 @@
                                     <span class="text-[11px] text-slate-400">※ 본 내용은 블로그 요약본입니다. 전체 진행 과정은 원문에서 확인하실 수 있습니다.</span>
                                     <a href="${post.link}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs md:text-sm font-bold text-brand hover:underline flex-shrink-0">
                                         <span>블로그 원문 보기</span>
-                                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
                                     </a>
                                 </div>
                             </article>
@@ -503,7 +497,7 @@
                         </p>
                         <a href="https://blog.naver.com/PostList.naver?blogId=juuudy_&from=postList&categoryNo=67" target="_blank" class="bg-brand text-white font-bold px-6 py-2.5 rounded-lg shadow-sm hover:bg-brand-hover transition text-sm flex items-center gap-2">
                             블로그 방문하기 
-                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
                         </a>
                     </div>
                 `;

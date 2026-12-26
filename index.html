@@ -221,7 +221,6 @@
                 </ul>
                 <div class="flex flex-col sm:flex-row sm:items-center gap-4">
                     <a href="/contact#inquiry-form" class="bg-brand hover:bg-brand-hover text-white font-bold px-6 py-3 rounded-lg shadow-sm transition text-center">대표 행정사와 상담하기</a>
-                    <a href="#location" class="text-slate-700 hover:text-brand font-semibold py-2 text-center">5호선 마곡역 6번 출구, 도보 1분 &darr;</a>
                 </div>
             </div>
         </div>
@@ -447,7 +446,7 @@
                 <span class="hover:text-brand cursor-pointer">아포스티유·영사확인</span>
                 <span class="hover:text-brand cursor-pointer">기업·법률서류 번역</span>
                 <a href="https://blog.naver.com/juuudy_" target="_blank" class="text-brand font-medium hover:underline ml-auto flex items-center gap-1">
-                    블로그 바로가기 <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                    블로그 바로가기 <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
                 </a>
             </div>
 
@@ -495,7 +494,7 @@
             // 분야별 네이버 블로그 카테고리 매핑
             const fetchCategories = [
                 { categoryNos: ['56'], label: '외국인 투자·비자' },
-                { categoryNos: ['67'], label: '의료분야·각종 인허가' },
+                { categoryNos: ['67', '63'], label: '의료분야·각종 인허가' },
                 { categoryNos: ['58', '59'], label: '행정처분·군인징계' }, 
                 { categoryNos: ['46'], label: '행정·법률 번역·인증' }
             ];
@@ -511,13 +510,6 @@
                         )
                     ).then(arrays => {
                         let validItems = arrays.flat();
-                        
-                        const excludeKeywords = ["의료기기", "해썹", "haccp", "제조업", "수입업"];
-                        validItems = validItems.filter(post => {
-                            const targetText = post.title.toLowerCase();
-                            return !excludeKeywords.some(kw => targetText.includes(kw));
-                        });
-
                         validItems.sort((a, b) => {
                             const getLogNo = link => {
                                 const m = link.match(/\/(\d+)$/);
@@ -568,7 +560,7 @@
                                 <span class="text-[11px] text-slate-400">※ 본 내용은 블로그 요약본입니다. 전체 진행 과정은 원문에서 확인하실 수 있습니다.</span>
                                 <a href="${post.link}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs md:text-sm font-bold text-brand hover:underline flex-shrink-0">
                                     <span>블로그 원문 보기</span>
-                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
                                 </a>
                             </div>
                         </article>

@@ -1,0 +1,29 @@
+# 새 글이나 바뀐 페이지 주소를 빙, 네이버에 알립니다 (IndexNow)
+name: indexnow
+on:
+  push:
+    branches: [main]
+    paths: ['sitemap.xml']
+permissions:
+  contents: read
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - name: notify
+        env: { KEY: c00d63bbb07a13ef276ff5757c887dd4 }
+        run: |
+          git diff HEAD^ HEAD -- sitemap.xml | grep '^+ ' | grep -oP '(?<=<loc>)[^<]+' | sort -u > urls.txt || true
+          [ -s urls.txt ] || { echo "바뀐 주소 없음"; exit 0; }
+          cat urls.txt
+          for i in $(seq 1 20); do
+            ok=1; while read -r u; do [ "$(curl -s -o /dev/null -w '%{http_code}' "$u")" = 200 ] || ok=0; done < urls.txt
+            [ $ok = 1 ] && [ "$(curl -s https://on-admin.com/$KEY.txt)" = "$KEY" ] && break; sleep 15
+          done
+          [ $ok = 1 ] || { echo "아직 열리지 않는 주소가 있어 알리지 않음"; exit 1; }
+          jq -Rn --arg k "$KEY" '{host:"on-admin.com",key:$k,keyLocation:("https://on-admin.com/"+$k+".txt"),urlList:[inputs]}' urls.txt > body.json
+          for h in api.indexnow.org searchadvisor.naver.com; do
+            echo "$h $(curl -s -o /dev/null -w '%{http_code}' -H 'Content-Type: application/json; charset=utf-8' --data @body.json https://$h/indexnow)"
+          done

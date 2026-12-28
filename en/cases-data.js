@@ -1,4 +1,14 @@
 window.ON_CASES_DATA_EN = [
+  {
+    id: "case-29",
+    category: "fdi",
+    categoryLabel: "FDI & Corporate Setup",
+    badge: "Travel Agency · First Decisions",
+    title: "Opening a Travel Agency in Korea: What to Decide First",
+    summary: "Before opening a travel agency in Korea, settle your investment and representative. See how the KRW 50M and 100M thresholds differ.",
+    url: "/en/cases/case-29",
+    keywords: "travel agency Korea D-8 visa foreign-invested company KRW 100 million investment medical tourism business company representative Korea"
+  },
   // ==========================================
   // FDI & Corporate Setup (case-01 ~ case-06, case-26 ~ case-28)
   // ==========================================

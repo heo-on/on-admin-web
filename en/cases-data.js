@@ -58,9 +58,9 @@ window.ON_CASES_DATA_EN = [
     categoryLabel: "FDI & Corporate Setup",
     badge: "STEP 04",
     title: "[Korea FDI Step 4] Foreign-Invested Enterprise (FIE) Registration Guide",
-    summary: "Complying with the mandatory 30-day statutory window after capital settlement to obtain the FIE Registration Certificate—the #1 prerequisite for the D-8 investor visa.",
+    summary: "Complying with the mandatory 60-day statutory window after capital settlement to obtain the FIE Registration Certificate—the #1 prerequisite for the D-8 investor visa.",
     url: "/en/cases/case-05",
-    keywords: "FIE Registration Certificate 30-day deadline Foreign-Invested Enterprise modification registration"
+    keywords: "FIE Registration Certificate 60-day deadline Foreign-Invested Enterprise modification registration"
   },
   {
     id: "case-06",

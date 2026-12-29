@@ -277,7 +277,55 @@
 /jp/about  /jp/#about  301
 /jp/about.html  /jp/#about  301
 
+# 서치 콘솔 404 정리 (2026-12-28): 지금 페이지로 이어줄 수 있는 옛 주소
+/home  /  301
+/home/*  /  301
+/cases/case-25  /service4  301
+/k-medical  /cases/case-12  301
+/k-medical/  /cases/case-12  301
+/%EC%9D%98%EB%A3%8C-%ED%95%B4%EC%99%B8%EC%A7%84%EC%B6%9C-%EC%8B%A0%EA%B3%A0  /service2  301
+/%EC%9D%98%EB%A3%8C-%ED%95%B4%EC%99%B8%EC%A7%84%EC%B6%9C-%EC%8B%A0%EA%B3%A0/  /service2  301
+/en/medical-device-licensing-renewal/privacy.html  /privacy  301
+/es  /en/  301
+/es/*  /en/  301
+/ru  /en/  301
+/ru/*  /en/  301
+
 # 예전 언어 폴더의 나머지 주소 (목록에 없는 페이지) → 각 언어 메인
 /ko/*  /  301
 /zh/*  /cn/  301
 /ja/*  /jp/  301
+
+# 옛 영어 주제 폴더 안의 나머지 주소 (2026-12-28)
+/en/administrative-appeal-disposition/*  /en/  301
+/en/alien-registration-certificate/*  /en/service2  301
+/en/apostille-agency-service/*  /en/service4  301
+/en/certified-translation-verification-certificate/*  /en/service4  301
+/en/d10-to-startup-visa/*  /en/cases/case-11  301
+/en/divorce-marriage-judgment-translation/*  /en/cases/case-21  301
+/en/e-series-work-visa-filing/*  /en/service2  301
+/en/e7-4r-regional-skilled-worker-visa/*  /en/cases/case-09  301
+/en/f1d-digital-nomad-visa/*  /en/cases/case-07  301
+/en/factory-registration/*  /en/cases/case-17  301
+/en/fdi-d8-visa-setup/*  /en/cases/case-01  301
+/en/foreign-patient-medical-tourism-registration/*  /en/cases/case-13  301
+/en/foreign-resident-seal-registration/*  /en/service2  301
+/en/government-subsidy-grant-consulting/*  /en/service3  301
+/en/imported-food-haccp-registration/*  /en/cases/case-16  301
+/en/k-eta-travel-authorization/*  /en/service2  301
+/en/long-term-care-facility-designation/*  /en/service3  301
+/en/medical-device-licensing-renewal/*  /en/cases/case-15  301
+/en/military-disciplinary-appeal/*  /en/  301
+/en/misc-administrative-filings/*  /en/service3  301
+/en/nonprofit-association-setup/*  /en/service3  301
+/en/overseas-criminal-record-certificate/*  /en/service4  301
+/en/overseas-korean-nationality-status/*  /en/cases/case-08  301
+/en/rnd-department-certification/*  /en/cases/case-19  301
+/en/tobacco-e-cigarette-licensing/*  /en/service3  301
+/en/travel-agency-registration/*  /en/cases/case-14  301
+/en/us-b1-business-visa/*  /en/service4  301
+/en/venture-company-certification/*  /en/cases/case-18  301
+/en/vital-records-translation-overseas-immigration/*  /en/cases/case-20  301
+/en/waste-treatment-permit-revocation-appeal/*  /en/  301
+/en/women-owned-business-certification/*  /en/service3  301
+/en/ads/*  /en/  301

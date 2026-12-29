@@ -1,5 +1,15 @@
 window.ON_CASES_DATA_EN = [
   {
+    id: "case-30",
+    category: "visa",
+    categoryLabel: "Visa, Immigration & Nationality",
+    badge: "F-6 Marriage Visa · Income",
+    title: "F-6 Marriage Visa: What If the Income Falls Short?",
+    summary: "The F-6 visa looks at the Korean spouse's income over the past year. See the 2026 thresholds and how assets or family income can help.",
+    url: "/en/cases/case-30",
+    keywords: "F-6 visa Korea marriage visa income spouse visa Korea income exemption F-6 F-6 visa documents Korean spouse sponsor"
+  },
+  {
     id: "case-29",
     category: "fdi",
     categoryLabel: "FDI & Corporate Setup",

@@ -1,5 +1,15 @@
 window.ON_CASES_DATA_CN = [
   {
+    id: "case-31",
+    category: "permits",
+    categoryLabel: "企业许可与营业执照审批",
+    badge: "进口食品 · 不同品类的许可",
+    title: "向韩国出口食品：品类不同，所需许可也不同",
+    summary: "只要办好进口食品销售业登记，就能把任何食品带进韩国吗？本文依次说明境外生产企业登记、每批货物的进口申报、泡菜必须具备的HACCP认证等不同品类的要求，以及韩国进口商办理营业登记时要准备什么、签合同之前应当先确认哪些事项，供准备开拓韩国市场的食品企业参考。",
+    url: "/cn/cases/case-31",
+    keywords: "韩国进口食品 向韩国出口食品 境外生产企业登记 泡菜HACCP认证 韩国食药处进口申报 韩文标签"
+  },
+  {
     id: "case-30",
     category: "visa",
     categoryLabel: "签证·出入境·国籍事务",

@@ -1,5 +1,15 @@
 window.ON_CASES_DATA_EN = [
   {
+    id: "case-31",
+    category: "permits",
+    categoryLabel: "Corporate Permits & Licenses",
+    badge: "Imported Food · Permits by Product",
+    title: "Importing Food into Korea: Permits Vary by Product",
+    summary: "Registering as a food importer in Korea is only the start. See what the overseas factory, each product and every shipment also need.",
+    url: "/en/cases/case-31",
+    keywords: "import food to Korea Korea food import license foreign food facility registration kimchi HACCP Korea MFDS import declaration Korean food labeling"
+  },
+  {
     id: "case-30",
     category: "visa",
     categoryLabel: "Visa, Immigration & Nationality",

@@ -1,5 +1,15 @@
 window.ON_CASES_DATA_JP = [
   {
+    id: "case-31",
+    category: "permits",
+    categoryLabel: "企業許認可・営業ライセンス",
+    badge: "輸入食品・品目別の許認可",
+    title: "韓国への食品輸出、必要な許認可は品目によって違います",
+    summary: "輸入食品販売業の登録さえあれば、どんな食品でも韓国に輸入できるのでしょうか。海外製造所の登録、輸入のたびに必ず行う申告、白菜キムチのHACCP認証など品目ごとに異なる要件と、契約の前に必ず確認しておきたいポイントを順番にわかりやすく整理してご紹介します。",
+    url: "/jp/cases/case-31",
+    keywords: "韓国 食品輸出 韓国 食品輸入 許可 海外製造所登録 キムチ HACCP 韓国 食薬処 輸入申告 韓国語表示"
+  },
+  {
     id: "case-30",
     category: "visa",
     categoryLabel: "ビザ・出入国・国籍",
